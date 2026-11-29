@@ -43133,7 +43133,7 @@
 "9.5"
 ],
 "m": {
-"8.5": 1
+"8.5": 2
 }
 },
 "CCS::8447107793079": {
@@ -47814,12 +47814,9 @@
 "11",
 "11.5",
 "12",
-"9",
-"9.5"
+"9"
 ],
-"m": {
-"9.5": 2
-}
+"m": {}
 },
 "Skatepark of Tampa::9996345770257": {
 "l": [],
@@ -60231,17 +60228,6 @@
 }
 },
 "msgs": {
-"1574118786339176550": {
-"cid": "1562917305531506738",
-"keys": [
-"s:IQ6827-001",
-"t:zoom air paul rodriguez low black black black gum light brown",
-"p:LB Skate::9003897782428"
-],
-"title": "Nike SB Zoom Air Paul Rodriguez Low Black Black Black Gum Light Brown Shoes",
-"t": 1795369567,
-"link": "https://lbskate.com/products/nike-sb-zoom-air-paul-rodriguez-low-black-black-black-gum-light-brown-shoes"
-},
 "1574175454225637501": {
 "cid": "1550909316897177842",
 "keys": [
