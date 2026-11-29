@@ -30119,13 +30119,16 @@
 "11.0",
 "11.5",
 "13.0",
+"6",
 "6.0",
 "8.0",
 "8.5",
 "9.0",
 "9.5"
 ],
-"m": {}
+"m": {
+"6.0": 1
+}
 },
 "VU Skate Shop::7785218506919": {
 "l": [
@@ -57728,12 +57731,9 @@
 "10.5",
 "11",
 "12",
-"8.5",
 "9.5"
 ],
-"m": {
-"8.5": 2
-}
+"m": {}
 },
 "Stardust Skate Shop::15461334843604": {
 "l": [
@@ -60687,6 +60687,16 @@
 "title": "NIKE SB BLAZER MID BLACK / WHITE / BLACK",
 "t": 1795970767,
 "link": "https://bluetilesc.com/products/nike-sb-blazer-mid-university-black-white-black"
+},
+"1576734812117663755": {
+"cid": "1562917305531506738",
+"keys": [
+"t:blazer low gt black white",
+"p:VU Skate Shop::7488412450983"
+],
+"title": "Nike SB Blazer Low GT (Black/White)",
+"t": 1795993274,
+"link": "https://vuskateboardshop.com/products/nike-sb-blazer-low-gt-black-white"
 }
 },
 "nike_dunk_seeded": true,
