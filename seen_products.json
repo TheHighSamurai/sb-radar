@@ -14057,7 +14057,7 @@
 "Skatepark of Tampa::11024142270737": true,
 "Skatepark of Tampa::11013972164881": false,
 "Skatepark of Tampa::11009548222737": false,
-"Skatepark of Tampa::11002272547089": true,
+"Skatepark of Tampa::11002272547089": false,
 "Skatepark of Tampa::11002244694289": true,
 "Skatepark of Tampa::11002224607505": false,
 "Skatepark of Tampa::11002191216913": true,
@@ -17364,8 +17364,7 @@
 "Drift House::9327544467711": 1,
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
-"Drift House::9600198246655": 1,
-"Skatepark of Tampa::11002272547089": 2
+"Drift House::9600198246655": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -30597,14 +30596,11 @@
 "12",
 "13",
 "7.5",
-"8",
 "8.5",
 "9",
 "9.5"
 ],
-"m": {
-"8": 2
-}
+"m": {}
 },
 "Orchard::10434878013605": {
 "l": [
@@ -39338,12 +39334,8 @@
 "m": {}
 },
 "Skatepark of Tampa::11002272547089": {
-"l": [
-"Coconut Milk/ Linen"
-],
-"m": {
-"Coconut Milk/ Linen": 2
-}
+"l": [],
+"m": {}
 },
 "Skatepark of Tampa::11002244694289": {
 "l": [
@@ -49625,7 +49617,9 @@
 "11.5",
 "13"
 ],
-"m": {}
+"m": {
+"11.5": 1
+}
 },
 "Sneaker Politics::9352453849276": {
 "l": [],
