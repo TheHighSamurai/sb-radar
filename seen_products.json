@@ -11773,7 +11773,7 @@
 "Stolen Skate Shop::7849724117036": true,
 "Stolen Skate Shop::8138309271596": true,
 "Stolen Skate Shop::8059008843820": true,
-"Stolen Skate Shop::8030663933996": true,
+"Stolen Skate Shop::8030663933996": false,
 "Stolen Skate Shop::8029993369644": true,
 "Stolen Skate Shop::8029988159532": false,
 "Stolen Skate Shop::7964474048556": true,
@@ -17364,8 +17364,7 @@
 "Drift House::9327544467711": 1,
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
-"Drift House::9600198246655": 1,
-"Stolen Skate Shop::8030663933996": 2
+"Drift House::9600198246655": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -21603,12 +21602,9 @@
 "10.5",
 "11.5",
 "13",
-"8.5",
 "9.5"
 ],
-"m": {
-"8.5": 2
-}
+"m": {}
 },
 "Stolen Skate Shop::8151953047596": {
 "l": [],
@@ -21673,12 +21669,8 @@
 "m": {}
 },
 "Stolen Skate Shop::8030663933996": {
-"l": [
-"9.5"
-],
-"m": {
-"9.5": 2
-}
+"l": [],
+"m": {}
 },
 "Stolen Skate Shop::8029993369644": {
 "l": [
@@ -47826,7 +47818,7 @@
 "9.5"
 ],
 "m": {
-"9.5": 1
+"9.5": 2
 }
 },
 "Skatepark of Tampa::9996345770257": {
