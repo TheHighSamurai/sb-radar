@@ -15105,7 +15105,7 @@
 "Humidity Skateshop::10316789940515": true,
 "Uprise Skateshop::15441772576983": false,
 "Uprise Skateshop::8818999427287": true,
-"Uprise Skateshop::9350071451863": true,
+"Uprise Skateshop::9350071451863": false,
 "Uprise Skateshop::9325835518167": true,
 "Furnace Skate::10544100180152": false,
 "Furnace Skate::10500836884664": true,
@@ -17365,8 +17365,7 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"Uprise Skateshop::9350071451863": 2,
-"Skatepark of Tampa::11002272547089": 1
+"Skatepark of Tampa::11002272547089": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -21034,14 +21033,11 @@
 },
 "Richmond Hood::8799139987620": {
 "l": [
-"2.5",
 "3.5 Y",
 "4.5 Y",
 "5.5 Y"
 ],
-"m": {
-"2.5": 2
-}
+"m": {}
 },
 "Richmond Hood::10109248864420": {
 "l": [
@@ -30607,7 +30603,7 @@
 "9.5"
 ],
 "m": {
-"8": 1
+"8": 2
 }
 },
 "Orchard::10434878013605": {
@@ -39346,7 +39342,7 @@
 "Coconut Milk/ Linen"
 ],
 "m": {
-"Coconut Milk/ Linen": 1
+"Coconut Milk/ Linen": 2
 }
 },
 "Skatepark of Tampa::11002244694289": {
@@ -41749,12 +41745,9 @@
 "M 10 / W 11.5",
 "M 7.5 / W 9",
 "M 8.5 / W 10",
-"M 9 / W 10.5",
-"M 9.5 / W 11"
+"M 9 / W 10.5"
 ],
-"m": {
-"M 9.5 / W 11": 2
-}
+"m": {}
 },
 "Exodus Rideshop::7880722612342": {
 "l": [],
@@ -46591,12 +46584,8 @@
 "m": {}
 },
 "Uprise Skateshop::9350071451863": {
-"l": [
-"10.5"
-],
-"m": {
-"10.5": 2
-}
+"l": [],
+"m": {}
 },
 "Uprise Skateshop::9325835518167": {
 "l": [
@@ -56240,12 +56229,9 @@
 "10.5",
 "8",
 "8.5",
-"9",
-"9.5"
+"9"
 ],
-"m": {
-"9.5": 2
-}
+"m": {}
 },
 "Blue Flowers::11283864256679": {
 "l": [],
