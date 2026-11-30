@@ -17365,7 +17365,7 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"Icon Boardshop::9843153600808": 1
+"Icon Boardshop::9843153600808": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -22285,7 +22285,7 @@
 "Black/University Gold"
 ],
 "m": {
-"Black/University Gold": 1
+"Black/University Gold": 2
 }
 },
 "Icon Boardshop::9842267390248": {
@@ -57445,11 +57445,11 @@
 "8.5"
 ],
 "m": {
-"11": 1,
-"14": 1,
-"10.5": 1,
-"11.5": 1,
-"8.5": 1
+"11": 2,
+"14": 2,
+"10.5": 2,
+"11.5": 2,
+"8.5": 2
 }
 },
 "People Skate and Snowboard::15476212236503": {
