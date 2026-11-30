@@ -15661,7 +15661,7 @@
 "Undefeated::6702606549253": true,
 "Undefeated::6702658191621": false,
 "Undefeated::6702659272965": true,
-"Undefeated::6702551990533": true,
+"Undefeated::6702551990533": false,
 "Undefeated::6702538850565": false,
 "Undefeated::6701743341829": false,
 "Undefeated::6702733754629": true,
@@ -17438,8 +17438,7 @@
 "Drift House::9327544467711": 1,
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
-"Drift House::9600198246655": 1,
-"Undefeated::6702551990533": 2
+"Drift House::9600198246655": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -48819,12 +48818,8 @@
 "m": {}
 },
 "Undefeated::6702551990533": {
-"l": [
-"-"
-],
-"m": {
-"-": 2
-}
+"l": [],
+"m": {}
 },
 "Undefeated::6702538850565": {
 "l": [],
