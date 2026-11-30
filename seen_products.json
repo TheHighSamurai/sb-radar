@@ -23473,12 +23473,9 @@
 },
 "Brooklyn Projects::7413009121361": {
 "l": [
-"12",
 "8"
 ],
-"m": {
-"12": 2
-}
+"m": {}
 },
 "Brooklyn Projects::7413029175377": {
 "l": [
@@ -23813,7 +23810,8 @@
 },
 "Brooklyn Projects::7714508800081": {
 "l": [
-"6"
+"6",
+"6.5"
 ],
 "m": {}
 },
@@ -37725,7 +37723,7 @@
 "11.5"
 ],
 "m": {
-"11.5": 1
+"11.5": 2
 }
 },
 "LB Skate::9166470185116": {
@@ -60721,6 +60719,17 @@
 "title": "Dunk Low Mens Lifestyle Shoes (Jade Horizon/Black/Fire/Summit White)",
 "t": 1796061066,
 "link": "https://www.shoepalace.com/products/nike-ib6399-301-dunk-low-mens-lifestyle-shoes-jade-horizon-black-fire-summit-white"
+},
+"1577087099537195140": {
+"cid": "1562917305531506738",
+"keys": [
+"s:DX4361-401",
+"t:react leo baker navy black anthracite navy",
+"p:Brooklyn Projects::7714508800081"
+],
+"title": "Nike SB React Leo Baker Navy/Black/Anthracite/Navy",
+"t": 1796077266,
+"link": "https://brooklynprojects.com/products/nike-sb-react-leo-baker-navy-black-anthracite-navy"
 }
 },
 "nike_dunk_seeded": true,
