@@ -347,6 +347,7 @@
 "35th North::15509574746148",
 "35th North::15560076230692",
 "35th North::15560096645156",
+"35th North::15560121253924",
 "35th North::5046050029604",
 "35th North::7087622815780",
 "35th North::7227698446372",
@@ -10947,6 +10948,15 @@
 "sizes": "L, S, XL, M",
 "link": "https://35thnorth.com/products/nike-sb-kyle-wilson-tee-black",
 "image": "https://cdn.shopify.com/s/files/1/0248/7857/9748/files/nike-sb-nike-sb-tee-kyle-wilson-s-s-black.webp?v=1796074987",
+"local": false
+},
+{
+"store": "35th North",
+"title": "Nike SB Switch Woven Jacket - Dark Russet",
+"price": "110.00",
+"sizes": "XL, L, M",
+"link": "https://35thnorth.com/products/nike-sb-switch-woven-jacket-dark-russet",
+"image": "https://cdn.shopify.com/s/files/1/0248/7857/9748/files/nikeSBswitchdrillwoventopdarkrusset_1100x_9efb5aa6-07db-4f22-aa83-b2ff3596c000.webp?v=1796077653",
 "local": false
 }
 ],
