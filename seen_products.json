@@ -23479,6 +23479,7 @@
 },
 "Brooklyn Projects::7413029175377": {
 "l": [
+"12",
 "9",
 "9.5"
 ],
@@ -60727,6 +60728,16 @@
 "title": "Nike SB React Leo Baker Navy/Black/Anthracite/Navy",
 "t": 1796077266,
 "link": "https://brooklynprojects.com/products/nike-sb-react-leo-baker-navy-black-anthracite-navy"
+},
+"1577089621618331689": {
+"cid": "1562917305531506738",
+"keys": [
+"t:blazer mid orange label red gum",
+"p:Brooklyn Projects::7413029175377"
+],
+"title": "Nike SB Blazer Mid Orange Label Red/Gum",
+"t": 1796077867,
+"link": "https://brooklynprojects.com/products/nike-sb-blazer-mid-orange-label-red-gum"
 }
 },
 "nike_dunk_seeded": true,
