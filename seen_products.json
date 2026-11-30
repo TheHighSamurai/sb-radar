@@ -2520,6 +2520,7 @@
 "Embassy::15430556287031",
 "Embassy::15431454588983",
 "Embassy::15452179398711",
+"Embassy::15452221014071",
 "Embassy::6828415942711",
 "Embassy::6828416204855",
 "Embassy::6913467285559",
@@ -10886,6 +10887,15 @@
 "sizes": "S, L",
 "link": "https://olympiaskateshop.com/products/nike-sb-switch-woven-top-burnt-organge",
 "image": "https://cdn.shopify.com/s/files/1/0691/0414/0595/files/image_b10e0232-b5dd-4ec1-a457-a5e743772000.webp?v=1796062617",
+"local": false
+},
+{
+"store": "Embassy",
+"title": "Nike SB Yuto Long-Sleeve Skate T-Shirt - Black",
+"price": "55.00",
+"sizes": "Black",
+"link": "https://embassyboardshop.com/products/nike-sb-yuto-long-sleeve-skate-t-shirt-black",
+"image": "https://cdn.shopify.com/s/files/1/2032/9159/files/NikeSBYutoLong-SleeveSkateT-Shirt_9.png?v=1796063288",
 "local": false
 }
 ],
