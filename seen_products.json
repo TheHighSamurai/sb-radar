@@ -15602,7 +15602,7 @@
 "Undefeated::6702659272965": true,
 "Undefeated::6702551990533": true,
 "Undefeated::6702538850565": false,
-"Undefeated::6701743341829": true,
+"Undefeated::6701743341829": false,
 "Undefeated::6702733754629": true,
 "Undefeated::6702697513221": true,
 "Undefeated::6702688469253": true,
@@ -17377,8 +17377,7 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"Undefeated::6701743341829": 2,
-"Drift House::10359110861055": 1
+"Drift House::10359110861055": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -30269,14 +30268,11 @@
 "11",
 "11.5",
 "12",
-"13",
 "8",
 "8.5",
 "9"
 ],
-"m": {
-"13": 2
-}
+"m": {}
 },
 "Orchard::10757603885221": {
 "l": [
@@ -46911,7 +46907,7 @@
 "Filbert/Lt Chocolate"
 ],
 "m": {
-"Filbert/Lt Chocolate": 1
+"Filbert/Lt Chocolate": 2
 }
 },
 "Cal Surf::15432179155260": {
@@ -48779,12 +48775,8 @@
 "m": {}
 },
 "Undefeated::6701743341829": {
-"l": [
-"-"
-],
-"m": {
-"-": 2
-}
+"l": [],
+"m": {}
 },
 "Undefeated::6702733754629": {
 "l": [
