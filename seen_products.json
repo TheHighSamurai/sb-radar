@@ -38216,7 +38216,7 @@
 "9.5"
 ],
 "m": {
-"10": 1
+"10": 2
 }
 },
 "Civil::10238050500896": {
@@ -46575,13 +46575,10 @@
 "11",
 "11.5",
 "12",
-"8.5",
 "9",
 "9.5"
 ],
-"m": {
-"8.5": 2
-}
+"m": {}
 },
 "Furnace Skate::10211120382136": {
 "l": [],
@@ -60182,17 +60179,6 @@
 }
 },
 "msgs": {
-"1574230784859177103": {
-"cid": "1550909316897177842",
-"keys": [
-"s:IF7380-200",
-"t:x union dunk low bamboo university gold",
-"p:Undefeated::6702828159237"
-],
-"title": "NIKE X UNION DUNK LOW  - BAMBOO/ UNIVERSITY GOLD",
-"t": 1795396267,
-"link": "https://undefeated.com/products/nike-x-union-dunk-low-bamboo-university-gold"
-},
 "1574264753180909583": {
 "cid": "1550909316897177842",
 "keys": [
