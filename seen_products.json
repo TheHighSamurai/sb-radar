@@ -6597,6 +6597,7 @@
 "Olympia Skate Shop::8228358619443",
 "Olympia Skate Shop::8253475324211",
 "Olympia Skate Shop::8275853803827",
+"Olympia Skate Shop::8275861406003",
 "Olympia Skate Shop::8295596556595",
 "Olympia Skate Shop::8356749246771",
 "Olympia Skate Shop::8428367872307",
@@ -10856,6 +10857,15 @@
 "sizes": "None purchasable yet \u2014 will alert when sizes unlock",
 "link": "https://coureurgoods.com/products/nike-sb-yuto-skate-jersey-black-anthracite",
 "image": "https://cdn.shopify.com/s/files/1/0594/3915/3321/files/nike-sb-yuto-skate-jersey-blackanthracite-tees-nike-sb-498053.webp?v=1795812267",
+"local": false
+},
+{
+"store": "Olympia Skate Shop",
+"title": "NIKE SB APPAREL STRAIGHT LEG CHINO",
+"price": "80.00",
+"sizes": "34, 36",
+"link": "https://olympiaskateshop.com/products/nike-sb-apparel-straight-leg-chino",
+"image": "https://cdn.shopify.com/s/files/1/0691/0414/0595/files/5-11-23-Nike-SB-Loose-Pant-Tan-2El-Chino_1100x_2b67834c-0763-46ec-a9b3-8ca4ea344a66.jpg?v=1699656727",
 "local": false
 }
 ],
