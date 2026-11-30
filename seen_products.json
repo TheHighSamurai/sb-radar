@@ -49765,6 +49765,7 @@
 "10.5",
 "11",
 "11.5",
+"8.5",
 "9",
 "9.5"
 ],
@@ -60627,6 +60628,16 @@
 "title": "Nike SB Blazer Low GT (Black/White)",
 "t": 1795993274,
 "link": "https://vuskateboardshop.com/products/nike-sb-blazer-low-gt-black-white"
+},
+"1576968867518091386": {
+"cid": "1550909316897177842",
+"keys": [
+"s:IM3077-600",
+"p:Oneness::7767626055764"
+],
+"title": "Nike Dunk Low Retro Premium",
+"t": 1796049077,
+"link": "https://www.onenessboutique.com/products/nike-dunk-low-retro-premium"
 }
 },
 "nike_dunk_seeded": true,
