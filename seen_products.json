@@ -11733,7 +11733,7 @@
 "Rose Street Encinitas::8613282676935": true,
 "Rose Street Encinitas::8631815241927": true,
 "Rose Street Encinitas::8621500629191": true,
-"Rose Street Encinitas::8611959210183": true,
+"Rose Street Encinitas::8611959210183": false,
 "Rose Street Encinitas::8598344663239": true,
 "Rose Street Encinitas::6871567466695": true,
 "Rose Street Encinitas::8554704765127": true,
@@ -17513,8 +17513,7 @@
 "Drift House::9327544467711": 1,
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
-"Drift House::9600198246655": 1,
-"Rose Street Encinitas::8611959210183": 2
+"Drift House::9600198246655": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -24733,12 +24732,8 @@
 "m": {}
 },
 "Rose Street Encinitas::8611959210183": {
-"l": [
-"8.5"
-],
-"m": {
-"8.5": 2
-}
+"l": [],
+"m": {}
 },
 "Rose Street Encinitas::8598344663239": {
 "l": [
