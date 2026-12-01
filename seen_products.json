@@ -1573,6 +1573,7 @@
 "Civil::15640567808288",
 "Civil::15641218449696",
 "Civil::15646333698336",
+"Civil::15674686275872",
 "Civil::8630668820768",
 "Civil::9157701173536",
 "Civil::9157701271840",
@@ -11031,6 +11032,15 @@
 "sizes": "30, 32, 34, 36",
 "link": "https://geometricskateshop.com/products/nike-pants",
 "image": "https://cdn.shopify.com/s/files/1/0101/1915/1673/files/NIKESBYUTODENIMSKATEPANTS-OBSIDIANIQ6992-451_grande_c56cc88e-5bc0-458d-9098-7cff8444b8d3.webp?v=1796152091",
+"local": false
+},
+{
+"store": "Civil",
+"title": "Nike SB Yuto Horigome Nike SB Skate T-Shirt - Black",
+"price": "55.00",
+"sizes": "Small, XXL, XL, Large, Medium",
+"link": "https://wearecivil.com/products/nike-sb-yuto-horigome-nike-sb-skate-t-shirt-black",
+"image": null,
 "local": false
 }
 ],
@@ -38252,7 +38262,6 @@
 "Civil::10345676243232": {
 "l": [
 "10.5",
-"11",
 "11.5",
 "6",
 "6.5",
@@ -38260,9 +38269,7 @@
 "8",
 "8.5"
 ],
-"m": {
-"11": 2
-}
+"m": {}
 },
 "Civil::10326178857248": {
 "l": [
