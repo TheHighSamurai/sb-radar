@@ -15209,7 +15209,7 @@
 "Humidity Skateshop::10316789940515": true,
 "Uprise Skateshop::15441772576983": false,
 "Uprise Skateshop::8818999427287": false,
-"Uprise Skateshop::9350071451863": true,
+"Uprise Skateshop::9350071451863": false,
 "Uprise Skateshop::9325835518167": true,
 "Furnace Skate::10544100180152": false,
 "Furnace Skate::10500836884664": true,
@@ -17472,8 +17472,7 @@
 "Drift House::9327544467711": 1,
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
-"Drift House::9600198246655": 1,
-"Uprise Skateshop::9350071451863": 2
+"Drift House::9600198246655": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -46600,12 +46599,8 @@
 "m": {}
 },
 "Uprise Skateshop::9350071451863": {
-"l": [
-"10.0"
-],
-"m": {
-"10.0": 2
-}
+"l": [],
+"m": {}
 },
 "Uprise Skateshop::9325835518167": {
 "l": [
