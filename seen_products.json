@@ -5191,6 +5191,7 @@
 "Geometric Skate Shop::15480750997779",
 "Geometric Skate Shop::15488875626771",
 "Geometric Skate Shop::15495161348371",
+"Geometric Skate Shop::15512613880083",
 "Geometric Skate Shop::15515019477267",
 "Geometric Skate Shop::4486451134518",
 "Geometric Skate Shop::4905904963638",
@@ -11115,6 +11116,15 @@
 "link": "https://artsandrecstore.com/products/nike-sb-yuto-horigome-skate-t-shirt-l-s-black",
 "image": "https://cdn.shopify.com/s/files/1/3043/9188/files/D6_IO1581-010_PHSFM001_4X5-2000.jpg?v=1796163969",
 "local": true
+},
+{
+"store": "Geometric Skate Shop",
+"title": "Nike Sb Kyle Wilson Tee - Black/Green",
+"price": "50.00",
+"sizes": "2XL, L, S, M, XL",
+"link": "https://geometricskateshop.com/products/nike-sb-kyle-wilson-tee-black-green",
+"image": "https://cdn.shopify.com/s/files/1/0101/1915/1673/files/KyleWilsonIW6964_AURORA_IW6964-010_PHSYM001-2000.webp?v=1796074214",
+"local": false
 }
 ],
 "apparel_seeded": true,
@@ -28642,7 +28652,9 @@
 "9.0",
 "9.5"
 ],
-"m": {}
+"m": {
+"9.5": 1
+}
 },
 "Black Sheep NC::7435131682862": {
 "l": [
@@ -46368,7 +46380,7 @@
 "M8=W9.5"
 ],
 "m": {
-"M8.5=W10": 1
+"M8.5=W10": 2
 }
 },
 "Overload::10153844637943": {
