@@ -5193,6 +5193,7 @@
 "Geometric Skate Shop::15495161348371",
 "Geometric Skate Shop::15512613880083",
 "Geometric Skate Shop::15515019477267",
+"Geometric Skate Shop::15515366195475",
 "Geometric Skate Shop::4486451134518",
 "Geometric Skate Shop::4905904963638",
 "Geometric Skate Shop::6789652611126",
@@ -11124,6 +11125,15 @@
 "sizes": "2XL, L, S, M, XL",
 "link": "https://geometricskateshop.com/products/nike-sb-kyle-wilson-tee-black-green",
 "image": "https://cdn.shopify.com/s/files/1/0101/1915/1673/files/KyleWilsonIW6964_AURORA_IW6964-010_PHSYM001-2000.webp?v=1796074214",
+"local": false
+},
+{
+"store": "Geometric Skate Shop",
+"title": "Nike SB Yuto Long Sleeve - Black",
+"price": "55.00",
+"sizes": "2XL, L, S, M, XL",
+"link": "https://geometricskateshop.com/products/nike-sb-yuto-long-sleeve-black",
+"image": "https://cdn.shopify.com/s/files/1/0101/1915/1673/files/YH_U_NK_SB_LS_TEE_LSE_YUTO_4a619c5a-6fd7-4a8e-90fb-330176cd41ce.avif?v=1796167478",
 "local": false
 }
 ],
@@ -32072,6 +32082,7 @@
 "11",
 "11.5",
 "12",
+"13",
 "14",
 "15",
 "5",
@@ -43044,12 +43055,9 @@
 "10.0",
 "10.5",
 "11.0",
-"11.5",
 "8.0"
 ],
-"m": {
-"11.5": 2
-}
+"m": {}
 },
 "CCS::8563943801015": {
 "l": [
