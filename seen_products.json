@@ -8777,6 +8777,9 @@
 "Southside Boardshop::15502112457021",
 "Southside Boardshop::15502395769149",
 "Southside Boardshop::15510678110525",
+"Southside Boardshop::15563638079805",
+"Southside Boardshop::15563645026621",
+"Southside Boardshop::15563662950717",
 "Southside Boardshop::5959847968934",
 "Southside Boardshop::6922409443494",
 "Southside Boardshop::7119196061862",
@@ -11063,6 +11066,33 @@
 "sizes": "L, M",
 "link": "https://kineticskateboarding.com/products/nike-sb-yuto-jersey-black",
 "image": "https://cdn.shopify.com/s/files/1/0267/3063/files/nike-sb-yuto-jersey-black-anthracite--1_1300x1500_crop_center.progressive_03e693e1-2326-420a-a20c-f67e35c6632d.webp?v=1796157742",
+"local": false
+},
+{
+"store": "Southside Boardshop",
+"title": "Yuto Horigome Skate Longsleeve IIO1581010 Black SB Tee Nike SB Skateboarding",
+"price": "55.00",
+"sizes": "LG, XXL, MD, XL",
+"link": "https://southsideskateshop.com/products/skate-longsleeve-iio1581010-black-sb-tee-nike-sb-skateboarding",
+"image": "https://cdn.shopify.com/s/files/1/0488/6482/1414/files/Skate-Longsleeve-IIO1581010-Black-SB-Tee-Nike-SB-Skateboarding-5_760419f0-fa8b-4bed-be88-2db42fe7ad96.jpg?v=1796154461",
+"local": false
+},
+{
+"store": "Southside Boardshop",
+"title": "Yuto Horigome Jersey Black IM5465-010 Top Nike SB Skateboarding",
+"price": "95.00",
+"sizes": "MD, XL, SM, LG, XXL",
+"link": "https://southsideskateshop.com/products/yuto-1-jersey-black-im5465-010-top-nike-sb-skateboarding",
+"image": "https://cdn.shopify.com/s/files/1/0488/6482/1414/files/Yuto-Horigome-Jersey-Black-IM5465-010-Top-Nike-SB-Skateboarding-3.jpg?v=1796152830",
+"local": false
+},
+{
+"store": "Southside Boardshop",
+"title": "Yuto Horigome Denim Skate Pants Sakura Obsidian IQ6992451 Nike SB",
+"price": "200.00",
+"sizes": "34, 36, 38",
+"link": "https://southsideskateshop.com/products/yuto-horigome-denim-pant-obsidian-iq6992451-nike-sb",
+"image": "https://cdn.shopify.com/s/files/1/0488/6482/1414/files/Yuto-Horigome-Denim-Skate-Pants-Sakura-Obsidian-IQ6992451-Nike-SB-2.jpg?v=1796152485",
 "local": false
 }
 ],
