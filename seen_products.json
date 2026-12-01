@@ -5626,6 +5626,7 @@
 "Kinetic::15553367834726",
 "Kinetic::15559754580070",
 "Kinetic::15571490766950",
+"Kinetic::15579552776294",
 "Kinetic::7686555140198",
 "Kinetic::8078374830182",
 "Kinetic::8081361338470",
@@ -11051,6 +11052,15 @@
 "sizes": "30, 32, 34, 36",
 "link": "https://wearecivil.com/products/nike-sb-mens-yuto-horigome-denim-skate-pants-obsidian",
 "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/D6_IQ6992-451_PHSYM001_4X5-2000.jpg?v=1796155388",
+"local": false
+},
+{
+"store": "Kinetic",
+"title": "Nike SB Yuto Jersey (Black)",
+"price": "95.00",
+"sizes": "L, M",
+"link": "https://kineticskateboarding.com/products/nike-sb-yuto-jersey-black",
+"image": "https://cdn.shopify.com/s/files/1/0267/3063/files/nike-sb-yuto-jersey-black-anthracite--1_1300x1500_crop_center.progressive_03e693e1-2326-420a-a20c-f67e35c6632d.webp?v=1796157742",
 "local": false
 }
 ],
@@ -26229,7 +26239,7 @@
 "13"
 ],
 "m": {
-"12": 1
+"12": 2
 }
 },
 "35th North::11213025443876": {
@@ -26243,7 +26253,7 @@
 "9.5"
 ],
 "m": {
-"9.5": 1
+"9.5": 2
 }
 },
 "35th North::11204411686948": {
@@ -26257,7 +26267,7 @@
 "9.5"
 ],
 "m": {
-"12": 1
+"12": 2
 }
 },
 "35th North::11184643309604": {
@@ -26266,7 +26276,7 @@
 "7"
 ],
 "m": {
-"6.5": 1
+"6.5": 2
 }
 },
 "35th North::11159368040484": {
@@ -45952,8 +45962,8 @@
 "13"
 ],
 "m": {
-"12": 1,
-"10.5": 1
+"12": 2,
+"10.5": 2
 }
 },
 "Bluetile Skateboards::15419302707426": {
