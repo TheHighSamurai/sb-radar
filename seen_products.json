@@ -15209,7 +15209,7 @@
 "Humidity Skateshop::10316789940515": true,
 "Uprise Skateshop::15441772576983": false,
 "Uprise Skateshop::8818999427287": false,
-"Uprise Skateshop::9350071451863": false,
+"Uprise Skateshop::9350071451863": true,
 "Uprise Skateshop::9325835518167": true,
 "Furnace Skate::10544100180152": false,
 "Furnace Skate::10500836884664": true,
@@ -46605,7 +46605,9 @@
 "m": {}
 },
 "Uprise Skateshop::9350071451863": {
-"l": [],
+"l": [
+"10.0"
+],
 "m": {}
 },
 "Uprise Skateshop::9325835518167": {
