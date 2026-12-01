@@ -9222,6 +9222,7 @@
 "The Block Skate Supply::15465988522199",
 "The Block Skate Supply::15469403570391",
 "The Block Skate Supply::15488602210519",
+"The Block Skate Supply::15529802957015",
 "The Block Skate Supply::8654116454615",
 "The Block Skate Supply::8654117929175",
 "The Block Skate Supply::8655340798167",
@@ -11000,6 +11001,15 @@
 "sizes": "S, M, XL",
 "link": "https://www.nocomplyatx.com/products/nike-sb-x-yuto-horigome-short-sleeve-skate-jersey-black-anthracite-im5465-010",
 "image": "https://cdn.shopify.com/s/files/1/2919/3396/files/D6_IM5465-010_PHSFM001_4X5-2000.webp?v=1796147741",
+"local": false
+},
+{
+"store": "The Block Skate Supply",
+"title": "Nike SB - Long Sleeve Skate Jersey - Black",
+"price": "124.99",
+"sizes": "Medium, Large, Small",
+"link": "https://theblockskatesupply.com/products/nike-sb-long-sleeve-skate-jersey-black",
+"image": "https://cdn.shopify.com/s/files/1/0694/1995/8487/files/AURORA_IM5426-010_PHSYM001-2000.jpg?v=1796149533",
 "local": false
 }
 ],
@@ -17998,12 +18008,9 @@
 "12",
 "8",
 "8.5",
-"9",
-"9.5"
+"9"
 ],
-"m": {
-"9.5": 2
-}
+"m": {}
 },
 "Doubler Kicks::10404361109789": {
 "l": [
