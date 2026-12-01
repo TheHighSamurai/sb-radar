@@ -5187,6 +5187,7 @@
 "Geometric Skate Shop::15480750997779",
 "Geometric Skate Shop::15488875626771",
 "Geometric Skate Shop::15495161348371",
+"Geometric Skate Shop::15515019477267",
 "Geometric Skate Shop::4486451134518",
 "Geometric Skate Shop::4905904963638",
 "Geometric Skate Shop::6789652611126",
@@ -11021,6 +11022,15 @@
 "sizes": "Check site",
 "link": "https://lbskate.com/products/listen-nike-sb-peace-of-brazil-photos-8-25-classic-skateboard-deck",
 "image": "https://cdn.shopify.com/s/files/1/0013/8795/4221/files/AF43CA5E-1273-4466-83A4-7EB02C640668.png?v=1776143419",
+"local": false
+},
+{
+"store": "Geometric Skate Shop",
+"title": "Nike SB Yuto Denim Skate Pants - Obsidian",
+"price": "200.00",
+"sizes": "30, 32, 34, 36",
+"link": "https://geometricskateshop.com/products/nike-pants",
+"image": "https://cdn.shopify.com/s/files/1/0101/1915/1673/files/NIKESBYUTODENIMSKATEPANTS-OBSIDIANIQ6992-451_grande_c56cc88e-5bc0-458d-9098-7cff8444b8d3.webp?v=1796152091",
 "local": false
 }
 ],
