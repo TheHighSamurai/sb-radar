@@ -537,6 +537,7 @@
 "Arts & Rec::15834383286383",
 "Arts & Rec::15834635829359",
 "Arts & Rec::15922790727791",
+"Arts & Rec::15922810683503",
 "Arts & Rec::7121500209263",
 "Arts & Rec::7128968986735",
 "Arts & Rec::7427550707823",
@@ -11103,6 +11104,15 @@
 "sizes": "X-Large, XXL, Large",
 "link": "https://artsandrecstore.com/products/nike-sb-yuto-horigome-yuto-short-sleeve-skate-jersey-black-anthracite",
 "image": "https://cdn.shopify.com/s/files/1/3043/9188/files/AURORA_IM5465-010_PHSFM001-2000.jpg?v=1796163546",
+"local": true
+},
+{
+"store": "Arts & Rec",
+"title": "Nike SB Yuto Horigome: Skate T-shirt L/S - BLACK",
+"price": "55.00",
+"sizes": "Medium, X-Large, Large",
+"link": "https://artsandrecstore.com/products/nike-sb-yuto-horigome-skate-t-shirt-l-s-black",
+"image": "https://cdn.shopify.com/s/files/1/3043/9188/files/D6_IO1581-010_PHSFM001_4X5-2000.jpg?v=1796163969",
 "local": true
 }
 ],
