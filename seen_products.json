@@ -14375,7 +14375,7 @@
 "Skatepark of Tampa::11039812190481": false,
 "Skatepark of Tampa::11035804369169": true,
 "Skatepark of Tampa::11034808254737": false,
-"Skatepark of Tampa::11024142270737": true,
+"Skatepark of Tampa::11024142270737": false,
 "Skatepark of Tampa::11013972164881": false,
 "Skatepark of Tampa::11009548222737": false,
 "Skatepark of Tampa::11002272547089": false,
@@ -17695,8 +17695,7 @@
 "Drift House::9327544467711": 1,
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
-"Drift House::9600198246655": 1,
-"Skatepark of Tampa::11024142270737": 2
+"Drift House::9600198246655": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -24066,8 +24065,16 @@
 },
 "Innercity Skate::15407423029527": {
 "l": [
+"10",
+"10.5",
 "11",
-"13"
+"11.5",
+"12",
+"13",
+"8",
+"8.5",
+"9",
+"9.5"
 ],
 "m": {}
 },
@@ -24255,7 +24262,7 @@
 "9.5"
 ],
 "m": {
-"9": 1
+"9": 2
 }
 },
 "Innercity Skate::10165295939863": {
@@ -24352,7 +24359,7 @@
 "9.5"
 ],
 "m": {
-"9.5": 1
+"9.5": 2
 }
 },
 "Innercity Skate::8749993197847": {
@@ -39555,12 +39562,8 @@
 "m": {}
 },
 "Skatepark of Tampa::11024142270737": {
-"l": [
-"Grand Purple/ Black"
-],
-"m": {
-"Grand Purple/ Black": 2
-}
+"l": [],
+"m": {}
 },
 "Skatepark of Tampa::11013972164881": {
 "l": [],
