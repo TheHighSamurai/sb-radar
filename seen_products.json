@@ -713,6 +713,7 @@
 "Black Sheep NC::7688002764846",
 "Black Sheep NC::7688558084142",
 "Black Sheep NC::7688803418158",
+"Black Sheep NC::7706146471982",
 "Blacklist::15415934779625",
 "Blacklist::15449188368617",
 "Blacklist::15473701421289",
@@ -11154,6 +11155,15 @@
 "sizes": "Black",
 "link": "https://undergroundskateshop.com/products/nike-sb-af1-yuto-longsleeve-t-shirt-black",
 "image": "https://cdn.shopify.com/s/files/1/0270/0309/files/NikeSBAF1YutoLongsleeveT-Shirt-BlackFront.jpg?v=1796239217",
+"local": false
+},
+{
+"store": "Black Sheep NC",
+"title": "Nike SB Yuto Horigome Denim Skate Pants Obsidian",
+"price": "199.95",
+"sizes": "30, 32, 34, 36",
+"link": "https://blacksheepskateshop.com/products/nike-sb-yuto-horigome-denim-skate-pants-obsidian",
+"image": "https://cdn.shopify.com/s/files/1/1696/5669/files/D6_IQ6992-451_PHSYM001_4X5-2000.png?v=1796240031",
 "local": false
 }
 ],
@@ -36022,7 +36032,9 @@
 "M8.5 / W10",
 "M9.5 / W11"
 ],
-"m": {}
+"m": {
+"M10 / W11.5": 1
+}
 },
 "Overload::9592804442359": {
 "l": [
