@@ -40424,13 +40424,10 @@
 "l": [
 "10",
 "10.5",
-"11",
 "9",
 "9.5"
 ],
-"m": {
-"11": 2
-}
+"m": {}
 },
 "Bluetile Skateboards::9309556736226": {
 "l": [],
@@ -61224,17 +61221,6 @@
 }
 },
 "msgs": {
-"1574990799001751580": {
-"cid": "1550909316897177842",
-"keys": [
-"s:FQ8249-101",
-"t:dunk low retro lifestyle white light pumice",
-"p:Shoe Palace::7474999558350"
-],
-"title": "Dunk Low Retro Mens Lifestyle Shoes (White/Light Pumice)",
-"t": 1795577469,
-"link": "https://www.shoepalace.com/products/nike-fq8249-101-dunk-low-retro-mens-lifestyle-shoes-white-light-pumice"
-},
 "1575038637115052134": {
 "cid": "1550909316897177842",
 "keys": [
