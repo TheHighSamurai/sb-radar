@@ -8665,6 +8665,7 @@
 "Skaters Advocate::8804190191850",
 "Skaters Advocate::8811006427370",
 "Skaters Advocate::8818615976170",
+"Skaters Advocate::8827983200490",
 "Sneaker Politics::7414416277692",
 "Sneaker Politics::7514910785724",
 "Sneaker Politics::8741505827004",
@@ -11176,6 +11177,15 @@
 "sizes": "Black",
 "link": "https://undergroundskateshop.com/products/nike-sb-yuto-jersey-black",
 "image": "https://cdn.shopify.com/s/files/1/0270/0309/files/NikeSBYutoJersey-BlackFront.jpg?v=1796240612",
+"local": false
+},
+{
+"store": "Skaters Advocate",
+"title": "Nike SB Yuto Short-Sleeve Skate Jersey - Black / Pink",
+"price": "94.99",
+"sizes": "Large, x large, Small, Medium",
+"link": "https://skatersadvocate.com/products/nike-sb-long-sleeve-skate-jersey-black-black-copy",
+"image": "https://cdn.shopify.com/s/files/1/0635/4885/0410/files/AURORA_IM5465-010_PHSYM001-2000.webp?v=1796079754",
 "local": false
 }
 ],
@@ -61267,16 +61277,6 @@
 }
 },
 "msgs": {
-"1575294015769808937": {
-"cid": "1562917305531506738",
-"keys": [
-"s:HF7386-003",
-"p:Mainland::8648110145621"
-],
-"title": "Nike SB Zoom Tennis Classic Skate Shoes",
-"t": 1795649761,
-"link": "https://mainlandskateandsurf.com/products/nike-sb-zoom-tennis-classic-skate-shoes"
-},
 "1575297801515048982": {
 "cid": "1562917305531506738",
 "keys": [
