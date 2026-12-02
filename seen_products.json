@@ -11995,7 +11995,7 @@
 "Innercity Skate::9591429071127": true,
 "Innercity Skate::9607696908567": true,
 "Innercity Skate::9638666404119": true,
-"Innercity Skate::9699365454103": true,
+"Innercity Skate::9699365454103": false,
 "Innercity Skate::9717318123799": true,
 "Pharmacy Temecula::7657458597970": true,
 "Pharmacy Temecula::7656589852754": true,
@@ -17651,8 +17651,7 @@
 "Drift House::9327544467711": 1,
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
-"Drift House::9600198246655": 1,
-"Innercity Skate::9699365454103": 2
+"Drift House::9600198246655": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -24280,14 +24279,11 @@
 "Innercity Skate::10134885007639": {
 "l": [
 "10",
-"10.5",
 "11",
 "12",
 "9"
 ],
-"m": {
-"10.5": 2
-}
+"m": {}
 },
 "Innercity Skate::9865666855191": {
 "l": [
@@ -24582,12 +24578,8 @@
 "m": {}
 },
 "Innercity Skate::9699365454103": {
-"l": [
-"10.5"
-],
-"m": {
-"10.5": 2
-}
+"l": [],
+"m": {}
 },
 "Innercity Skate::9717318123799": {
 "l": [
