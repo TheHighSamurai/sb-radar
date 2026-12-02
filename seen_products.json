@@ -9883,6 +9883,7 @@
 "Underground Skateshop::8356090052808",
 "Underground Skateshop::8358946013384",
 "Underground Skateshop::8358949388488",
+"Underground Skateshop::8358954795208",
 "Unheardof::10434272985253",
 "Unheardof::10434274361509",
 "Unheardof::10438519029925",
@@ -11165,6 +11166,15 @@
 "sizes": "30, 32, 34, 36",
 "link": "https://blacksheepskateshop.com/products/nike-sb-yuto-horigome-denim-skate-pants-obsidian",
 "image": "https://cdn.shopify.com/s/files/1/1696/5669/files/D6_IQ6992-451_PHSYM001_4X5-2000.png?v=1796240031",
+"local": false
+},
+{
+"store": "Underground Skateshop",
+"title": "Nike SB Yuto Jersey - Black",
+"price": "95.00",
+"sizes": "Black",
+"link": "https://undergroundskateshop.com/products/nike-sb-yuto-jersey-black",
+"image": "https://cdn.shopify.com/s/files/1/0270/0309/files/NikeSBYutoJersey-BlackFront.jpg?v=1796240612",
 "local": false
 }
 ],
