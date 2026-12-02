@@ -17397,7 +17397,7 @@
 "Undefeated::6702825111813": false,
 "Geometric Skate Shop::15419046691091": true,
 "Time Machine::8687794618518": true,
-"Overload::10040087871735": true,
+"Overload::10040087871735": false,
 "Innercity Skate::15478570090775": true,
 "Bluetile Skateboards::9174766092514": false,
 "Kinetic::8125922148454": true,
@@ -17693,8 +17693,7 @@
 "Drift House::9327544467711": 1,
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
-"Drift House::9600198246655": 1,
-"Overload::10040087871735": 2
+"Drift House::9600198246655": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -24661,7 +24660,9 @@
 "11",
 "13"
 ],
-"m": {}
+"m": {
+"10.5": 1
+}
 },
 "Coureur Goods::9703201865983": {
 "l": [
@@ -56194,12 +56195,8 @@
 "m": {}
 },
 "Overload::10040087871735": {
-"l": [
-"M9.5 / W11"
-],
-"m": {
-"M9.5 / W11": 2
-}
+"l": [],
+"m": {}
 },
 "Innercity Skate::15478570090775": {
 "l": [
