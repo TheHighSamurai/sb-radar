@@ -15344,7 +15344,7 @@
 "Kinetic::15414625599590": true,
 "Geometric Skate Shop::15417104335123": true,
 "Geometric Skate Shop::15417110692115": true,
-"Labor Skate Shop::15436762120294": true,
+"Labor Skate Shop::15436762120294": false,
 "Overload::10157022773495": true,
 "Flatspot::15851366613365": true,
 "Embassy::15409932173367": false,
@@ -17651,8 +17651,7 @@
 "Drift House::9327544467711": 1,
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
-"Drift House::9600198246655": 1,
-"Labor Skate Shop::15436762120294": 2
+"Drift House::9600198246655": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -46425,14 +46424,8 @@
 "m": {}
 },
 "Labor Skate Shop::15436762120294": {
-"l": [
-"10",
-"9.5"
-],
-"m": {
-"10": 2,
-"9.5": 2
-}
+"l": [],
+"m": {}
 },
 "NJ Skateshop::8678870777890": {
 "l": [],
@@ -52230,7 +52223,9 @@
 "8.5",
 "9.5"
 ],
-"m": {}
+"m": {
+"7": 1
+}
 },
 "Extra Butter::8735956926647": {
 "l": [],
