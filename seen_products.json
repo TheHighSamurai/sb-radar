@@ -7301,6 +7301,8 @@
 "Pawnshop Skate::15943778500768",
 "Pawnshop Skate::15953317396640",
 "Pawnshop Skate::15971803824288",
+"Pawnshop Skate::16015292596384",
+"Pawnshop Skate::16018668093600",
 "People Skate and Snowboard::15420133146839",
 "People Skate and Snowboard::15420144353495",
 "People Skate and Snowboard::15420226011351",
@@ -11228,6 +11230,24 @@
 "sizes": "None purchasable yet \u2014 will alert when sizes unlock",
 "link": "https://skateparkoftampa.com/products/nike-sb-enforcer-longsleeve-skate-jersey",
 "image": "https://cdn.shopify.com/s/files/1/0783/8856/0145/files/ENFORCERL_SJERSEY.jpg?v=1796320778",
+"local": false
+},
+{
+"store": "Pawnshop Skate",
+"title": "Nike SB Fleece Pull Over Hoodie",
+"price": "85.00",
+"sizes": "Medium",
+"link": "https://pawnshopskate.com/products/nike-sb-fleece-pull-over-hoodie",
+"image": "https://cdn.shopify.com/s/files/1/0628/0852/2912/files/Photoroom_20261203_141331.jpg?v=1796337205",
+"local": false
+},
+{
+"store": "Pawnshop Skate",
+"title": "Nike SB Yuto Short Sleeve Skate Jersey",
+"price": "95.00",
+"sizes": "Large, Medium, X Large",
+"link": "https://pawnshopskate.com/products/nike-sb-yuto-short-sleeve-skate-jersey",
+"image": "https://cdn.shopify.com/s/files/1/0628/0852/2912/files/Photoroom_20261203_124858.jpg?v=1796337169",
 "local": false
 }
 ],
@@ -17750,8 +17770,8 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"Bodega::8270832664650": 1,
-"Bodega::8226880651338": 1
+"Bodega::8270832664650": 2,
+"Bodega::8226880651338": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -28514,16 +28534,13 @@
 },
 "Black Sheep NC::7641653084206": {
 "l": [
-"10.0",
 "10.5",
 "11.0",
 "11.5",
 "12.0",
 "13.0"
 ],
-"m": {
-"10.0": 2
-}
+"m": {}
 },
 "Black Sheep NC::7616313458734": {
 "l": [
@@ -48905,7 +48922,7 @@
 "BLK/MULTI-HT PNCH"
 ],
 "m": {
-"BLK/MULTI-HT PNCH": 1
+"BLK/MULTI-HT PNCH": 2
 }
 },
 "Bodega::8226880651338": {
@@ -48913,7 +48930,7 @@
 "PRPL/BLUE/SAIL"
 ],
 "m": {
-"PRPL/BLUE/SAIL": 1
+"PRPL/BLUE/SAIL": 2
 }
 },
 "Bodega::7894253273162": {
