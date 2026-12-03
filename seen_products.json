@@ -9306,6 +9306,7 @@
 "Theory Skate Shop::15498247405755",
 "Theory Skate Shop::15525438193851",
 "Theory Skate Shop::15533682491579",
+"Theory Skate Shop::15555319627963",
 "Theory Skate Shop::7910930186427",
 "Theory Skate Shop::7910936936635",
 "Theory Skate Shop::7914806542523",
@@ -11186,6 +11187,15 @@
 "sizes": "Large, x large, Small, Medium",
 "link": "https://skatersadvocate.com/products/nike-sb-long-sleeve-skate-jersey-black-black-copy",
 "image": "https://cdn.shopify.com/s/files/1/0635/4885/0410/files/AURORA_IM5465-010_PHSYM001-2000.webp?v=1796079754",
+"local": false
+},
+{
+"store": "Theory Skate Shop",
+"title": "Nike SB Mens Yuto Denim Pant (Obsidian)",
+"price": "200.00",
+"sizes": "28, 32, 34, 36",
+"link": "https://theoryskate.com/products/nike-sb-loose-denim-skate-pants-light-smoke-grey-copy",
+"image": "https://cdn.shopify.com/s/files/1/0411/9855/1205/files/NIKESBYUTODENIMSKATEPANTS-OBSIDIANIQ6992-4512.webp?v=1796314442",
 "local": false
 }
 ],
