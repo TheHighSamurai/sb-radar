@@ -713,6 +713,7 @@
 "Black Sheep NC::7688002764846",
 "Black Sheep NC::7688558084142",
 "Black Sheep NC::7688803418158",
+"Black Sheep NC::7692096307246",
 "Black Sheep NC::7706146471982",
 "Blacklist::15415934779625",
 "Blacklist::15449188368617",
@@ -17721,7 +17722,8 @@
 "Sneaker Politics::9263509143740": false,
 "Kinetic::8121846595686": true,
 "Innercity Skate::15596018368791": true,
-"Skatepark of Tampa::15560967127313": false
+"Skatepark of Tampa::15560967127313": false,
+"Black Sheep NC::7692096307246": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -31417,7 +31419,9 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"7.5": 1
+}
 },
 "Geometric Skate Shop::10472320663827": {
 "l": [],
@@ -58780,6 +58784,22 @@
 "Skatepark of Tampa::15560967127313": {
 "l": [],
 "m": {}
+},
+"Black Sheep NC::7692096307246": {
+"l": [
+"10.0",
+"10.5",
+"11.0",
+"11.5",
+"12.0",
+"13.0",
+"15.0",
+"8.0",
+"8.5",
+"9.0",
+"9.5"
+],
+"m": {}
 }
 },
 "muted": {
@@ -61857,6 +61877,17 @@
 "title": "Dunk Low Protro (Fierce Purple/Blue Lagoon/Sail)",
 "t": 1796324162,
 "link": "https://www.corporategotem.com/products/dunk-low-protro-fierce-purple-blue-lagoon-sail"
+},
+"1578140328269975583": {
+"cid": "1562917305531506738",
+"keys": [
+"s:IU7852-300",
+"t:x paisaboys paul rodriguez p rod zoom air low qs scorpion green apple bright cactus varsity red",
+"p:Black Sheep NC::7692096307246"
+],
+"title": "Nike SB x PaisaBoys Paul Rodriguez P-Rod Zoom Air Low QS \"Scorpion\" Green Apple - Bright Cactus - Varsity Red",
+"t": 1796328375,
+"link": "https://blacksheepskateshop.com/products/nike-sb-x-paisaboys-paul-rodriguez-p-rod-zoom-air-low-qs-scorpion-green-apple-bright-cactus-varsity-red"
 }
 },
 "nike_dunk_seeded": true,
