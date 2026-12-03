@@ -13487,7 +13487,7 @@
 "Rock City Kicks::8780825985182": true,
 "Rock City Kicks::8780833915038": true,
 "Rock City Kicks::8776147501214": true,
-"Rock City Kicks::8667605958814": true,
+"Rock City Kicks::8667605958814": false,
 "Rock City Kicks::8665092456606": true,
 "Rock City Kicks::8617807282334": true,
 "Rock City Kicks::8580680253598": false,
@@ -17705,8 +17705,7 @@
 "Drift House::9327544467711": 1,
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
-"Drift House::9600198246655": 1,
-"Rock City Kicks::8667605958814": 2
+"Drift House::9600198246655": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -26240,12 +26239,8 @@
 "m": {}
 },
 "Rock City Kicks::8667605958814": {
-"l": [
-"8.5"
-],
-"m": {
-"8.5": 2
-}
+"l": [],
+"m": {}
 },
 "Rock City Kicks::8665092456606": {
 "l": [
