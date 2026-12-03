@@ -15956,8 +15956,8 @@
 "Concepts::8072525185087": false,
 "Concepts::8072476164159": false,
 "Concepts::8072541667391": false,
-"Bodega::8270832664650": true,
-"Bodega::8226880651338": true,
+"Bodega::8270832664650": false,
+"Bodega::8226880651338": false,
 "Bodega::7894253273162": false,
 "Bodega::8030872272970": false,
 "Bodega::8042098360394": false,
@@ -17769,9 +17769,7 @@
 "Drift House::9327544467711": 1,
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
-"Drift House::9600198246655": 1,
-"Bodega::8270832664650": 2,
-"Bodega::8226880651338": 2
+"Drift House::9600198246655": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -48918,20 +48916,12 @@
 "m": {}
 },
 "Bodega::8270832664650": {
-"l": [
-"BLK/MULTI-HT PNCH"
-],
-"m": {
-"BLK/MULTI-HT PNCH": 2
-}
+"l": [],
+"m": {}
 },
 "Bodega::8226880651338": {
-"l": [
-"PRPL/BLUE/SAIL"
-],
-"m": {
-"PRPL/BLUE/SAIL": 2
-}
+"l": [],
+"m": {}
 },
 "Bodega::7894253273162": {
 "l": [],
