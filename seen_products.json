@@ -8416,6 +8416,7 @@
 "Skatepark of Tampa::15560961229073",
 "Skatepark of Tampa::15560962670865",
 "Skatepark of Tampa::15560965390609",
+"Skatepark of Tampa::15560967127313",
 "Skatepark of Tampa::9228785123601",
 "Skatepark of Tampa::9228793708817",
 "Skatepark of Tampa::9228931432721",
@@ -17719,7 +17720,8 @@
 "Innercity Skate::9927286292759": true,
 "Sneaker Politics::9263509143740": false,
 "Kinetic::8121846595686": true,
-"Innercity Skate::15596018368791": true
+"Innercity Skate::15596018368791": true,
+"Skatepark of Tampa::15560967127313": false
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -58788,6 +58790,10 @@
 "9",
 "9.5"
 ],
+"m": {}
+},
+"Skatepark of Tampa::15560967127313": {
+"l": [],
 "m": {}
 }
 },
