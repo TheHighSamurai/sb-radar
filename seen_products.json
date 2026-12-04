@@ -5203,6 +5203,7 @@
 "Geometric Skate Shop::15512613880083",
 "Geometric Skate Shop::15515019477267",
 "Geometric Skate Shop::15515366195475",
+"Geometric Skate Shop::15526536118547",
 "Geometric Skate Shop::4486451134518",
 "Geometric Skate Shop::4905904963638",
 "Geometric Skate Shop::6789652611126",
@@ -8112,6 +8113,7 @@
 "Shoe Palace::8839675248846",
 "Shoe Palace::8855807197390",
 "Shoe Palace::8870606110926",
+"Shoe Palace::8880122134734",
 "Sixes and Sevens::10307807510697",
 "Sixes and Sevens::10313015328937",
 "Sixes and Sevens::8375088414889",
@@ -17391,7 +17393,9 @@
 "Stolen Skate Shop::8734212980780": true,
 "Swellophonic::7707494645842": false,
 "Icon Boardshop::15532642959656": false,
-"The Block Skate Supply::15526289375447": true
+"The Block Skate Supply::15526289375447": true,
+"Geometric Skate Shop::15526536118547": true,
+"Shoe Palace::8880122134734": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -42885,7 +42889,9 @@
 "13.0",
 "15.0"
 ],
-"m": {}
+"m": {
+"10.0": 1
+}
 },
 "CCS::8447107629239": {
 "l": [
@@ -58578,7 +58584,9 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"12": 1
+}
 },
 "Swellophonic::7707494645842": {
 "l": [],
@@ -58592,6 +58600,37 @@
 "l": [
 "10.5",
 "11"
+],
+"m": {}
+},
+"Geometric Skate Shop::15526536118547": {
+"l": [
+"10",
+"10.5",
+"11",
+"11.5",
+"12",
+"13",
+"14",
+"15",
+"8",
+"8.5",
+"9",
+"9.5"
+],
+"m": {}
+},
+"Shoe Palace::8880122134734": {
+"l": [
+"10",
+"10.5",
+"11",
+"12",
+"13",
+"8",
+"8.5",
+"9",
+"9.5"
 ],
 "m": {}
 }
@@ -62005,6 +62044,16 @@
 "title": "Nike SB Paul Rodriguez x Paisaboys",
 "t": 1796403067,
 "link": "https://theoryskate.com/products/nike-sb-paul-rodriguez-x-paisaboys"
+},
+"1578475000518942781": {
+"cid": "1562917305531506738",
+"keys": [
+"t:zoom air paul rodriguez 1 x paisa boys",
+"p:Geometric Skate Shop::15526536118547"
+],
+"title": "Nike SB Zoom Air Paul Rodriguez 1 X Paisa Boys",
+"t": 1796408167,
+"link": "https://geometricskateshop.com/products/nike-sb-zoom-air-paul-rodriguez-1-x-paisa-boys"
 }
 },
 "nike_dunk_seeded": true,
