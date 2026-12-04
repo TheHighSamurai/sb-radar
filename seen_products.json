@@ -58855,7 +58855,12 @@
 },
 "Theory Skate Shop::15552940998843": {
 "l": [
+"M10.5/W12.5",
 "M10/W12",
+"M11/W13",
+"M12/W14",
+"M5.5/W7",
+"M6.5/W8.5",
 "M9.5/W11.5",
 "M9/W11"
 ],
@@ -62021,6 +62026,15 @@
 "title": "Green Apple Bright Cactus IU7852300 Paul Rodriguez Zoom Air Low Nike SB Skateboarding Shoes",
 "t": 1796390167,
 "link": "https://southsideskateshop.com/products/green-apple-bright-cactus-iu7852300-paul-rodriguez-zoom-air-low-suede-skateboarding-shoes"
+},
+"1578424961536626791": {
+"cid": "1562917305531506738",
+"keys": [
+"p:Theory Skate Shop::15552940998843"
+],
+"title": "Nike SB Paul Rodriguez x Paisaboys",
+"t": 1796396237,
+"link": "https://theoryskate.com/products/nike-sb-paul-rodriguez-x-paisaboys"
 }
 },
 "nike_dunk_seeded": true,
