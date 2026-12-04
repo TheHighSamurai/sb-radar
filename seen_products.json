@@ -398,6 +398,7 @@
 "510 Skateboarding::15443524354153",
 "510 Skateboarding::15443556860009",
 "510 Skateboarding::15454308827241",
+"510 Skateboarding::15487609471081",
 "510 Skateboarding::6740432355433",
 "510 Skateboarding::6894961852521",
 "510 Skateboarding::6942032560233",
@@ -1575,6 +1576,7 @@
 "Civil::15611826536736",
 "Civil::15611952202016",
 "Civil::15611955904800",
+"Civil::15621565940000",
 "Civil::15640567808288",
 "Civil::15641218449696",
 "Civil::15646333698336",
@@ -1875,6 +1877,7 @@
 "Coureur Goods::10476446712063",
 "Coureur Goods::10476459884799",
 "Coureur Goods::10476466045183",
+"Coureur Goods::10476466503935",
 "Coureur Goods::8121970327807",
 "Coureur Goods::8121970950399",
 "Coureur Goods::8375408197887",
@@ -2317,6 +2320,7 @@
 "Deli Skate Supply::15404551176441",
 "Deli Skate Supply::15406854373625",
 "Deli Skate Supply::15409549476089",
+"Deli Skate Supply::15439493136633",
 "Deli Skate Supply::7537686020345",
 "Deli Skate Supply::7542392422649",
 "Deli Skate Supply::7772859564281",
@@ -6172,6 +6176,7 @@
 "Mainland::8648082882645",
 "Mainland::8648110145621",
 "Mainland::8648152973397",
+"Mainland::8661363621973",
 "NJ Skateshop::15396784046114",
 "NJ Skateshop::15419208990754",
 "NJ Skateshop::15421473587234",
@@ -6486,6 +6491,7 @@
 "No-Comply::15490926608569",
 "No-Comply::15491009249465",
 "No-Comply::15509646770361",
+"No-Comply::15541777727673",
 "No-Comply::15566280589497",
 "No-Comply::15566312243385",
 "No-Comply::15566344585401",
@@ -7939,6 +7945,7 @@
 "Seasons Skate Shop::10480856727810",
 "Seasons Skate Shop::10520906629378",
 "Seasons Skate Shop::10520963678466",
+"Seasons Skate Shop::10557921788162",
 "Seasons Skate Shop::8001557987586",
 "Seasons Skate Shop::9113496781058",
 "Seasons Skate Shop::9123955081474",
@@ -9577,6 +9584,7 @@
 "Travel Skate Shop::15512879464525",
 "Travel Skate Shop::15512882020429",
 "Travel Skate Shop::15512908202061",
+"Travel Skate Shop::15553283162189",
 "Travel Skate Shop::4917561032781",
 "Travel Skate Shop::6697500115021",
 "Travel Skate Shop::6801739186253",
@@ -10860,406 +10868,9 @@
 "Xhibition",
 "Xtreme"
 ],
-"weekly_digest": [
-{
-"store": "Coureur Goods",
-"title": "Nike SB Kyle Wilson Tee Black",
-"price": "50.00",
-"sizes": "None purchasable yet \u2014 will alert when sizes unlock",
-"link": "https://coureurgoods.com/products/nike-sb-kyle-wilson-tee-black",
-"image": "https://cdn.shopify.com/s/files/1/0594/3915/3321/files/nike-sb-kyle-wilson-tee-black-tees-coureur-goods-304983.jpg?v=1795812010",
-"local": false
-},
-{
-"store": "Coureur Goods",
-"title": "Nike SB Stitch Woven Top Dark Russet/Black/White",
-"price": "110.00",
-"sizes": "S, M, L",
-"link": "https://coureurgoods.com/products/niek-sb-stitch-woven-top-dark-russet-black-white",
-"image": "https://cdn.shopify.com/s/files/1/0594/3915/3321/files/nike-sb-stitch-woven-top-dark-russetblackwhite-jackets-nike-sb-392616.webp?v=1795812212",
-"local": false
-},
-{
-"store": "Kinetic",
-"title": "Nike SB Yuto Long Sleeve T-Shirt (Black)",
-"price": "55.00",
-"sizes": "M, XL, L",
-"link": "https://kineticskateboarding.com/products/nike-sb-yuto-long-sleeve-t-shirt-black",
-"image": null,
-"local": false
-},
-{
-"store": "No-Comply",
-"title": "Nike SB x Yuto Horigome Denim Skate Pants - Blue",
-"price": "200.00",
-"sizes": "30\", 32\", 34\"",
-"link": "https://www.nocomplyatx.com/products/nike-sb-x-yuto-horigome-denim-skate-pants-obsidian-blue-iq6992-451",
-"image": "https://cdn.shopify.com/s/files/1/2919/3396/files/D6_IQ6992-451_PHSBM001_4X5-2000.webp?v=1795891926",
-"local": false
-},
-{
-"store": "Skaters Advocate",
-"title": "Nike SB Long Sleeve Skate Jersey - Black/Black Sale price",
-"price": "124.99",
-"sizes": "Large, x large, Medium, Small",
-"link": "https://skatersadvocate.com/products/nike-sb-stripped-long-sleeve-t-shirt-midnight-navy-gorge-green-copy",
-"image": "https://cdn.shopify.com/s/files/1/0635/4885/0410/files/AURORA_IM5426-010_PHSBM001-2000.webp?v=1795648296",
-"local": false
-},
-{
-"store": "Coureur Goods",
-"title": "Nike SB Yuto Skate Jersey Black/Anthracite",
-"price": "95.00",
-"sizes": "None purchasable yet \u2014 will alert when sizes unlock",
-"link": "https://coureurgoods.com/products/nike-sb-yuto-skate-jersey-black-anthracite",
-"image": "https://cdn.shopify.com/s/files/1/0594/3915/3321/files/nike-sb-yuto-skate-jersey-blackanthracite-tees-nike-sb-498053.webp?v=1795812267",
-"local": false
-},
-{
-"store": "Olympia Skate Shop",
-"title": "NIKE SB APPAREL STRAIGHT LEG CHINO",
-"price": "80.00",
-"sizes": "34, 36",
-"link": "https://olympiaskateshop.com/products/nike-sb-apparel-straight-leg-chino",
-"image": "https://cdn.shopify.com/s/files/1/0691/0414/0595/files/5-11-23-Nike-SB-Loose-Pant-Tan-2El-Chino_1100x_2b67834c-0763-46ec-a9b3-8ca4ea344a66.jpg?v=1699656727",
-"local": false
-},
-{
-"store": "Embassy",
-"title": "Nike SB Yuto Short-Sleeve Skate Jersey - Black/Anthracite",
-"price": "95.00",
-"sizes": "Black/Anthracite",
-"link": "https://embassyboardshop.com/products/nike-sb-yuto-short-sleeve-skate-jersey-black-anthracite",
-"image": "https://cdn.shopify.com/s/files/1/2032/9159/files/YutoShort-SleeveSkateJersey_1.png?v=1796061986",
-"local": false
-},
-{
-"store": "Olympia Skate Shop",
-"title": "NIKE SB SWITCH WOVEN TOP BURNT ORGANGE",
-"price": "110.00",
-"sizes": "S, L",
-"link": "https://olympiaskateshop.com/products/nike-sb-switch-woven-top-burnt-organge",
-"image": "https://cdn.shopify.com/s/files/1/0691/0414/0595/files/image_b10e0232-b5dd-4ec1-a457-a5e743772000.webp?v=1796062617",
-"local": false
-},
-{
-"store": "Embassy",
-"title": "Nike SB Yuto Long-Sleeve Skate T-Shirt - Black",
-"price": "55.00",
-"sizes": "Black",
-"link": "https://embassyboardshop.com/products/nike-sb-yuto-long-sleeve-skate-t-shirt-black",
-"image": "https://cdn.shopify.com/s/files/1/2032/9159/files/NikeSBYutoLong-SleeveSkateT-Shirt_9.png?v=1796063288",
-"local": false
-},
-{
-"store": "Stolen Skate Shop",
-"title": "Nike SB - Yuto Horigome Denim Skate Pant - ( Obsidian )",
-"price": "200.00",
-"sizes": "32, 34, 36",
-"link": "https://stolenskateshop.com/products/nike-sb-yuto-horigome-denim-skate-pant-obsidian",
-"image": "https://cdn.shopify.com/s/files/1/0359/9279/7228/files/yutopant.png?v=1796065194",
-"local": false
-},
-{
-"store": "Olympia Skate Shop",
-"title": "NIKE SB YUTO LS TEE BLACK",
-"price": "55.00",
-"sizes": "XL, L, M, S",
-"link": "https://olympiaskateshop.com/products/nike-sb-yuto-ls-tee-black",
-"image": "https://cdn.shopify.com/s/files/1/0691/0414/0595/files/IMG_1301.webp?v=1796066103",
-"local": false
-},
-{
-"store": "Olympia Skate Shop",
-"title": "NIKE SB YUTO DENIM PANT SAKURA",
-"price": "200.00",
-"sizes": "30, 32, 34",
-"link": "https://olympiaskateshop.com/products/nike-sb-yuto-denim-pant-sakura",
-"image": "https://cdn.shopify.com/s/files/1/0691/0414/0595/files/NIKESBYUTODENIMSKATEPANTS-OBSIDIANIQ6992-451_grande_f76deb02-15e1-4d5f-8d83-e7a89391ddd9.webp?v=1796066668",
-"local": false
-},
-{
-"store": "35th North",
-"title": "Nike SB Kyle Wilson Tee - White",
-"price": "50.00",
-"sizes": "L, S, XL, M",
-"link": "https://35thnorth.com/products/nike-sb-kyle-wilson-tee-white",
-"image": "https://cdn.shopify.com/s/files/1/0248/7857/9748/files/nike-sb-nike-sb-tee-kyle-wilson-s-s-white.webp?v=1796075403",
-"local": false
-},
-{
-"store": "35th North",
-"title": "Nike SB Kyle Wilson Tee - Black",
-"price": "50.00",
-"sizes": "L, S, XL, M",
-"link": "https://35thnorth.com/products/nike-sb-kyle-wilson-tee-black",
-"image": "https://cdn.shopify.com/s/files/1/0248/7857/9748/files/nike-sb-nike-sb-tee-kyle-wilson-s-s-black.webp?v=1796074987",
-"local": false
-},
-{
-"store": "35th North",
-"title": "Nike SB Switch Woven Jacket - Dark Russet",
-"price": "110.00",
-"sizes": "XL, L, M",
-"link": "https://35thnorth.com/products/nike-sb-switch-woven-jacket-dark-russet",
-"image": "https://cdn.shopify.com/s/files/1/0248/7857/9748/files/nikeSBswitchdrillwoventopdarkrusset_1100x_9efb5aa6-07db-4f22-aa83-b2ff3596c000.webp?v=1796077653",
-"local": false
-},
-{
-"store": "Rock City Kicks",
-"title": "Nike SB Skate T-Shirt (White)",
-"price": "45.00",
-"sizes": "XL, L, M",
-"link": "https://rockcitykicks.com/products/nike-sb-skate-t-shirt-white-1",
-"image": "https://cdn.shopify.com/s/files/1/0208/4764/files/NikeSBSkateT-Shirt_White_IW3134-1001.jpg?v=1796098075",
-"local": false
-},
-{
-"store": "No-Comply",
-"title": "Nike SB Bleacher Crew Skate Sweatshirt - Blue",
-"price": "75.00",
-"sizes": "M, L",
-"link": "https://www.nocomplyatx.com/products/nike-sb-bleacher-crew-skate-sweatshirt-blue-iq6568-477",
-"image": "https://cdn.shopify.com/s/files/1/2919/3396/files/AURORA_IQ6568-477_PHSFM001-2000.webp?v=1796147215",
-"local": false
-},
-{
-"store": "No-Comply",
-"title": "Nike SB x Yuto Horigome Air Force Long Sleeve Tee Shirt - Black",
-"price": "55.00",
-"sizes": "S, L, M, XL",
-"link": "https://www.nocomplyatx.com/products/nike-sb-x-yuto-horigome-air-force-long-sleeve-tee-shirt-black-io1581-010",
-"image": "https://cdn.shopify.com/s/files/1/2919/3396/files/AURORA_IO1581-010_PHSFM001-2000.webp?v=1796147433",
-"local": false
-},
-{
-"store": "No-Comply",
-"title": "Nike SB x Yuto Horigome Short Sleeve Skate Jersey - Black",
-"price": "95.00",
-"sizes": "S, M, XL",
-"link": "https://www.nocomplyatx.com/products/nike-sb-x-yuto-horigome-short-sleeve-skate-jersey-black-anthracite-im5465-010",
-"image": "https://cdn.shopify.com/s/files/1/2919/3396/files/D6_IM5465-010_PHSFM001_4X5-2000.webp?v=1796147741",
-"local": false
-},
-{
-"store": "The Block Skate Supply",
-"title": "Nike SB - Long Sleeve Skate Jersey - Black",
-"price": "124.99",
-"sizes": "Medium, Large, Small",
-"link": "https://theblockskatesupply.com/products/nike-sb-long-sleeve-skate-jersey-black",
-"image": "https://cdn.shopify.com/s/files/1/0694/1995/8487/files/AURORA_IM5426-010_PHSYM001-2000.jpg?v=1796149533",
-"local": false
-},
-{
-"store": "LB Skate",
-"title": "Listen Nike SB Peace Of Brazil Photos 8.25\" Classic Skateboard Deck",
-"price": "119.96",
-"sizes": "Check site",
-"link": "https://lbskate.com/products/listen-nike-sb-peace-of-brazil-photos-8-25-classic-skateboard-deck",
-"image": "https://cdn.shopify.com/s/files/1/0013/8795/4221/files/AF43CA5E-1273-4466-83A4-7EB02C640668.png?v=1776143419",
-"local": false
-},
-{
-"store": "Geometric Skate Shop",
-"title": "Nike SB Yuto Denim Skate Pants - Obsidian",
-"price": "200.00",
-"sizes": "30, 32, 34, 36",
-"link": "https://geometricskateshop.com/products/nike-pants",
-"image": "https://cdn.shopify.com/s/files/1/0101/1915/1673/files/NIKESBYUTODENIMSKATEPANTS-OBSIDIANIQ6992-451_grande_c56cc88e-5bc0-458d-9098-7cff8444b8d3.webp?v=1796152091",
-"local": false
-},
-{
-"store": "Civil",
-"title": "Nike SB Yuto Horigome Nike SB Skate T-Shirt - Black",
-"price": "55.00",
-"sizes": "Small, XXL, XL, Large, Medium",
-"link": "https://wearecivil.com/products/nike-sb-yuto-horigome-nike-sb-skate-t-shirt-black",
-"image": null,
-"local": false
-},
-{
-"store": "Civil",
-"title": "Nike SB Men's Yuto Horigome Denim Skate Pants - Obsidian",
-"price": "200.00",
-"sizes": "30, 32, 34, 36",
-"link": "https://wearecivil.com/products/nike-sb-mens-yuto-horigome-denim-skate-pants-obsidian",
-"image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/D6_IQ6992-451_PHSYM001_4X5-2000.jpg?v=1796155388",
-"local": false
-},
-{
-"store": "Kinetic",
-"title": "Nike SB Yuto Jersey (Black)",
-"price": "95.00",
-"sizes": "L, M",
-"link": "https://kineticskateboarding.com/products/nike-sb-yuto-jersey-black",
-"image": "https://cdn.shopify.com/s/files/1/0267/3063/files/nike-sb-yuto-jersey-black-anthracite--1_1300x1500_crop_center.progressive_03e693e1-2326-420a-a20c-f67e35c6632d.webp?v=1796157742",
-"local": false
-},
-{
-"store": "Southside Boardshop",
-"title": "Yuto Horigome Skate Longsleeve IIO1581010 Black SB Tee Nike SB Skateboarding",
-"price": "55.00",
-"sizes": "LG, XXL, MD, XL",
-"link": "https://southsideskateshop.com/products/skate-longsleeve-iio1581010-black-sb-tee-nike-sb-skateboarding",
-"image": "https://cdn.shopify.com/s/files/1/0488/6482/1414/files/Skate-Longsleeve-IIO1581010-Black-SB-Tee-Nike-SB-Skateboarding-5_760419f0-fa8b-4bed-be88-2db42fe7ad96.jpg?v=1796154461",
-"local": false
-},
-{
-"store": "Southside Boardshop",
-"title": "Yuto Horigome Jersey Black IM5465-010 Top Nike SB Skateboarding",
-"price": "95.00",
-"sizes": "MD, XL, SM, LG, XXL",
-"link": "https://southsideskateshop.com/products/yuto-1-jersey-black-im5465-010-top-nike-sb-skateboarding",
-"image": "https://cdn.shopify.com/s/files/1/0488/6482/1414/files/Yuto-Horigome-Jersey-Black-IM5465-010-Top-Nike-SB-Skateboarding-3.jpg?v=1796152830",
-"local": false
-},
-{
-"store": "Southside Boardshop",
-"title": "Yuto Horigome Denim Skate Pants Sakura Obsidian IQ6992451 Nike SB",
-"price": "200.00",
-"sizes": "34, 36, 38",
-"link": "https://southsideskateshop.com/products/yuto-horigome-denim-pant-obsidian-iq6992451-nike-sb",
-"image": "https://cdn.shopify.com/s/files/1/0488/6482/1414/files/Yuto-Horigome-Denim-Skate-Pants-Sakura-Obsidian-IQ6992451-Nike-SB-2.jpg?v=1796152485",
-"local": false
-},
-{
-"store": "Arts & Rec",
-"title": "Nike SB Yuto Horigome: Yuto Short-Sleeve Skate Jersey - BLACK/ANTHRACITE",
-"price": "95.00",
-"sizes": "X-Large, XXL, Large",
-"link": "https://artsandrecstore.com/products/nike-sb-yuto-horigome-yuto-short-sleeve-skate-jersey-black-anthracite",
-"image": "https://cdn.shopify.com/s/files/1/3043/9188/files/AURORA_IM5465-010_PHSFM001-2000.jpg?v=1796163546",
-"local": true
-},
-{
-"store": "Arts & Rec",
-"title": "Nike SB Yuto Horigome: Skate T-shirt L/S - BLACK",
-"price": "55.00",
-"sizes": "Medium, X-Large, Large",
-"link": "https://artsandrecstore.com/products/nike-sb-yuto-horigome-skate-t-shirt-l-s-black",
-"image": "https://cdn.shopify.com/s/files/1/3043/9188/files/D6_IO1581-010_PHSFM001_4X5-2000.jpg?v=1796163969",
-"local": true
-},
-{
-"store": "Geometric Skate Shop",
-"title": "Nike Sb Kyle Wilson Tee - Black/Green",
-"price": "50.00",
-"sizes": "2XL, L, S, M, XL",
-"link": "https://geometricskateshop.com/products/nike-sb-kyle-wilson-tee-black-green",
-"image": "https://cdn.shopify.com/s/files/1/0101/1915/1673/files/KyleWilsonIW6964_AURORA_IW6964-010_PHSYM001-2000.webp?v=1796074214",
-"local": false
-},
-{
-"store": "Geometric Skate Shop",
-"title": "Nike SB Yuto Long Sleeve - Black",
-"price": "55.00",
-"sizes": "2XL, L, S, M, XL",
-"link": "https://geometricskateshop.com/products/nike-sb-yuto-long-sleeve-black",
-"image": "https://cdn.shopify.com/s/files/1/0101/1915/1673/files/YH_U_NK_SB_LS_TEE_LSE_YUTO_4a619c5a-6fd7-4a8e-90fb-330176cd41ce.avif?v=1796167478",
-"local": false
-},
-{
-"store": "Underground Skateshop",
-"title": "Nike SB Kyle Wilson T-Shirt - Black",
-"price": "50.00",
-"sizes": "Black",
-"link": "https://undergroundskateshop.com/products/nike-sb-kyle-wilson-t-shirt-black",
-"image": "https://cdn.shopify.com/s/files/1/0270/0309/files/NikeSBKyleWilsonT-Shirt-BlackBack.jpg?v=1796238181",
-"local": false
-},
-{
-"store": "Underground Skateshop",
-"title": "Nike SB AF1 Yuto Longsleeve T-Shirt - Black",
-"price": "55.00",
-"sizes": "Black",
-"link": "https://undergroundskateshop.com/products/nike-sb-af1-yuto-longsleeve-t-shirt-black",
-"image": "https://cdn.shopify.com/s/files/1/0270/0309/files/NikeSBAF1YutoLongsleeveT-Shirt-BlackFront.jpg?v=1796239217",
-"local": false
-},
-{
-"store": "Black Sheep NC",
-"title": "Nike SB Yuto Horigome Denim Skate Pants Obsidian",
-"price": "199.95",
-"sizes": "30, 32, 34, 36",
-"link": "https://blacksheepskateshop.com/products/nike-sb-yuto-horigome-denim-skate-pants-obsidian",
-"image": "https://cdn.shopify.com/s/files/1/1696/5669/files/D6_IQ6992-451_PHSYM001_4X5-2000.png?v=1796240031",
-"local": false
-},
-{
-"store": "Underground Skateshop",
-"title": "Nike SB Yuto Jersey - Black",
-"price": "95.00",
-"sizes": "Black",
-"link": "https://undergroundskateshop.com/products/nike-sb-yuto-jersey-black",
-"image": "https://cdn.shopify.com/s/files/1/0270/0309/files/NikeSBYutoJersey-BlackFront.jpg?v=1796240612",
-"local": false
-},
-{
-"store": "Skaters Advocate",
-"title": "Nike SB Yuto Short-Sleeve Skate Jersey - Black / Pink",
-"price": "94.99",
-"sizes": "Large, x large, Small, Medium",
-"link": "https://skatersadvocate.com/products/nike-sb-long-sleeve-skate-jersey-black-black-copy",
-"image": "https://cdn.shopify.com/s/files/1/0635/4885/0410/files/AURORA_IM5465-010_PHSYM001-2000.webp?v=1796079754",
-"local": false
-},
-{
-"store": "Theory Skate Shop",
-"title": "Nike SB Mens Yuto Denim Pant (Obsidian)",
-"price": "200.00",
-"sizes": "28, 32, 34, 36",
-"link": "https://theoryskate.com/products/nike-sb-loose-denim-skate-pants-light-smoke-grey-copy",
-"image": "https://cdn.shopify.com/s/files/1/0411/9855/1205/files/NIKESBYUTODENIMSKATEPANTS-OBSIDIANIQ6992-4512.webp?v=1796314442",
-"local": false
-},
-{
-"store": "Skatepark of Tampa",
-"title": "Nike SB Bleacher Crewneck Sweater",
-"price": "75.00",
-"sizes": "None purchasable yet \u2014 will alert when sizes unlock",
-"link": "https://skateparkoftampa.com/products/nike-sb-bleacher-crewneck-sweater",
-"image": "https://cdn.shopify.com/s/files/1/0783/8856/0145/files/NikeSBBleacherCrewneckSweatshirt-Black_White_1x_1.jpg?v=1796319952",
-"local": false
-},
-{
-"store": "Skatepark of Tampa",
-"title": "Nike SB Solid Break AF1 Skate Polo Shirt",
-"price": "65.00",
-"sizes": "None purchasable yet \u2014 will alert when sizes unlock",
-"link": "https://skateparkoftampa.com/products/nike-sb-solid-break-af1-skate-polo-shirt",
-"image": "https://cdn.shopify.com/s/files/1/0783/8856/0145/files/AF1SolidBreakPoloShirt_Black_1.jpg?v=1796320418",
-"local": false
-},
-{
-"store": "Skatepark of Tampa",
-"title": "Nike SB Enforcer Longsleeve Skate Jersey",
-"price": "125.00",
-"sizes": "None purchasable yet \u2014 will alert when sizes unlock",
-"link": "https://skateparkoftampa.com/products/nike-sb-enforcer-longsleeve-skate-jersey",
-"image": "https://cdn.shopify.com/s/files/1/0783/8856/0145/files/ENFORCERL_SJERSEY.jpg?v=1796320778",
-"local": false
-},
-{
-"store": "Pawnshop Skate",
-"title": "Nike SB Fleece Pull Over Hoodie",
-"price": "85.00",
-"sizes": "Medium",
-"link": "https://pawnshopskate.com/products/nike-sb-fleece-pull-over-hoodie",
-"image": "https://cdn.shopify.com/s/files/1/0628/0852/2912/files/Photoroom_20261203_141331.jpg?v=1796337205",
-"local": false
-},
-{
-"store": "Pawnshop Skate",
-"title": "Nike SB Yuto Short Sleeve Skate Jersey",
-"price": "95.00",
-"sizes": "Large, Medium, X Large",
-"link": "https://pawnshopskate.com/products/nike-sb-yuto-short-sleeve-skate-jersey",
-"image": "https://cdn.shopify.com/s/files/1/0628/0852/2912/files/Photoroom_20261203_124858.jpg?v=1796337169",
-"local": false
-}
-],
+"weekly_digest": [],
 "apparel_seeded": true,
-"last_digest_date": "2026-11-27",
+"last_digest_date": "2026-12-04",
 "stock": {
 "Reset Mercantile::10280071758120": true,
 "Reset Mercantile::10139819737384": true,
@@ -17749,14 +17360,22 @@
 "Sneaker Politics::9263509143740": false,
 "Kinetic::8121846595686": true,
 "Innercity Skate::15596018368791": true,
-"Skatepark of Tampa::15560967127313": false,
+"Skatepark of Tampa::15560967127313": true,
 "Black Sheep NC::7692096307246": true,
-"Bluetile Skateboards::15621100241122": false,
+"Bluetile Skateboards::15621100241122": true,
 "NJ Skateshop::15685777719330": true,
 "Flatspot::15861411545461": true,
 "Flatspot::15850383901045": true,
 "Theory Skate Shop::15552940998843": true,
-"Southside Boardshop::15541263401277": true
+"Southside Boardshop::15541263401277": true,
+"510 Skateboarding::15487609471081": true,
+"Travel Skate Shop::15553283162189": true,
+"Seasons Skate Shop::10557921788162": true,
+"Coureur Goods::10476466503935": true,
+"Deli Skate Supply::15439493136633": true,
+"No-Comply::15541777727673": true,
+"Mainland::8661363621973": true,
+"Civil::15621565940000": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -58782,7 +58401,9 @@
 "m": {}
 },
 "Skatepark of Tampa::15560967127313": {
-"l": [],
+"l": [
+"Green Apple/ Bright Cactus"
+],
 "m": {}
 },
 "Black Sheep NC::7692096307246": {
@@ -58793,19 +58414,29 @@
 "11.5",
 "12.0",
 "13.0",
-"15.0",
 "8.0",
 "8.5",
 "9.0",
 "9.5"
 ],
 "m": {
-"15.0": 2,
-"13.0": 1
+"13.0": 2,
+"8.0": 1
 }
 },
 "Bluetile Skateboards::15621100241122": {
-"l": [],
+"l": [
+"10",
+"10.5",
+"11",
+"11.5",
+"12",
+"13",
+"8",
+"8.5",
+"9",
+"9.5"
+],
 "m": {}
 },
 "NJ Skateshop::15685777719330": {
@@ -58869,6 +58500,111 @@
 "Southside Boardshop::15541263401277": {
 "l": [
 "10",
+"8",
+"8.5",
+"9",
+"9.5"
+],
+"m": {}
+},
+"510 Skateboarding::15487609471081": {
+"l": [
+"10",
+"10.5",
+"11",
+"11.5",
+"12",
+"13",
+"8",
+"8.5",
+"9",
+"9.5"
+],
+"m": {}
+},
+"Travel Skate Shop::15553283162189": {
+"l": [
+"10",
+"10.5",
+"11",
+"11.5",
+"12",
+"13",
+"8",
+"8.5",
+"9",
+"9.5"
+],
+"m": {}
+},
+"Seasons Skate Shop::10557921788162": {
+"l": [
+"10.5",
+"11.5",
+"13",
+"8",
+"8.5",
+"9"
+],
+"m": {}
+},
+"Coureur Goods::10476466503935": {
+"l": [
+"10",
+"10.5",
+"11",
+"11.5",
+"13",
+"9.5"
+],
+"m": {}
+},
+"Deli Skate Supply::15439493136633": {
+"l": [
+"10",
+"10.5",
+"11",
+"11.5",
+"12",
+"13",
+"8",
+"8.5",
+"9",
+"9.5"
+],
+"m": {}
+},
+"No-Comply::15541777727673": {
+"l": [
+"M10.5=W12",
+"M10=W11.5",
+"M11.5=W13",
+"M11=W12.5",
+"M12=W13.5",
+"M13=W14.5",
+"M14=W15.5",
+"M8.5=W10",
+"M9.5=W11",
+"M9=W10.5"
+],
+"m": {}
+},
+"Mainland::8661363621973": {
+"l": [
+"Green Apple/Bright Cactus"
+],
+"m": {}
+},
+"Civil::15621565940000": {
+"l": [
+"10",
+"10.5",
+"11",
+"11.5",
+"12",
+"13",
+"6",
+"7",
 "8",
 "8.5",
 "9",
@@ -62035,6 +61771,113 @@
 "title": "Nike SB Paul Rodriguez x Paisaboys",
 "t": 1796396237,
 "link": "https://theoryskate.com/products/nike-sb-paul-rodriguez-x-paisaboys"
+},
+"1578425975668998376": {
+"cid": "1562917305531506738",
+"keys": [
+"t:paul rodriguez zoom air low cactus",
+"p:510 Skateboarding::15487609471081"
+],
+"title": "Nike SB Paul Rodriguez Zoom Air Low (Cactus)",
+"t": 1796396479,
+"link": "https://510skateboarding.com/products/nike-sb-paul-rodriguez-zoom-air-low-cactus"
+},
+"1578425982358913156": {
+"cid": "1562917305531506738",
+"keys": [
+"s:IU7852-300",
+"t:paul rodriguez air zoom low x paisaboys",
+"p:Travel Skate Shop::15553283162189"
+],
+"title": "Nike SB Paul Rodriguez Air Zoom Low x Paisaboys",
+"t": 1796396480,
+"link": "https://travelskateshop.com/products/nike-sb-paul-rodriguez-air-zoom-low-x-paisaboys"
+},
+"1578425987484360716": {
+"cid": "1562917305531506738",
+"keys": [
+"t:paul rodriguez zoom air low qs",
+"p:Seasons Skate Shop::10557921788162"
+],
+"title": "Nike SB Paul Rodriguez Zoom Air Low QS",
+"t": 1796396481,
+"link": "https://seasonsskateshop.com/products/nike-sb-paul-rodriguez-zoom-air-low-qs"
+},
+"1578425992580440068": {
+"cid": "1562917305531506738",
+"keys": [
+"s:IU7852-300",
+"t:paul rodriguez zoom air low paisa boys green apple bright cactus varsity red",
+"p:Coureur Goods::10476466503935"
+],
+"title": "Nike SB Paul Rodriguez Zoom Air Low Paisa Boys Green Apple/Bright Cactus/Varsity Red",
+"t": 1796396482,
+"link": "https://coureurgoods.com/products/nike-sb-paul-rodriguez-zoom-air-low-paisa-boys-green-apple-bright-cactus-varsity-red"
+},
+"1578425997865390111": {
+"cid": "1562917305531506738",
+"keys": [
+"t:x paisa boys p rod 1 zoom air low green apple bright cactus varsity red",
+"p:Bluetile Skateboards::15621100241122"
+],
+"title": "NIKE SB X PAISA BOYS P-ROD 1 ZOOM AIR LOW GREEN APPLE / BRIGHT CACTUS-VARSITY RED",
+"t": 1796396484,
+"link": "https://bluetilesc.com/products/nike-sb-x-paisa-boys-p-rod-1-zoom-air-low-green-apple-bright-cactus-varsity-red"
+},
+"1578426002747424860": {
+"cid": "1562917305531506738",
+"keys": [
+"s:IU7852-300",
+"t:p rod 1 qs paisa boys imperial blue varsity red",
+"p:Deli Skate Supply::15439493136633"
+],
+"title": "NIKE SB - P-Rod 1 QS \"Paisa Boys\" Imperial Blue/Varsity Red",
+"t": 1796396485,
+"link": "https://deliskatesupply.com/products/nike-sb-p-rod-1-paisa-boys"
+},
+"1578426008216801403": {
+"cid": "1562917305531506738",
+"keys": [
+"s:IU7852-300",
+"t:paul rodriguez zoom air low qs paisa boys",
+"p:Skatepark of Tampa::15560967127313"
+],
+"title": "Nike SB Paul Rodriguez Zoom Air Low QS Paisa Boys Shoes",
+"t": 1796396486,
+"link": "https://skateparkoftampa.com/products/nike-sb-paul-rodriguez-zoom-air-low-qs-paisa-boys-shoes"
+},
+"1578426014193684511": {
+"cid": "1562917305531506738",
+"keys": [
+"s:IU7852-300",
+"t:x paisaboys zoom air paul rodriguez low",
+"p:No-Comply::15541777727673"
+],
+"title": "Nike SB x Paisaboys Zoom Air Paul Rodriguez Low Shoes",
+"t": 1796396489,
+"link": "https://www.nocomplyatx.com/products/nike-sb-x-paisaboys-zoom-air-paul-rodriguez-low-shoes-green-apple-bright-cactus-varsity-red-iu7852-300"
+},
+"1578426024289509520": {
+"cid": "1562917305531506738",
+"keys": [
+"s:IU7852-300",
+"t:paisaboys x paul rodriguez air zoom low skate",
+"p:Mainland::8661363621973"
+],
+"title": "PAISABOYS x Nike SB Paul Rodriguez Air Zoom Low Skate Shoes",
+"t": 1796396490,
+"link": "https://mainlandskateandsurf.com/products/paisaboys-x-nike-sb-paul-rodriguez-air-zoom-low-skate-shoes"
+},
+"1578426029247176909": {
+"cid": "1562917305531506738",
+"keys": [
+"s:IU7852-300",
+"t:zoom air paul rodriguez low qs x paisa boys green apple bright cactus varsity red",
+"p:Civil::15621565940000"
+],
+"title": "Nike SB Zoom Air Paul Rodriguez Low Qs x Paisa Boys - Green Apple / Bright Cactus - Varsity Red",
+"t": 1796396494,
+"link": "https://wearecivil.com/products/nike-sb-zoom-air-paul-rodriguez-low-qs-green-apple-bright-cactus-varsity-red"
 }
 },
 "nike_dunk_seeded": true,
