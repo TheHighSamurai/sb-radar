@@ -15502,7 +15502,7 @@
 "Uprise Skateshop::8818999427287": false,
 "Uprise Skateshop::9350071451863": false,
 "Uprise Skateshop::9325835518167": true,
-"Furnace Skate::10544100180152": false,
+"Furnace Skate::10544100180152": true,
 "Furnace Skate::10500836884664": true,
 "Furnace Skate::10356430143672": true,
 "Furnace Skate::10497906802872": false,
@@ -46815,7 +46815,9 @@
 "m": {}
 },
 "Furnace Skate::10544100180152": {
-"l": [],
+"l": [
+"10"
+],
 "m": {}
 },
 "Furnace Skate::10500836884664": {
