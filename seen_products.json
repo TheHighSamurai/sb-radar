@@ -9318,6 +9318,7 @@
 "Theory Skate Shop::15498247405755",
 "Theory Skate Shop::15525438193851",
 "Theory Skate Shop::15533682491579",
+"Theory Skate Shop::15552940998843",
 "Theory Skate Shop::15555319627963",
 "Theory Skate Shop::7910930186427",
 "Theory Skate Shop::7910936936635",
@@ -17752,7 +17753,8 @@
 "Bluetile Skateboards::15621100241122": false,
 "NJ Skateshop::15685777719330": true,
 "Flatspot::15861411545461": true,
-"Flatspot::15850383901045": true
+"Flatspot::15850383901045": true,
+"Theory Skate Shop::15552940998843": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -58852,6 +58854,14 @@
 "UK 9.5"
 ],
 "m": {}
+},
+"Theory Skate Shop::15552940998843": {
+"l": [
+"M10/W12",
+"M9.5/W11.5",
+"M9/W11"
+],
+"m": {}
 }
 },
 "muted": {
@@ -61984,6 +61994,15 @@
 "title": "Nike SB P-Rod 1 OG Shoes - Green Apple / Bright Cactus - Varsity Red",
 "t": 1796387765,
 "link": "https://www.flatspot.com/products/nike-sb-p-rod-1-og-shoes-green-apple-bright-cactus-varsity-red"
+},
+"1578395774499164185": {
+"cid": "1562917305531506738",
+"keys": [
+"p:Theory Skate Shop::15552940998843"
+],
+"title": "Nike SB Paul Rodriguez x Paisaboys",
+"t": 1796389278,
+"link": "https://theoryskate.com/products/nike-sb-paul-rodriguez-x-paisaboys"
 }
 },
 "nike_dunk_seeded": true,
