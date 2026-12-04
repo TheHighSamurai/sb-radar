@@ -17521,7 +17521,7 @@
 "Flatspot::15861411545461": true,
 "Flatspot::15850383901045": true,
 "Theory Skate Shop::15552940998843": true,
-"Southside Boardshop::15541263401277": false,
+"Southside Boardshop::15541263401277": true,
 "510 Skateboarding::15487609471081": false,
 "Travel Skate Shop::15553283162189": true,
 "Seasons Skate Shop::10557921788162": false,
@@ -17578,7 +17578,8 @@
 "Drift House::9327544467711": 1,
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
-"Drift House::9600198246655": 1
+"Drift House::9600198246655": 1,
+"Civil::9554619924768": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -33545,7 +33546,9 @@
 "9.5M",
 "9M"
 ],
-"m": {}
+"m": {
+"10.5M": 1
+}
 },
 "Val Surf::15089866965152": {
 "l": [
@@ -38916,7 +38919,9 @@
 "l": [
 "7"
 ],
-"m": {}
+"m": {
+"7": 1
+}
 },
 "Civil::9501929603360": {
 "l": [],
@@ -42902,16 +42907,13 @@
 "13.0",
 "14.0",
 "6.0",
-"6.5",
 "7.0",
 "8.0",
 "8.5",
 "9.0",
 "9.5"
 ],
-"m": {
-"6.5": 2
-}
+"m": {}
 },
 "CCS::8738001092791": {
 "l": [
@@ -58610,7 +58612,11 @@
 "m": {}
 },
 "Southside Boardshop::15541263401277": {
-"l": [],
+"l": [
+"11.5",
+"13",
+"9"
+],
 "m": {}
 },
 "510 Skateboarding::15487609471081": {
@@ -58646,13 +58652,10 @@
 "l": [
 "M10.5=W12",
 "M10=W11.5",
-"M11.5=W13",
 "M11=W12.5",
 "M9.5=W11"
 ],
-"m": {
-"M11.5=W13": 2
-}
+"m": {}
 },
 "Mainland::8661363621973": {
 "l": [
@@ -58739,7 +58742,9 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"9.5": 1
+}
 },
 "Civil::9992816525600": {
 "l": [
@@ -62259,6 +62264,16 @@
 "title": "NIKE SB ZOOM BLAZER MID University Red",
 "t": 1796417476,
 "link": "https://richmondhood.com/products/nike-sb-zoom-blazer-mid-3"
+},
+"1578560544817025296": {
+"cid": "1562917305531506738",
+"keys": [
+"t:green apple bright cactus iu7852300 paul rodriguez zoom air low skateboarding",
+"p:Southside Boardshop::15541263401277"
+],
+"title": "Green Apple Bright Cactus IU7852300 Paul Rodriguez Zoom Air Low Nike SB Skateboarding Shoes",
+"t": 1796428563,
+"link": "https://southsideskateshop.com/products/green-apple-bright-cactus-iu7852300-paul-rodriguez-zoom-air-low-suede-skateboarding-shoes"
 }
 },
 "nike_dunk_seeded": true,
