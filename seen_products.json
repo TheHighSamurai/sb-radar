@@ -4431,6 +4431,7 @@
 "Flatspot::15854418002293",
 "Flatspot::15854423310709",
 "Flatspot::15861411447157",
+"Flatspot::15861411545461",
 "Flatspot::15872822641013",
 "Flatspot::15915399151989",
 "Flatspot::15922702713205",
@@ -17748,7 +17749,8 @@
 "Skatepark of Tampa::15560967127313": false,
 "Black Sheep NC::7692096307246": true,
 "Bluetile Skateboards::15621100241122": false,
-"NJ Skateshop::15685777719330": true
+"NJ Skateshop::15685777719330": true,
+"Flatspot::15861411545461": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -58818,6 +58820,23 @@
 "9.5"
 ],
 "m": {}
+},
+"Flatspot::15861411545461": {
+"l": [
+"UK 10",
+"UK 10.5",
+"UK 11",
+"UK 12",
+"UK 6 (EU 40)",
+"UK 6.5",
+"UK 7",
+"UK 7.5",
+"UK 8",
+"UK 8.5",
+"UK 9",
+"UK 9.5"
+],
+"m": {}
 }
 },
 "muted": {
@@ -61928,6 +61947,17 @@
 "title": "Nike SB - Paul Rodriguez Zoom Air Low QS 'PaisaBoys' (Green Apple/Desert Cactus)",
 "t": 1796350866,
 "link": "https://njskateshop.com/products/nike-sb-paul-rodriguez-zoom-air-low-qs-paisaboys-green-apple-desert-cactus"
+},
+"1578320388373348393": {
+"cid": "1562917305531506738",
+"keys": [
+"s:HF7545-003",
+"t:x kyle wilson air max 95 black varsity maize stadium green",
+"p:Flatspot::15861411545461"
+],
+"title": "Nike SB x Kyle Wilson Air Max 95 Shoes - Black / Varsity Maize - Stadium Green",
+"t": 1796371305,
+"link": "https://www.flatspot.com/products/nike-sb-x-kyle-wilson-air-max-95-shoes-black-varsity-maize-stadium-green"
 }
 },
 "nike_dunk_seeded": true,
