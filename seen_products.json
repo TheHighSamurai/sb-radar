@@ -13777,7 +13777,7 @@
 "Bluetile Skateboards::8537562775778": false,
 "Bluetile Skateboards::8714877108450": false,
 "Bluetile Skateboards::8651159634146": false,
-"Bluetile Skateboards::8879327019234": true,
+"Bluetile Skateboards::8879327019234": false,
 "Bluetile Skateboards::8801315160290": true,
 "Bluetile Skateboards::8757251834082": false,
 "Bluetile Skateboards::8651154817250": false,
@@ -17417,8 +17417,7 @@
 "Drift House::9327544467711": 1,
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
-"Drift House::9600198246655": 1,
-"Bluetile Skateboards::8879327019234": 2
+"Drift House::9600198246655": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -41061,12 +41060,8 @@
 "m": {}
 },
 "Bluetile Skateboards::8879327019234": {
-"l": [
-"8"
-],
-"m": {
-"8": 2
-}
+"l": [],
+"m": {}
 },
 "Bluetile Skateboards::8801315160290": {
 "l": [
@@ -58441,12 +58436,9 @@
 "l": [
 "10",
 "10.5",
-"12",
 "9"
 ],
-"m": {
-"12": 2
-}
+"m": {}
 },
 "Flatspot::15861411545461": {
 "l": [
@@ -58561,13 +58553,10 @@
 "l": [
 "10",
 "11",
-"8",
 "8.5",
 "9"
 ],
-"m": {
-"8": 2
-}
+"m": {}
 },
 "Innercity Skate::15595879923991": {
 "l": [
@@ -58586,13 +58575,10 @@
 "10.5",
 "11",
 "12",
-"13",
 "9",
 "9.5"
 ],
-"m": {
-"13": 2
-}
+"m": {}
 },
 "Swellophonic::7707494645842": {
 "l": [],
