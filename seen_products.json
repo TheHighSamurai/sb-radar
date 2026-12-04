@@ -17381,7 +17381,7 @@
 "Sneaker Politics::9263509143740": false,
 "Kinetic::8121846595686": true,
 "Innercity Skate::15596018368791": true,
-"Skatepark of Tampa::15560967127313": true,
+"Skatepark of Tampa::15560967127313": false,
 "Black Sheep NC::7692096307246": false,
 "Bluetile Skateboards::15621100241122": true,
 "NJ Skateshop::15685777719330": true,
@@ -17432,8 +17432,7 @@
 "Drift House::9327544467711": 1,
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
-"Drift House::9600198246655": 1,
-"Skatepark of Tampa::15560967127313": 2
+"Drift House::9600198246655": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -28319,12 +28318,9 @@
 "Black Sheep NC::7551498747950": {
 "l": [
 "10.5",
-"8.0",
-"8.5"
+"8.0"
 ],
-"m": {
-"8.5": 2
-}
+"m": {}
 },
 "Black Sheep NC::7551497699374": {
 "l": [
@@ -28514,7 +28510,9 @@
 "11.0",
 "9.5"
 ],
-"m": {}
+"m": {
+"11.0": 1
+}
 },
 "Black Sheep NC::7177578414126": {
 "l": [
@@ -58433,12 +58431,8 @@
 "m": {}
 },
 "Skatepark of Tampa::15560967127313": {
-"l": [
-"Green Apple/ Bright Cactus"
-],
-"m": {
-"Green Apple/ Bright Cactus": 2
-}
+"l": [],
+"m": {}
 },
 "Black Sheep NC::7692096307246": {
 "l": [],
@@ -58578,7 +58572,7 @@
 "9"
 ],
 "m": {
-"10": 1
+"10": 2
 }
 },
 "Innercity Skate::15595879923991": {
@@ -58616,7 +58610,7 @@
 "11"
 ],
 "m": {
-"11": 1
+"11": 2
 }
 },
 "Geometric Skate Shop::15526536118547": {
