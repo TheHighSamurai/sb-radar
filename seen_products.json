@@ -8798,6 +8798,7 @@
 "Southside Boardshop::15502112457021",
 "Southside Boardshop::15502395769149",
 "Southside Boardshop::15510678110525",
+"Southside Boardshop::15541263401277",
 "Southside Boardshop::15563638079805",
 "Southside Boardshop::15563645026621",
 "Southside Boardshop::15563662950717",
@@ -17754,7 +17755,8 @@
 "NJ Skateshop::15685777719330": true,
 "Flatspot::15861411545461": true,
 "Flatspot::15850383901045": true,
-"Theory Skate Shop::15552940998843": true
+"Theory Skate Shop::15552940998843": true,
+"Southside Boardshop::15541263401277": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -58863,6 +58865,17 @@
 "M9/W11"
 ],
 "m": {}
+},
+"Southside Boardshop::15541263401277": {
+"l": [
+"10",
+"10.5",
+"8",
+"8.5",
+"9",
+"9.5"
+],
+"m": {}
 }
 },
 "muted": {
@@ -62004,6 +62017,16 @@
 "title": "Nike SB Paul Rodriguez x Paisaboys",
 "t": 1796389278,
 "link": "https://theoryskate.com/products/nike-sb-paul-rodriguez-x-paisaboys"
+},
+"1578399502119731222": {
+"cid": "1562917305531506738",
+"keys": [
+"t:green apple bright cactus iu7852300 paul rodriguez zoom air low skateboarding",
+"p:Southside Boardshop::15541263401277"
+],
+"title": "Green Apple Bright Cactus IU7852300 Paul Rodriguez Zoom Air Low Nike SB Skateboarding Shoes",
+"t": 1796390167,
+"link": "https://southsideskateshop.com/products/green-apple-bright-cactus-iu7852300-paul-rodriguez-zoom-air-low-suede-skateboarding-shoes"
 }
 },
 "nike_dunk_seeded": true,
