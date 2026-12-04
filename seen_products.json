@@ -3191,6 +3191,7 @@
 "Exodus Rideshop::9112034410614",
 "Exodus Rideshop::9126366249078",
 "Exodus Rideshop::9126376439926",
+"Exodus Rideshop::9187067002998",
 "Extra Butter::4435481198640",
 "Extra Butter::4463487877168",
 "Extra Butter::4463489581104",
@@ -10878,7 +10879,17 @@
 "Xhibition",
 "Xtreme"
 ],
-"weekly_digest": [],
+"weekly_digest": [
+{
+"store": "Exodus Rideshop",
+"title": "Nike SB Yuto Long Sleeve Skate Jersey - Black",
+"price": "55.00",
+"sizes": "M, L, XL, S",
+"link": "https://exodusrideshop.com/products/nike-sb-yuto-long-sleeve-skate-jersey-black",
+"image": "https://cdn.shopify.com/s/files/1/0018/1832/9147/files/D6_IO1581-010_PHSFM001_4X5-2000.png?v=1796408252",
+"local": false
+}
+],
 "apparel_seeded": true,
 "last_digest_date": "2026-12-04",
 "stock": {
@@ -17421,7 +17432,8 @@
 "Drift House::9327544467711": 1,
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
-"Drift House::9600198246655": 1
+"Drift House::9600198246655": 1,
+"Skatepark of Tampa::15560967127313": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -28310,7 +28322,9 @@
 "8.0",
 "8.5"
 ],
-"m": {}
+"m": {
+"8.5": 1
+}
 },
 "Black Sheep NC::7551497699374": {
 "l": [
@@ -28587,6 +28601,7 @@
 "Black Sheep NC::7127489511470": {
 "l": [
 "10.0",
+"10.5",
 "12.0",
 "13.0",
 "4.0",
@@ -42890,7 +42905,7 @@
 "15.0"
 ],
 "m": {
-"10.0": 1
+"10.0": 2
 }
 },
 "CCS::8447107629239": {
@@ -58423,7 +58438,9 @@
 "l": [
 "Green Apple/ Bright Cactus"
 ],
-"m": {}
+"m": {
+"Green Apple/ Bright Cactus": 1
+}
 },
 "Black Sheep NC::7692096307246": {
 "l": [],
@@ -58585,7 +58602,7 @@
 "9.5"
 ],
 "m": {
-"12": 1
+"12": 2
 }
 },
 "Swellophonic::7707494645842": {
