@@ -58422,7 +58422,8 @@
 "9.5"
 ],
 "m": {
-"11": 1
+"11": 2,
+"8.5": 1
 }
 },
 "NJ Skateshop::15685777719330": {
@@ -58476,7 +58477,7 @@
 "M9/W11"
 ],
 "m": {
-"M11/W13": 1
+"M11/W13": 2
 }
 },
 "Southside Boardshop::15541263401277": {
@@ -58486,7 +58487,7 @@
 "9.5"
 ],
 "m": {
-"9": 1
+"9": 2
 }
 },
 "510 Skateboarding::15487609471081": {
@@ -58552,13 +58553,15 @@
 "8.5"
 ],
 "m": {
-"8.5": 1
+"8.5": 2
 }
 },
 "Kinetic::15556543152230": {
 "l": [
 "10.0 M",
 "10.5 M",
+"11.5 M",
+"12.0 M",
 "9.0 M",
 "9.5 M"
 ],
@@ -61863,6 +61866,17 @@
 "title": "Nike SB Tennis Classic Shoes - Stealth / Gym Red - Black",
 "t": 1796397366,
 "link": "https://www.flatspot.com/products/nike-sb-tennis-classic-shoes-stealth-gym-red-black"
+},
+"1578439756818288783": {
+"cid": "1562917305531506738",
+"keys": [
+"s:IU7852-300",
+"t:paul rodriguez zoom air low green apple bright cactus varsity red",
+"p:Kinetic::15556543152230"
+],
+"title": "Nike SB Paul Rodriguez Zoom Air Low (Green Apple/Bright Cactus-Varsity Red)",
+"t": 1796399764,
+"link": "https://kineticskateboarding.com/products/nike-sb-paul-rodriguez-zoom-air-low-green-apple-bright-cactus-varsity-red"
 }
 },
 "nike_dunk_seeded": true,
