@@ -17410,7 +17410,7 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"Civil::15621565940000": 1
+"Civil::15621565940000": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -58440,7 +58440,9 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"8": 1
+}
 },
 "Flatspot::15861411545461": {
 "l": [
@@ -58476,6 +58478,8 @@
 "l": [
 "M10.5/W12.5",
 "M10/W12",
+"M12/W14",
+"M9.5/W11.5",
 "M9/W11"
 ],
 "m": {}
@@ -58542,7 +58546,7 @@
 "7"
 ],
 "m": {
-"7": 1
+"7": 2
 }
 },
 "Kinetic::15556543152230": {
@@ -58552,7 +58556,9 @@
 "9.0 M",
 "9.5 M"
 ],
-"m": {}
+"m": {
+"10.5 M": 1
+}
 },
 "Pawnshop Skate::16019093127328": {
 "l": [
@@ -61959,6 +61965,15 @@
 "title": "Nike SB x Paisaboys Zoom Air Paul Rodriguez Low Shoes",
 "t": 1796401872,
 "link": "https://www.nocomplyatx.com/products/nike-sb-x-paisaboys-zoom-air-paul-rodriguez-low-shoes-green-apple-bright-cactus-varsity-red-iu7852-300"
+},
+"1578453608062517482": {
+"cid": "1562917305531506738",
+"keys": [
+"p:Theory Skate Shop::15552940998843"
+],
+"title": "Nike SB Paul Rodriguez x Paisaboys",
+"t": 1796403067,
+"link": "https://theoryskate.com/products/nike-sb-paul-rodriguez-x-paisaboys"
 }
 },
 "nike_dunk_seeded": true,
