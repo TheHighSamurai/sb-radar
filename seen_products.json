@@ -17357,7 +17357,7 @@
 "Extra Butter::8857228705975": true,
 "Seasons Skate Shop::10451463209218": true,
 "Pharmacy Temecula::7679861719122": true,
-"Stardust Skate Shop::15461329010900": true,
+"Stardust Skate Shop::15461329010900": false,
 "APB Store::15457769914404": true,
 "Geometric Skate Shop::15454618943763": true,
 "Familia Skateshop::11000720032056": false,
@@ -17628,8 +17628,7 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"DTLR::6535186874572": 1,
-"Stardust Skate Shop::15461329010900": 2
+"DTLR::6535186874572": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -22192,13 +22191,10 @@
 "l": [
 "10",
 "10.5",
-"11",
 "6",
 "9"
 ],
-"m": {
-"11": 2
-}
+"m": {}
 },
 "The Block Skate Supply::8872694153431": {
 "l": [
@@ -56645,12 +56641,8 @@
 "m": {}
 },
 "Stardust Skate Shop::15461329010900": {
-"l": [
-"9.5"
-],
-"m": {
-"9.5": 2
-}
+"l": [],
+"m": {}
 },
 "APB Store::15457769914404": {
 "l": [
@@ -58636,7 +58628,7 @@
 "M9/W11"
 ],
 "m": {
-"M12/W14": 1
+"M12/W14": 2
 }
 },
 "Southside Boardshop::15541263401277": {
@@ -58910,12 +58902,9 @@
 },
 "Kinetic::7446131212390": {
 "l": [
-"11.0",
 "12.0"
 ],
-"m": {
-"11.0": 2
-}
+"m": {}
 },
 "Kinetic::7832227414118": {
 "l": [
