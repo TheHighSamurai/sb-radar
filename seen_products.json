@@ -17542,7 +17542,7 @@
 "Flatspot::15861411545461": true,
 "Flatspot::15850383901045": true,
 "Theory Skate Shop::15552940998843": true,
-"Southside Boardshop::15541263401277": true,
+"Southside Boardshop::15541263401277": false,
 "510 Skateboarding::15487609471081": false,
 "Travel Skate Shop::15553283162189": true,
 "Seasons Skate Shop::10557921788162": false,
@@ -17601,8 +17601,7 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"DTLR::6535186874572": 1,
-"Southside Boardshop::15541263401277": 2
+"DTLR::6535186874572": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -58633,12 +58632,8 @@
 "m": {}
 },
 "Southside Boardshop::15541263401277": {
-"l": [
-"13"
-],
-"m": {
-"13": 2
-}
+"l": [],
+"m": {}
 },
 "510 Skateboarding::15487609471081": {
 "l": [],
@@ -58676,7 +58671,9 @@
 "M11=W12.5",
 "M9.5=W11"
 ],
-"m": {}
+"m": {
+"M10=W11.5": 1
+}
 },
 "Mainland::8661363621973": {
 "l": [
@@ -58691,13 +58688,10 @@
 "Kinetic::15556543152230": {
 "l": [
 "10.0 M",
-"10.5 M",
 "9.0 M",
 "9.5 M"
 ],
-"m": {
-"10.5 M": 2
-}
+"m": {}
 },
 "Pawnshop Skate::16019093127328": {
 "l": [],
