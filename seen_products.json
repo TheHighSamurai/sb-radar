@@ -11976,7 +11976,7 @@
 "Stolen Skate Shop::7174971949100": true,
 "Stolen Skate Shop::7699946766380": true,
 "Stolen Skate Shop::7288440881196": true,
-"Stolen Skate Shop::7792132423724": true,
+"Stolen Skate Shop::7792132423724": false,
 "Stolen Skate Shop::7678139269164": false,
 "Stolen Skate Shop::7445065662508": false,
 "Stolen Skate Shop::7174972997676": true,
@@ -17603,8 +17603,7 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"DTLR::6535186874572": 1,
-"Stolen Skate Shop::7792132423724": 2
+"DTLR::6535186874572": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -21994,12 +21993,8 @@
 "m": {}
 },
 "Stolen Skate Shop::7792132423724": {
-"l": [
-"12"
-],
-"m": {
-"12": 2
-}
+"l": [],
+"m": {}
 },
 "Stolen Skate Shop::7678139269164": {
 "l": [],
