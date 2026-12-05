@@ -6218,6 +6218,8 @@
 "NJ Skateshop::15677408575522",
 "NJ Skateshop::15677419094050",
 "NJ Skateshop::15685777719330",
+"NJ Skateshop::15697567678498",
+"NJ Skateshop::15697594843170",
 "NJ Skateshop::2256769581115",
 "NJ Skateshop::7781460181026",
 "NJ Skateshop::7802310983714",
@@ -17578,7 +17580,9 @@
 "Kinetic::15589231165542": false,
 "Exodus Rideshop::9154512093302": true,
 "Brooklyn Projects::16493175308369": true,
-"NJ Skateshop::8347252424738": true
+"NJ Skateshop::8347252424738": true,
+"NJ Skateshop::15697567678498": true,
+"NJ Skateshop::15697594843170": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -28483,7 +28487,7 @@
 "8.0"
 ],
 "m": {
-"10.5": 1
+"10.5": 2
 }
 },
 "Black Sheep NC::7551497699374": {
@@ -58858,6 +58862,19 @@
 "8"
 ],
 "m": {}
+},
+"NJ Skateshop::15697567678498": {
+"l": [
+"9",
+"9.5"
+],
+"m": {}
+},
+"NJ Skateshop::15697594843170": {
+"l": [
+"9"
+],
+"m": {}
 }
 },
 "muted": {
@@ -62366,6 +62383,24 @@
 "title": "NIKE SB DUNK LOW WHITE DUNK",
 "t": 1796445963,
 "link": "https://geometricskateshop.com/products/nike-sb-dunk-low-white-dunk-2-0"
+},
+"1578809693172666432": {
+"cid": "1562917305531506738",
+"keys": [
+"p:NJ Skateshop::15697567678498"
+],
+"title": "Nike SB - Sandy Bodecker",
+"t": 1796487965,
+"link": "https://njskateshop.com/products/nike-sb-sandy-bodecker"
+},
+"1578809705109921845": {
+"cid": "1550909316897177842",
+"keys": [
+"p:NJ Skateshop::15697594843170"
+],
+"title": "Nike SB - Dunk Low  Pro B",
+"t": 1796487967,
+"link": "https://njskateshop.com/products/nike-sb-dunk-low-alexis-sablone-chameleon-copy-1"
 }
 },
 "nike_dunk_seeded": true,
