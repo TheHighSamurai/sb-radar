@@ -41602,6 +41602,7 @@
 "Exodus Rideshop::8078740127862": {
 "l": [
 "M 11 / W 12.5",
+"M 13 / W 14.5",
 "M 8.5 / W 10"
 ],
 "m": {}
@@ -56023,6 +56024,7 @@
 "Arts & Rec::15702306979951": {
 "l": [
 "10",
+"10.5",
 "7",
 "9"
 ],
@@ -62261,6 +62263,17 @@
 "title": "Green Apple Bright Cactus IU7852300 Paul Rodriguez Zoom Air Low Nike SB Skateboarding Shoes",
 "t": 1796428563,
 "link": "https://southsideskateshop.com/products/green-apple-bright-cactus-iu7852300-paul-rodriguez-zoom-air-low-suede-skateboarding-shoes"
+},
+"1578570725047148666": {
+"cid": "1562917305531506738",
+"keys": [
+"s:FV8493-005",
+"t:ps8 skateboard black white anthracite gum yellow",
+"p:Exodus Rideshop::8078740127862"
+],
+"title": "Nike SB PS8 Skateboard Shoe - Black/White-Anthracite-Gum Yellow",
+"t": 1796430989,
+"link": "https://exodusrideshop.com/products/nike-sb-ps8-skateboard-shoe-black-white-anthracite-gum-yellow"
 }
 },
 "nike_dunk_seeded": true,
