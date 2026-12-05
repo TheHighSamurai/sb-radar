@@ -1209,6 +1209,8 @@
 "Brooklyn Projects::16493175308369",
 "Brooklyn Projects::16496534388817",
 "Brooklyn Projects::16542423449681",
+"Brooklyn Projects::16542454808657",
+"Brooklyn Projects::16542485151825",
 "Brooklyn Projects::4494849900625",
 "Brooklyn Projects::6603237654609",
 "Brooklyn Projects::6637509804113",
@@ -11062,6 +11064,24 @@
 "sizes": "32\", 34\", 36\", 38\"",
 "link": "https://njskateshop.com/products/nike-sb-yuto-denim-skate-pants",
 "image": "https://cdn.shopify.com/s/files/1/0099/4266/3227/files/NIKESBYUTODENIMSKATEPANTS-OBSIDIANIQ6992-451.webp?v=1796076860",
+"local": false
+},
+{
+"store": "Brooklyn Projects",
+"title": "Nike SB Yuto Long Sleeve Skate Top",
+"price": "55.00",
+"sizes": "L, M, XL",
+"link": "https://brooklynprojects.com/products/nike-sb-yuto-long-sleeve-skate-top",
+"image": "https://cdn.shopify.com/s/files/1/0711/2409/files/IMG_1301_webp.avif?v=1796332623",
+"local": false
+},
+{
+"store": "Brooklyn Projects",
+"title": "Nike SB Yuto Jersey Black",
+"price": "95.00",
+"sizes": "L, M, XL",
+"link": "https://brooklynprojects.com/products/nike-sb-yuto-jersey-black",
+"image": "https://cdn.shopify.com/s/files/1/0711/2409/files/nike-sb-yuto-jersey-black-anthracite--1_1300x1500_crop_center_progressive_03e693e1-2326-420a-a20c-f67e35c6632d_webp.avif?v=1796332833",
 "local": false
 }
 ],
@@ -23386,7 +23406,7 @@
 "9.5"
 ],
 "m": {
-"10.5": 1
+"10.5": 2
 }
 },
 "Brooklyn Projects::16028536340561": {
@@ -58845,7 +58865,9 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"8": 1
+}
 },
 "NJ Skateshop::8347252424738": {
 "l": [
