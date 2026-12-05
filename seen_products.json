@@ -6237,6 +6237,7 @@
 "NJ Skateshop::8238857519138",
 "NJ Skateshop::8238870200354",
 "NJ Skateshop::8333653114914",
+"NJ Skateshop::8347252424738",
 "NJ Skateshop::8363991367714",
 "NJ Skateshop::8367025487906",
 "NJ Skateshop::8367035121698",
@@ -17576,7 +17577,8 @@
 "Kinetic::15589230149734": false,
 "Kinetic::15589231165542": false,
 "Exodus Rideshop::9154512093302": true,
-"Brooklyn Projects::16493175308369": true
+"Brooklyn Projects::16493175308369": true,
+"NJ Skateshop::8347252424738": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -58846,6 +58848,12 @@
 "8.5",
 "9",
 "9.5"
+],
+"m": {}
+},
+"NJ Skateshop::8347252424738": {
+"l": [
+"8"
 ],
 "m": {}
 }
