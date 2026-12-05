@@ -3202,6 +3202,7 @@
 "Exodus Rideshop::9112034410614",
 "Exodus Rideshop::9126366249078",
 "Exodus Rideshop::9126376439926",
+"Exodus Rideshop::9154512093302",
 "Exodus Rideshop::9187067002998",
 "Exodus Rideshop::9187098624118",
 "Extra Butter::4435481198640",
@@ -6213,6 +6214,8 @@
 "NJ Skateshop::15602942410786",
 "NJ Skateshop::15639770693666",
 "NJ Skateshop::15651604299810",
+"NJ Skateshop::15677408575522",
+"NJ Skateshop::15677419094050",
 "NJ Skateshop::15685777719330",
 "NJ Skateshop::2256769581115",
 "NJ Skateshop::7781460181026",
@@ -11020,6 +11023,24 @@
 "sizes": "None purchasable yet \u2014 will alert when sizes unlock",
 "link": "https://humiditynola.com/products/nike-sb-yuto-short-sleeve-jersey-black-anthracite",
 "image": "https://cdn.shopify.com/s/files/1/0816/5336/7075/files/f2f1e427-8c74-4c9f-8e55-1964547bfa12.jpg?v=1796426992",
+"local": false
+},
+{
+"store": "NJ Skateshop",
+"title": "Nike SB - Yuto L/S Tee",
+"price": "55.00",
+"sizes": "XL, M, S, L",
+"link": "https://njskateshop.com/products/nike-sb-yuto-l-s-tee",
+"image": "https://cdn.shopify.com/s/files/1/0099/4266/3227/files/nikeSByutoLStshirtblack_1100x-removebg-preview.png?v=1796075867",
+"local": false
+},
+{
+"store": "NJ Skateshop",
+"title": "Nike SB - Yuto Denim Skate Pants",
+"price": "200.00",
+"sizes": "32\", 34\", 36\", 38\"",
+"link": "https://njskateshop.com/products/nike-sb-yuto-denim-skate-pants",
+"image": "https://cdn.shopify.com/s/files/1/0099/4266/3227/files/NIKESBYUTODENIMSKATEPANTS-OBSIDIANIQ6992-451.webp?v=1796076860",
 "local": false
 }
 ],
@@ -17552,7 +17573,8 @@
 "Richmond Hood::8598925967524": true,
 "PLA Folsom::15507607191710": true,
 "Kinetic::15589230149734": false,
-"Kinetic::15589231165542": false
+"Kinetic::15589231165542": false,
+"Exodus Rideshop::9154512093302": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -17579,7 +17601,8 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"DTLR::6535186874572": 1
+"DTLR::6535186874572": 1,
+"Furnace Skate::10544100180152": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -46587,7 +46610,9 @@
 "l": [
 "10"
 ],
-"m": {}
+"m": {
+"10": 1
+}
 },
 "Furnace Skate::10500836884664": {
 "l": [
@@ -56332,16 +56357,13 @@
 "10.5",
 "11",
 "11.5",
-"7",
 "7.5",
 "8",
 "8.5",
 "9",
 "9.5"
 ],
-"m": {
-"7": 2
-}
+"m": {}
 },
 "Civil::15569934975264": {
 "l": [
@@ -58157,9 +58179,16 @@
 },
 "Arts & Rec::15834383286383": {
 "l": [
-"7.5"
+"10.5",
+"15",
+"7.5",
+"8",
+"9",
+"9.5"
 ],
-"m": {}
+"m": {
+"7.5": 1
+}
 },
 "303 Annex::10421833269313": {
 "l": [
@@ -58616,7 +58645,7 @@
 "13"
 ],
 "m": {
-"11.5": 1
+"11.5": 2
 }
 },
 "510 Skateboarding::15487609471081": {
@@ -58823,6 +58852,15 @@
 },
 "Kinetic::15589231165542": {
 "l": [],
+"m": {}
+},
+"Exodus Rideshop::9154512093302": {
+"l": [
+"M 11.5 / W 13",
+"M 12 / W 13.5",
+"M 13 / W 14.5",
+"M 9 / W 10.5"
+],
 "m": {}
 }
 },
