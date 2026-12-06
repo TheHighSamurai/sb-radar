@@ -11477,7 +11477,7 @@
 "Underground Skateshop::8330338599112": true,
 "Underground Skateshop::8318430216392": false,
 "Underground Skateshop::8310814703816": true,
-"Underground Skateshop::8308509376712": true,
+"Underground Skateshop::8308509376712": false,
 "Underground Skateshop::8254142841032": true,
 "Underground Skateshop::8326077645000": true,
 "Underground Skateshop::8336857891016": true,
@@ -17670,8 +17670,7 @@
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
 "DTLR::6535186874572": 2,
-"Extra Butter::7280596025527": 2,
-"Underground Skateshop::8308509376712": 2
+"Extra Butter::7280596025527": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -20638,12 +20637,8 @@
 "m": {}
 },
 "Underground Skateshop::8308509376712": {
-"l": [
-"8"
-],
-"m": {
-"8": 2
-}
+"l": [],
+"m": {}
 },
 "Underground Skateshop::8254142841032": {
 "l": [
