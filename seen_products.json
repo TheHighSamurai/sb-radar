@@ -55676,15 +55676,12 @@
 "11.5",
 "12.0",
 "13.0",
-"6.5",
 "7.0",
 "8.0",
 "9.0",
 "9.5"
 ],
-"m": {
-"6.5": 2
-}
+"m": {}
 },
 "Overload::7866587611383": {
 "l": [
@@ -61806,16 +61803,6 @@
 }
 },
 "msgs": {
-"1576640410908885043": {
-"cid": "1562917305531506738",
-"keys": [
-"t:blazer mid black white black",
-"p:Bluetile Skateboards::6817155383454"
-],
-"title": "NIKE SB BLAZER MID BLACK / WHITE / BLACK",
-"t": 1795970767,
-"link": "https://bluetilesc.com/products/nike-sb-blazer-mid-university-black-white-black"
-},
 "1576734812117663755": {
 "cid": "1562917305531506738",
 "keys": [
