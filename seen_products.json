@@ -50361,7 +50361,9 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"10.5": 1
+}
 },
 "Shoe Palace::7533585105102": {
 "l": [
@@ -61823,16 +61825,6 @@
 }
 },
 "msgs": {
-"1576418980703510590": {
-"cid": "1562917305531506738",
-"keys": [
-"t:864349007 black white black blazer mid suede skateboarding",
-"p:Southside Boardshop::8073184936253"
-],
-"title": "864349007 Black White Black Blazer Mid Nike SB Suede Skateboarding Shoes",
-"t": 1795917974,
-"link": "https://southsideskateshop.com/products/nike-sb-blazer-mid-white-black-black-suede-shoes"
-},
 "1576585032817188865": {
 "cid": "1550909316897177842",
 "keys": [
