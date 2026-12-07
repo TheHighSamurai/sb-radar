@@ -16028,7 +16028,7 @@
 "Sneaker Politics::7414416277692": true,
 "Sneaker Politics::9261035651260": true,
 "Sneaker Politics::9297329225916": false,
-"Sneaker Politics::9297329455292": true,
+"Sneaker Politics::9297329455292": false,
 "Sneaker Politics::9297330667708": true,
 "Sneaker Politics::9261034832060": true,
 "Sneaker Politics::9106341757116": true,
@@ -17729,8 +17729,7 @@
 "Drift House::9327544467711": 1,
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
-"Drift House::9600198246655": 1,
-"Sneaker Politics::9297329455292": 2
+"Drift House::9600198246655": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -49723,12 +49722,8 @@
 "m": {}
 },
 "Sneaker Politics::9297329455292": {
-"l": [
-"8"
-],
-"m": {
-"8": 2
-}
+"l": [],
+"m": {}
 },
 "Sneaker Politics::9297330667708": {
 "a": "W5.5|W6|W6.5|W7|W7.5|W8|W8.5",
@@ -57582,7 +57577,7 @@
 "9"
 ],
 "m": {
-"12": 1
+"12": 2
 }
 },
 "PLA Folsom::15445075558558": {
