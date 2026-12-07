@@ -352,6 +352,7 @@
 "35th North::15560121253924",
 "35th North::15570231853092",
 "35th North::15585940439076",
+"35th North::15586083176484",
 "35th North::5046050029604",
 "35th North::7087622815780",
 "35th North::7227698446372",
@@ -11145,6 +11146,15 @@
 "sizes": "Black",
 "link": "https://iconboardshop.com/products/nike-sb-yuto-jersey-black-pink",
 "image": "https://cdn.shopify.com/s/files/1/0681/2106/7816/files/U_NK_SB_YUTO_SS_JSY.avif?v=1796601313",
+"local": false
+},
+{
+"store": "35th North",
+"title": "Nike SB Yuto Air Force L/S Skate Tee - Black",
+"price": "55.00",
+"sizes": "L, M, S, XL",
+"link": "https://35thnorth.com/products/nike-sb-yuto-air-force-l-s-skate-tee-black",
+"image": "https://cdn.shopify.com/s/files/1/0248/7857/9748/files/Screen_Shot_2026-12-06_at_5.22.38_PM.png?v=1796606669",
 "local": false
 }
 ],
