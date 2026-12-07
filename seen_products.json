@@ -3213,6 +3213,7 @@
 "Exodus Rideshop::9154512093302",
 "Exodus Rideshop::9187067002998",
 "Exodus Rideshop::9187098624118",
+"Exodus Rideshop::9187109503094",
 "Extra Butter::4435481198640",
 "Extra Butter::4463487877168",
 "Extra Butter::4463489581104",
@@ -11185,6 +11186,15 @@
 "sizes": "2XL, SMALL, X-LARGE, LARGE, MEDIUM",
 "link": "https://510skateboarding.com/products/nike-sb-air-force-polo-shirt-black-green",
 "image": "https://cdn.shopify.com/s/files/1/0225/3861/files/sb-polo-2.jpg?v=1796675485",
+"local": false
+},
+{
+"store": "Exodus Rideshop",
+"title": "Nike SB Yuto Denim Skate Pants - Obsidian",
+"price": "200.00",
+"sizes": "32, 34, 36",
+"link": "https://exodusrideshop.com/products/nike-sb-yuto-denim-skate-pants-obsidian",
+"image": "https://cdn.shopify.com/s/files/1/0018/1832/9147/files/D6_IQ6992-451_PHSFM001_4X5-2000.png?v=1796679036",
 "local": false
 }
 ],
