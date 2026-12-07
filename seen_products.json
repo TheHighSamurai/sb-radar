@@ -50305,7 +50305,7 @@
 "8.5"
 ],
 "m": {
-"10": 1
+"10": 2
 }
 },
 "Shoe Palace::7637214265550": {
@@ -52385,12 +52385,9 @@
 },
 "Extra Butter::7892904050871": {
 "l": [
-"8",
 "8.5"
 ],
-"m": {
-"8": 2
-}
+"m": {}
 },
 "Extra Butter::7907803005111": {
 "l": [],
@@ -61856,16 +61853,6 @@
 }
 },
 "msgs": {
-"1577089621618331689": {
-"cid": "1562917305531506738",
-"keys": [
-"t:blazer mid orange label red gum",
-"p:Brooklyn Projects::7413029175377"
-],
-"title": "Nike SB Blazer Mid Orange Label Red/Gum",
-"t": 1796077867,
-"link": "https://brooklynprojects.com/products/nike-sb-blazer-mid-orange-label-red-gum"
-},
 "1577093396089147463": {
 "cid": "1562917305531506738",
 "keys": [
