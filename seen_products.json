@@ -17666,7 +17666,7 @@
 "Mainland::8661363621973": true,
 "Civil::15621565940000": false,
 "Kinetic::15556543152230": true,
-"Pawnshop Skate::16019093127328": false,
+"Pawnshop Skate::16019093127328": true,
 "Underground Skateshop::8356277747912": false,
 "Innercity Skate::15595879923991": true,
 "Stolen Skate Shop::8734212980780": true,
@@ -43757,13 +43757,10 @@
 "UK 10.5",
 "UK 11",
 "UK 12",
-"UK 8.5",
 "UK 9",
 "UK 9.5"
 ],
-"m": {
-"UK 8.5": 2
-}
+"m": {}
 },
 "Flatspot::15666932416885": {
 "l": [
@@ -58694,7 +58691,10 @@
 "m": {}
 },
 "Pawnshop Skate::16019093127328": {
-"l": [],
+"l": [
+"9",
+"9.5"
+],
 "m": {}
 },
 "Underground Skateshop::8356277747912": {
