@@ -17688,7 +17688,7 @@
 "Theory Skate Shop::15552940998843": true,
 "Southside Boardshop::15541263401277": false,
 "510 Skateboarding::15487609471081": false,
-"Travel Skate Shop::15553283162189": true,
+"Travel Skate Shop::15553283162189": false,
 "Seasons Skate Shop::10557921788162": false,
 "Coureur Goods::10476466503935": true,
 "Deli Skate Supply::15439493136633": true,
@@ -17759,8 +17759,7 @@
 "Drift House::9327544467711": 1,
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
-"Drift House::9600198246655": 1,
-"Travel Skate Shop::15553283162189": 2
+"Drift House::9600198246655": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -39179,7 +39178,6 @@
 },
 "Civil::9157705072928": {
 "l": [
-"10M/11.5W",
 "11.5M/13W",
 "12M/13.5W",
 "13M/14.5W",
@@ -39190,9 +39188,7 @@
 "9.5M/11W",
 "9M/10.5W"
 ],
-"m": {
-"10M/11.5W": 2
-}
+"m": {}
 },
 "Civil::9353052061984": {
 "l": [],
@@ -56538,7 +56534,9 @@
 "M8.5/W10",
 "M8/W9.5"
 ],
-"m": {}
+"m": {
+"M11.5/W13": 1
+}
 },
 "510 Skateboarding::15443307266153": {
 "l": [],
@@ -58673,12 +58671,8 @@
 "m": {}
 },
 "Travel Skate Shop::15553283162189": {
-"l": [
-"8"
-],
-"m": {
-"8": 2
-}
+"l": [],
+"m": {}
 },
 "Seasons Skate Shop::10557921788162": {
 "l": [],
