@@ -17491,7 +17491,7 @@
 "Coureur Goods::10410401366271": true,
 "Deli Skate Supply::15354757611769": false,
 "Mainland::8586652385365": true,
-"LB Skate::9003899388060": true,
+"LB Skate::9003899388060": false,
 "Civil::15546998784288": true,
 "Premier MI::10391998791745": true,
 "Extra Butter::8857228705975": true,
@@ -17769,8 +17769,7 @@
 "Drift House::9327544467711": 1,
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
-"Drift House::9600198246655": 1,
-"LB Skate::9003899388060": 2
+"Drift House::9600198246655": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -56649,12 +56648,8 @@
 "m": {}
 },
 "LB Skate::9003899388060": {
-"l": [
-"5.5"
-],
-"m": {
-"5.5": 2
-}
+"l": [],
+"m": {}
 },
 "Civil::15546998784288": {
 "l": [
