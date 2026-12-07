@@ -404,6 +404,8 @@
 "510 Skateboarding::15443556860009",
 "510 Skateboarding::15454308827241",
 "510 Skateboarding::15487609471081",
+"510 Skateboarding::15495456260201",
+"510 Skateboarding::15495463436393",
 "510 Skateboarding::6740432355433",
 "510 Skateboarding::6894961852521",
 "510 Skateboarding::6942032560233",
@@ -11156,6 +11158,24 @@
 "link": "https://35thnorth.com/products/nike-sb-yuto-air-force-l-s-skate-tee-black",
 "image": "https://cdn.shopify.com/s/files/1/0248/7857/9748/files/Screen_Shot_2026-12-06_at_5.22.38_PM.png?v=1796606669",
 "local": false
+},
+{
+"store": "510 Skateboarding",
+"title": "Nike SB Yuto Longsleeve Tee (Black)",
+"price": "55.00",
+"sizes": "X-LARGE, MEDIUM, LARGE",
+"link": "https://510skateboarding.com/products/nike-sb-yuto-longsleeve-tee-black",
+"image": "https://cdn.shopify.com/s/files/1/0225/3861/files/yuto-ls.jpg?v=1796675273",
+"local": false
+},
+{
+"store": "510 Skateboarding",
+"title": "Nike SB Yuto Jersey (Black/Pink)",
+"price": "95.00",
+"sizes": "X-LARGE, MEDIUM, LARGE",
+"link": "https://510skateboarding.com/products/nike-sb-yuto-jersey-black-pink",
+"image": "https://cdn.shopify.com/s/files/1/0225/3861/files/yuto-jersey_078ffb2c-e07f-4fc1-8e38-2d1c08d89231.jpg?v=1796675140",
+"local": false
 }
 ],
 "apparel_seeded": true,
@@ -17664,7 +17684,7 @@
 "Deli Skate Supply::15439493136633": true,
 "No-Comply::15541777727673": false,
 "Mainland::8661363621973": true,
-"Civil::15621565940000": false,
+"Civil::15621565940000": true,
 "Kinetic::15556543152230": true,
 "Pawnshop Skate::16019093127328": true,
 "Underground Skateshop::8356277747912": false,
@@ -58676,7 +58696,9 @@
 "m": {}
 },
 "Civil::15621565940000": {
-"l": [],
+"l": [
+"9"
+],
 "m": {}
 },
 "Kinetic::15556543152230": {
