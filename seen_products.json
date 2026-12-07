@@ -11334,7 +11334,7 @@
 "Doubler Kicks::9559335928093": true,
 "Doubler Kicks::9645443940637": true,
 "Doubler Kicks::9487013642525": true,
-"Doubler Kicks::9268987101469": true,
+"Doubler Kicks::9268987101469": false,
 "Doubler Kicks::15415942218013": false,
 "Doubler Kicks::15413622604061": true,
 "Doubler Kicks::9898101604637": true,
@@ -17729,8 +17729,7 @@
 "Drift House::9327544467711": 1,
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
-"Drift House::9600198246655": 1,
-"Doubler Kicks::9268987101469": 2
+"Drift House::9600198246655": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -18170,12 +18169,8 @@
 "m": {}
 },
 "Doubler Kicks::9268987101469": {
-"l": [
-"8"
-],
-"m": {
-"8": 2
-}
+"l": [],
+"m": {}
 },
 "Doubler Kicks::15415942218013": {
 "l": [],
@@ -58741,7 +58736,9 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"15": 1
+}
 },
 "Shoe Palace::8880122134734": {
 "l": [
@@ -58778,7 +58775,9 @@
 "8",
 "9.5"
 ],
-"m": {}
+"m": {
+"9.5": 1
+}
 },
 "Overload::10243412820215": {
 "l": [
