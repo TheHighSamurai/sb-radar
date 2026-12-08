@@ -17717,7 +17717,7 @@
 "NJ Skateshop::15685777719330": true,
 "Flatspot::15861411545461": true,
 "Flatspot::15850383901045": true,
-"Theory Skate Shop::15552940998843": true,
+"Theory Skate Shop::15552940998843": false,
 "Southside Boardshop::15541263401277": false,
 "510 Skateboarding::15487609471081": false,
 "Travel Skate Shop::15553283162189": false,
@@ -17794,8 +17794,7 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"Theory Skate Shop::15552940998843": 2,
-"Arts & Rec::15834383286383": 1
+"Arts & Rec::15834383286383": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -58203,7 +58202,7 @@
 "10"
 ],
 "m": {
-"10": 1
+"10": 2
 }
 },
 "303 Annex::10421833269313": {
@@ -58637,12 +58636,8 @@
 "m": {}
 },
 "Theory Skate Shop::15552940998843": {
-"l": [
-"M9.5/W11.5"
-],
-"m": {
-"M9.5/W11.5": 2
-}
+"l": [],
+"m": {}
 },
 "Southside Boardshop::15541263401277": {
 "l": [],
@@ -58952,7 +58947,7 @@
 "9.5"
 ],
 "m": {
-"6.5": 1
+"6.5": 2
 }
 }
 },
