@@ -14421,7 +14421,7 @@
 "Skatepark of Tampa::10719320932625": false,
 "Skatepark of Tampa::10711898226961": false,
 "Skatepark of Tampa::10689212940561": false,
-"Skatepark of Tampa::10662507413777": true,
+"Skatepark of Tampa::10662507413777": false,
 "Skatepark of Tampa::10662193922321": false,
 "Skatepark of Tampa::10629486182673": false,
 "Skatepark of Tampa::10627249864977": false,
@@ -17769,8 +17769,7 @@
 "Drift House::9327544467711": 1,
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
-"Drift House::9600198246655": 1,
-"Skatepark of Tampa::10662507413777": 2
+"Drift House::9600198246655": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -29225,12 +29224,9 @@
 "10",
 "10.5",
 "12",
-"9",
 "9.5"
 ],
-"m": {
-"9": 2
-}
+"m": {}
 },
 "Skaters Advocate::8612544217322": {
 "l": [
@@ -39601,12 +39597,8 @@
 "m": {}
 },
 "Skatepark of Tampa::10662507413777": {
-"l": [
-"Obsidian/ Speed Yellow"
-],
-"m": {
-"Obsidian/ Speed Yellow": 2
-}
+"l": [],
+"m": {}
 },
 "Skatepark of Tampa::10662193922321": {
 "l": [],
