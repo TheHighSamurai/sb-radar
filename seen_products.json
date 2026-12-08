@@ -17725,7 +17725,7 @@
 "303 Boards::10392135565377": true,
 "Stratosphere::8983476011169": true,
 "Richmond Hood::8598925967524": true,
-"PLA Folsom::15507607191710": true,
+"PLA Folsom::15507607191710": false,
 "Kinetic::15589230149734": false,
 "Kinetic::15589231165542": false,
 "Exodus Rideshop::9154512093302": false,
@@ -17770,8 +17770,7 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"Theory Skate Shop::15552940998843": 2,
-"PLA Folsom::15507607191710": 2
+"Theory Skate Shop::15552940998843": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -58802,12 +58801,8 @@
 "m": {}
 },
 "PLA Folsom::15507607191710": {
-"l": [
-"9"
-],
-"m": {
-"9": 2
-}
+"l": [],
+"m": {}
 },
 "Kinetic::15589230149734": {
 "l": [],
