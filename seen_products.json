@@ -765,6 +765,7 @@
 "Bluetile Skateboards::15499331240162",
 "Bluetile Skateboards::15519649005794",
 "Bluetile Skateboards::15621100241122",
+"Bluetile Skateboards::15636509262050",
 "Bluetile Skateboards::6816775110814",
 "Bluetile Skateboards::6816780320926",
 "Bluetile Skateboards::6816780353694",
@@ -11217,6 +11218,15 @@
 "sizes": "2X-Large, Large, Medium, X-Large",
 "link": "https://blacksheepskateshop.com/products/nike-sb-x-kyle-wilson-skate-t-shirt-white",
 "image": "https://cdn.shopify.com/s/files/1/1696/5669/files/Nike-SB-x-Kyle-Wilson-Air-Max-Skate-T-Shirt-White.png?v=1795816977",
+"local": false
+},
+{
+"store": "Bluetile Skateboards",
+"title": "NIKE SB YUTO HORIGOME DENIM SKATE PANTS OBSIDIAN",
+"price": "200.00",
+"sizes": "32, 34, 36, 38, 40",
+"link": "https://bluetilesc.com/products/nike-sb-yuto-horigome-denim-skate-pants",
+"image": "https://cdn.shopify.com/s/files/1/0581/5900/5854/files/NIKE_SB_YUTO_HORIGOME_DENIM_SKATE_PANTS.jpg?v=1796758989",
 "local": false
 }
 ],
@@ -58936,14 +58946,11 @@
 "5",
 "5.5",
 "6",
-"6.5",
 "8",
 "9",
 "9.5"
 ],
-"m": {
-"6.5": 2
-}
+"m": {}
 }
 },
 "muted": {
