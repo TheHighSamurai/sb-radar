@@ -723,7 +723,10 @@
 "Black Sheep NC::7688558084142",
 "Black Sheep NC::7688803418158",
 "Black Sheep NC::7692096307246",
+"Black Sheep NC::7700306657326",
+"Black Sheep NC::7700307574830",
 "Black Sheep NC::7706146471982",
+"Black Sheep NC::7716046864430",
 "Blacklist::15415934779625",
 "Blacklist::15449188368617",
 "Blacklist::15473701421289",
@@ -11196,6 +11199,24 @@
 "link": "https://exodusrideshop.com/products/nike-sb-yuto-denim-skate-pants-obsidian",
 "image": "https://cdn.shopify.com/s/files/1/0018/1832/9147/files/D6_IQ6992-451_PHSFM001_4X5-2000.png?v=1796679036",
 "local": false
+},
+{
+"store": "Black Sheep NC",
+"title": "Nike SB x Kyle Wilson Air Max Skate T-Shirt Black",
+"price": "49.95",
+"sizes": "2X-Large, Large, Medium, X-Large",
+"link": "https://blacksheepskateshop.com/products/nike-sb-x-kyle-wilson-skate-t-shirt-black",
+"image": "https://cdn.shopify.com/s/files/1/1696/5669/files/Nike-SB-x-Kyle-Wilson-Air-Max-Skate-T-Shirt-Black.png?v=1795816961",
+"local": false
+},
+{
+"store": "Black Sheep NC",
+"title": "Nike SB x Kyle Wilson Air Max Skate T-Shirt White",
+"price": "49.95",
+"sizes": "2X-Large, Large, Medium, X-Large",
+"link": "https://blacksheepskateshop.com/products/nike-sb-x-kyle-wilson-skate-t-shirt-white",
+"image": "https://cdn.shopify.com/s/files/1/1696/5669/files/Nike-SB-x-Kyle-Wilson-Air-Max-Skate-T-Shirt-White.png?v=1795816977",
+"local": false
 }
 ],
 "apparel_seeded": true,
@@ -17744,7 +17765,8 @@
 "Kinetic::7716197564518": false,
 "Kinetic::7571797246054": false,
 "Underground Skateshop::8358566396104": true,
-"The Block Skate Supply::15551117033687": true
+"The Block Skate Supply::15551117033687": true,
+"Black Sheep NC::7716046864430": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -58894,6 +58916,21 @@
 "6.5"
 ],
 "m": {}
+},
+"Black Sheep NC::7716046864430": {
+"l": [
+"10",
+"10.5",
+"11",
+"11.5",
+"12",
+"13",
+"8",
+"8.5",
+"9",
+"9.5"
+],
+"m": {}
 }
 },
 "muted": {
@@ -62639,6 +62676,17 @@
 "title": "Nike SB Blazer Mid",
 "t": 1796688374,
 "link": "https://travelskateshop.com/products/nike-sb-blazer-mid-1"
+},
+"1579934601751699729": {
+"cid": "1562917305531506738",
+"keys": [
+"s:HF7545-003",
+"t:x kyle wilson air max 95 black varsity maize stadium green",
+"p:Black Sheep NC::7716046864430"
+],
+"title": "Nike SB x Kyle Wilson Air Max 95 Black - Varsity Maize - Stadium Green",
+"t": 1796756163,
+"link": "https://blacksheepskateshop.com/products/nike-sb-x-kyle-wilson-air-max-95-black-varsity-maize-stadium-green"
 }
 },
 "nike_dunk_seeded": true,
