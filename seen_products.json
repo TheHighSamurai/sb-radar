@@ -17688,7 +17688,7 @@
 "Mainland::8648110145621": true,
 "Rock City Kicks::15506503729310": true,
 "Mainland::8648152973397": true,
-"Blue Flowers::11063376150695": true,
+"Blue Flowers::11063376150695": false,
 "Arts & Rec::15834635829359": false,
 "Social Status::6637573963818": true,
 "Social Status::6637520453674": true,
@@ -17808,8 +17808,7 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"Flatspot::7743722258612": 1,
-"Blue Flowers::11063376150695": 2
+"Flatspot::7743722258612": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -58316,12 +58315,8 @@
 "m": {}
 },
 "Blue Flowers::11063376150695": {
-"l": [
-"8"
-],
-"m": {
-"8": 2
-}
+"l": [],
+"m": {}
 },
 "Arts & Rec::15834635829359": {
 "l": [],
