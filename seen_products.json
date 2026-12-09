@@ -16194,7 +16194,7 @@
 "Shoe Palace::7545247137998": true,
 "Shoe Palace::7533585105102": true,
 "Shoe Palace::7533215744206": true,
-"Shoe Palace::7532733628622": true,
+"Shoe Palace::7532733628622": false,
 "Shoe Palace::7582245126350": false,
 "Shoe Palace::7588403347662": false,
 "Shoe Palace::7586028257486": true,
@@ -17803,8 +17803,7 @@
 "Drift House::9327544467711": 1,
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
-"Drift House::9600198246655": 1,
-"Shoe Palace::7532733628622": 2
+"Drift House::9600198246655": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -50402,12 +50401,8 @@
 "m": {}
 },
 "Shoe Palace::7532733628622": {
-"l": [
-"13"
-],
-"m": {
-"13": 2
-}
+"l": [],
+"m": {}
 },
 "Shoe Palace::7582245126350": {
 "l": [],
@@ -57057,7 +57052,7 @@
 "7.5"
 ],
 "m": {
-"10": 1
+"10": 2
 }
 },
 "Black Sheep NC::7688002764846": {
