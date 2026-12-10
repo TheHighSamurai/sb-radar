@@ -17752,7 +17752,7 @@
 "35th North::15570231853092": false,
 "Civil::9992816525600": true,
 "Civil::9807573909792": true,
-"Humidity Skateshop::10487519936803": true,
+"Humidity Skateshop::10487519936803": false,
 "Overload::10243412820215": false,
 "Olympia Skate Shop::15503751086387": true,
 "303 Annex::10392135565377": true,
@@ -17808,8 +17808,7 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"DTLR::6535186874572": 1,
-"Humidity Skateshop::10487519936803": 2
+"DTLR::6535186874572": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -58697,12 +58696,8 @@
 "m": {}
 },
 "Humidity Skateshop::10487519936803": {
-"l": [
-"8"
-],
-"m": {
-"8": 2
-}
+"l": [],
+"m": {}
 },
 "Overload::10243412820215": {
 "l": [],
