@@ -17808,7 +17808,8 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"DTLR::6535186874572": 2
+"DTLR::6535186874572": 2,
+"Skatepark of Tampa::11002191216913": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -39484,7 +39485,9 @@
 "l": [
 "Saffron Quartz/ Cream II"
 ],
-"m": {}
+"m": {
+"Saffron Quartz/ Cream II": 1
+}
 },
 "Skatepark of Tampa::11001947914513": {
 "l": [],
