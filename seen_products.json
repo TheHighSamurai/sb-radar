@@ -3924,6 +3924,7 @@
 "Familia Skateshop::11000720032056",
 "Familia Skateshop::11027206570296",
 "Familia Skateshop::11031869292856",
+"Familia Skateshop::11112975204664",
 "Familia Skateshop::9473564311864",
 "Familia Skateshop::9473565163832",
 "Feature::1602768076871",
@@ -11230,6 +11231,15 @@
 "sizes": "32, 34, 36, 38, 40",
 "link": "https://bluetilesc.com/products/nike-sb-yuto-horigome-denim-skate-pants",
 "image": "https://cdn.shopify.com/s/files/1/0581/5900/5854/files/NIKE_SB_YUTO_HORIGOME_DENIM_SKATE_PANTS.jpg?v=1796758989",
+"local": false
+},
+{
+"store": "Familia Skateshop",
+"title": "NIKE SB KYLE WILSON AIR MAX TEE",
+"price": "50.00",
+"sizes": "XL, L",
+"link": "https://familiaskate.com/products/nike-sb-kyle-wilson-air-max-tee",
+"image": "https://cdn.shopify.com/s/files/1/0670/4513/0552/files/NIKESB-WILSON-TEE.jpg?v=1796942188",
 "local": false
 }
 ],
