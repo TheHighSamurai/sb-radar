@@ -12827,7 +12827,7 @@
 "VU Skate Shop::11126836854951": true,
 "VU Skate Shop::11126804283559": true,
 "VU Skate Shop::9744236642471": true,
-"VU Skate Shop::9744065200295": true,
+"VU Skate Shop::9744065200295": false,
 "VU Skate Shop::9743876554919": true,
 "VU Skate Shop::8496889036967": true,
 "VU Skate Shop::8738008531111": true,
@@ -17808,8 +17808,7 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"DTLR::6535186874572": 2,
-"VU Skate Shop::9744065200295": 2
+"DTLR::6535186874572": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -29978,12 +29977,8 @@
 "m": {}
 },
 "VU Skate Shop::9744065200295": {
-"l": [
-"8"
-],
-"m": {
-"8": 2
-}
+"l": [],
+"m": {}
 },
 "VU Skate Shop::9743876554919": {
 "l": [
