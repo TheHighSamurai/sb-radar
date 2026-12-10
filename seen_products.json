@@ -14434,7 +14434,7 @@
 "Skatepark of Tampa::11002272547089": false,
 "Skatepark of Tampa::11002244694289": true,
 "Skatepark of Tampa::11002224607505": false,
-"Skatepark of Tampa::11002191216913": true,
+"Skatepark of Tampa::11002191216913": false,
 "Skatepark of Tampa::11001947914513": false,
 "Skatepark of Tampa::10995898024209": false,
 "Skatepark of Tampa::10974308991249": false,
@@ -17808,8 +17808,7 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"DTLR::6535186874572": 2,
-"Skatepark of Tampa::11002191216913": 2
+"DTLR::6535186874572": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -39482,12 +39481,8 @@
 "m": {}
 },
 "Skatepark of Tampa::11002191216913": {
-"l": [
-"Saffron Quartz/ Cream II"
-],
-"m": {
-"Saffron Quartz/ Cream II": 2
-}
+"l": [],
+"m": {}
 },
 "Skatepark of Tampa::11001947914513": {
 "l": [],
@@ -43053,7 +43048,9 @@
 "9.0",
 "9.5"
 ],
-"m": {}
+"m": {
+"14.0": 1
+}
 },
 "CCS::8447506284727": {
 "l": [
@@ -52020,7 +52017,7 @@
 "9.5"
 ],
 "m": {
-"9.5": 1
+"9.5": 2
 }
 },
 "Extra Butter::8735965774007": {
@@ -57476,6 +57473,7 @@
 },
 "Seasons Skate Shop::10476684214530": {
 "l": [
+"11",
 "7"
 ],
 "m": {}
