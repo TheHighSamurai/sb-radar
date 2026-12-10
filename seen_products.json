@@ -13504,7 +13504,7 @@
 "Embassy::15397628346423": true,
 "Embassy::7522950119479": true,
 "Embassy::7522686631991": true,
-"Embassy::7495024115767": true,
+"Embassy::7495024115767": false,
 "Embassy::7494374686775": true,
 "Embassy::7435885609015": true,
 "Embassy::7435885477943": true,
@@ -17808,8 +17808,7 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"DTLR::6535186874572": 2,
-"Embassy::7495024115767": 2
+"DTLR::6535186874572": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -25472,12 +25471,8 @@
 "m": {}
 },
 "Embassy::7495024115767": {
-"l": [
-"White/Ivory/Sand Dune/Blue Void/Dark Team Red"
-],
-"m": {
-"White/Ivory/Sand Dune/Blue Void/Dark Team Red": 2
-}
+"l": [],
+"m": {}
 },
 "Embassy::7494374686775": {
 "l": [
@@ -58695,6 +58690,7 @@
 "Olympia Skate Shop::15503751086387": {
 "l": [
 "10",
+"11.5",
 "9"
 ],
 "m": {}
