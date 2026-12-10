@@ -17808,7 +17808,8 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"DTLR::6535186874572": 2
+"DTLR::6535186874572": 2,
+"VU Skate Shop::9744065200295": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -29980,7 +29981,9 @@
 "l": [
 "8"
 ],
-"m": {}
+"m": {
+"8": 1
+}
 },
 "VU Skate Shop::9743876554919": {
 "l": [
@@ -58697,7 +58700,7 @@
 "9"
 ],
 "m": {
-"11.5": 1
+"11.5": 2
 }
 },
 "303 Annex::10392135565377": {
@@ -61808,17 +61811,6 @@
 }
 },
 "msgs": {
-"1578140328269975583": {
-"cid": "1562917305531506738",
-"keys": [
-"s:IU7852-300",
-"t:x paisaboys paul rodriguez p rod zoom air low qs scorpion green apple bright cactus varsity red",
-"p:Black Sheep NC::7692096307246"
-],
-"title": "Nike SB x PaisaBoys Paul Rodriguez P-Rod Zoom Air Low QS \"Scorpion\" Green Apple - Bright Cactus - Varsity Red",
-"t": 1796328375,
-"link": "https://blacksheepskateshop.com/products/nike-sb-x-paisaboys-paul-rodriguez-p-rod-zoom-air-low-qs-scorpion-green-apple-bright-cactus-varsity-red"
-},
 "1578222093135388774": {
 "cid": "1550909316897177842",
 "keys": [
