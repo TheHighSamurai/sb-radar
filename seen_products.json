@@ -17791,7 +17791,7 @@
 "Underground Skateshop::8358566396104": true,
 "The Block Skate Supply::15551117033687": true,
 "Black Sheep NC::7716046864430": true,
-"Xtreme::15532622610526": false,
+"Xtreme::15532622610526": true,
 "Flatspot::15850384851317": true,
 "Val Surf::16037661802656": true,
 "No-Comply::15768625184953": false
@@ -17820,7 +17820,9 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"DTLR::6535186874572": 2
+"DTLR::6535186874572": 2,
+"Stratosphere::8983476011169": 1,
+"Stratosphere::8860845899937": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -56198,7 +56200,9 @@
 "l": [
 "Navy/Black-Navy"
 ],
-"m": {}
+"m": {
+"Navy/Black-Navy": 1
+}
 },
 "Southside Boardshop::15456433865021": {
 "l": [
@@ -58712,7 +58716,9 @@
 "l": [
 "Green Apple / Bright Cactus / Varsity Red / Imperial Blue"
 ],
-"m": {}
+"m": {
+"Green Apple / Bright Cactus / Varsity Red / Imperial Blue": 1
+}
 },
 "Richmond Hood::8598925967524": {
 "l": [
@@ -58837,7 +58843,10 @@
 "m": {}
 },
 "Xtreme::15532622610526": {
-"l": [],
+"l": [
+"10.5",
+"9.5"
+],
 "m": {}
 },
 "Flatspot::15850384851317": {
