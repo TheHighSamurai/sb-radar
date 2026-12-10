@@ -17741,7 +17741,7 @@
 "Flatspot::15861411545461": true,
 "Flatspot::15850383901045": false,
 "Theory Skate Shop::15552940998843": false,
-"Southside Boardshop::15541263401277": false,
+"Southside Boardshop::15541263401277": true,
 "510 Skateboarding::15487609471081": false,
 "Travel Skate Shop::15553283162189": false,
 "Seasons Skate Shop::10557921788162": false,
@@ -58547,7 +58547,9 @@
 "m": {}
 },
 "Southside Boardshop::15541263401277": {
-"l": [],
+"l": [
+"8"
+],
 "m": {}
 },
 "510 Skateboarding::15487609471081": {
