@@ -12232,7 +12232,7 @@
 "Furnace Skate::10578617499832": true,
 "Furnace Skate::10458857439416": false,
 "Furnace Skate::10224036937912": true,
-"Furnace Skate::9979955708088": true,
+"Furnace Skate::9979955708088": false,
 "Furnace Skate::9894454132920": false,
 "Furnace Skate::9187200827576": true,
 "APB Store::11203936485412": true,
@@ -17713,7 +17713,7 @@
 "Feature::6752340705351": false,
 "Orchard::9232201023653": true,
 "Skaters Advocate::8797321167082": true,
-"DTLR::8826968211690": false,
+"DTLR::8826968211690": true,
 "Shoe Palace::8870606110926": true,
 "Orchard::9158264914085": true,
 "Orchard::9147294449829": true,
@@ -17808,8 +17808,7 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"DTLR::6535186874572": 2,
-"Furnace Skate::9979955708088": 2
+"DTLR::6535186874572": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -22436,12 +22435,8 @@
 "m": {}
 },
 "Furnace Skate::9979955708088": {
-"l": [
-"8"
-],
-"m": {
-"8": 2
-}
+"l": [],
+"m": {}
 },
 "Furnace Skate::9894454132920": {
 "a": "",
@@ -57739,7 +57734,9 @@
 "8.5",
 "9.5"
 ],
-"m": {}
+"m": {
+"8.5": 1
+}
 },
 "Olympia Skate Shop::15478791110963": {
 "l": [
@@ -58441,7 +58438,15 @@
 "m": {}
 },
 "DTLR::8826968211690": {
-"l": [],
+"l": [
+"10",
+"11",
+"12",
+"7",
+"8",
+"8.5",
+"9"
+],
 "m": {}
 },
 "Shoe Palace::8870606110926": {
@@ -62486,6 +62491,16 @@
 "title": "Nike SB x Arts-Rec Dunk Low Pro Shoes - Khaki / Amber Brown - Rough Green - Rust Pink",
 "t": 1796917266,
 "link": "https://www.flatspot.com/products/nike-sb-x-arts-rec-dunk-low-pro-shoes-khaki-amber-brown-rough-green-rust-pink"
+},
+"1580631735605919877": {
+"cid": "1550909316897177842",
+"keys": [
+"s:JF8010-302",
+"p:DTLR::8826968211690"
+],
+"title": "Nike Dunk Low 'Christmas'",
+"t": 1796922373,
+"link": "https://www.dtlr.com/products/nike-dunk-low-christmas-wf-green-jf8010-302"
 }
 },
 "nike_dunk_seeded": true,
