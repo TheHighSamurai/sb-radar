@@ -17323,7 +17323,7 @@
 "Pastime Skateshop::15971858874528": true,
 "Pastime Skateshop::15971862708384": true,
 "NJ Skateshop::15591446151202": true,
-"People Skate and Snowboard::15476212236503": true,
+"People Skate and Snowboard::15476212236503": false,
 "Richmond Hood::15781174870180": true,
 "Southside Boardshop::15477224735037": false,
 "Seasons Skate Shop::10476684050690": true,
@@ -17532,8 +17532,7 @@
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
 "DTLR::6535186874572": 2,
-"Shoe Palace::7532733628622": 1,
-"People Skate and Snowboard::15476212236503": 2
+"Shoe Palace::7532733628622": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -57071,12 +57070,8 @@
 "m": {}
 },
 "People Skate and Snowboard::15476212236503": {
-"l": [
-"Navy/Black"
-],
-"m": {
-"Navy/Black": 2
-}
+"l": [],
+"m": {}
 },
 "Richmond Hood::15781174870180": {
 "l": [
