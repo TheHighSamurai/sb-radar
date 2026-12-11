@@ -11877,7 +11877,7 @@
 "Stolen Skate Shop::7805038198828": true,
 "Stolen Skate Shop::7935888654380": false,
 "Stolen Skate Shop::7803903180844": false,
-"Stolen Skate Shop::7928996495404": true,
+"Stolen Skate Shop::7928996495404": false,
 "Stolen Skate Shop::7866546683948": true,
 "Stolen Skate Shop::7866543308844": true,
 "Stolen Skate Shop::7174970015788": true,
@@ -17533,8 +17533,7 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"DTLR::6535186874572": 2,
-"Stolen Skate Shop::7928996495404": 2
+"DTLR::6535186874572": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -21815,12 +21814,8 @@
 "m": {}
 },
 "Stolen Skate Shop::7928996495404": {
-"l": [
-"8.5"
-],
-"m": {
-"8.5": 2
-}
+"l": [],
+"m": {}
 },
 "Stolen Skate Shop::7866546683948": {
 "l": [
@@ -22102,7 +22097,7 @@
 "8"
 ],
 "m": {
-"7.5": 1
+"7.5": 2
 }
 },
 "The Block Skate Supply::8655545663703": {
