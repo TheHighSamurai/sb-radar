@@ -17464,7 +17464,7 @@
 "Kinetic::15556543152230": true,
 "Pawnshop Skate::16019093127328": true,
 "Underground Skateshop::8356277747912": true,
-"Innercity Skate::15595879923991": true,
+"Innercity Skate::15595879923991": false,
 "Stolen Skate Shop::8734212980780": true,
 "Swellophonic::7707494645842": false,
 "Icon Boardshop::15532642959656": false,
@@ -17531,8 +17531,7 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"DTLR::6535186874572": 2,
-"Innercity Skate::15595879923991": 2
+"DTLR::6535186874572": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -57216,7 +57215,7 @@
 "9.5"
 ],
 "m": {
-"9.5": 1
+"9.5": 2
 }
 },
 "Kinetic::15465940451430": {
@@ -58283,12 +58282,8 @@
 "m": {}
 },
 "Innercity Skate::15595879923991": {
-"l": [
-"8"
-],
-"m": {
-"8": 2
-}
+"l": [],
+"m": {}
 },
 "Stolen Skate Shop::8734212980780": {
 "l": [
