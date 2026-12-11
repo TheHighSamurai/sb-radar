@@ -29593,12 +29593,9 @@
 },
 "VU Skate Shop::11136161677479": {
 "l": [
-"8",
-"8.5"
+"8"
 ],
-"m": {
-"8.5": 2
-}
+"m": {}
 },
 "VU Skate Shop::11136153125031": {
 "l": [],
@@ -29610,12 +29607,9 @@
 },
 "VU Skate Shop::11136147488935": {
 "l": [
-"8",
-"8.5"
+"8"
 ],
-"m": {
-"8.5": 2
-}
+"m": {}
 },
 "VU Skate Shop::11128298111143": {
 "l": [
@@ -46656,12 +46650,9 @@
 },
 "Cal Surf::15432179155260": {
 "l": [
-"12",
-"9.5"
+"12"
 ],
-"m": {
-"9.5": 2
-}
+"m": {}
 },
 "Recess Skate & Snow::9493076050178": {
 "l": [
@@ -55690,7 +55681,9 @@
 "7",
 "9"
 ],
-"m": {}
+"m": {
+"10.5": 1
+}
 },
 "Stratosphere::8630840131745": {
 "l": [
@@ -61472,16 +61465,6 @@
 }
 },
 "msgs": {
-"1578475000518942781": {
-"cid": "1562917305531506738",
-"keys": [
-"t:zoom air paul rodriguez 1 x paisa boys",
-"p:Geometric Skate Shop::15526536118547"
-],
-"title": "Nike SB Zoom Air Paul Rodriguez 1 X Paisa Boys",
-"t": 1796408167,
-"link": "https://geometricskateshop.com/products/nike-sb-zoom-air-paul-rodriguez-1-x-paisa-boys"
-},
 "1578488835682074807": {
 "cid": "1550909316897177842",
 "keys": [
