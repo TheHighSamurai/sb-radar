@@ -17741,7 +17741,7 @@
 "Flatspot::15861411545461": true,
 "Flatspot::15850383901045": false,
 "Theory Skate Shop::15552940998843": false,
-"Southside Boardshop::15541263401277": true,
+"Southside Boardshop::15541263401277": false,
 "510 Skateboarding::15487609471081": false,
 "Travel Skate Shop::15553283162189": false,
 "Seasons Skate Shop::10557921788162": false,
@@ -17820,8 +17820,7 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"DTLR::6535186874572": 2,
-"Southside Boardshop::15541263401277": 2
+"DTLR::6535186874572": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -58530,12 +58529,8 @@
 "m": {}
 },
 "Southside Boardshop::15541263401277": {
-"l": [
-"8"
-],
-"m": {
-"8": 2
-}
+"l": [],
+"m": {}
 },
 "510 Skateboarding::15487609471081": {
 "l": [],
