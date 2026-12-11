@@ -21190,7 +21190,9 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"10.5": 1
+}
 },
 "Richmond Hood::10226736824484": {
 "l": [
@@ -61470,15 +61472,6 @@
 }
 },
 "msgs": {
-"1578453608062517482": {
-"cid": "1562917305531506738",
-"keys": [
-"p:Theory Skate Shop::15552940998843"
-],
-"title": "Nike SB Paul Rodriguez x Paisaboys",
-"t": 1796403067,
-"link": "https://theoryskate.com/products/nike-sb-paul-rodriguez-x-paisaboys"
-},
 "1578475000518942781": {
 "cid": "1562917305531506738",
 "keys": [
