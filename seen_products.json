@@ -17391,7 +17391,7 @@
 "VU Skate Shop::11337257091239": true,
 "Oneness::10438106873940": true,
 "Flatspot::15861411447157": true,
-"Arts & Rec::15834383286383": true,
+"Arts & Rec::15834383286383": false,
 "303 Annex::10421833269313": true,
 "303 Boards::10421833269313": true,
 "After Hours Skateshop::10456941265151": true,
@@ -17533,8 +17533,7 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"DTLR::6535186874572": 2,
-"Arts & Rec::15834383286383": 2
+"DTLR::6535186874572": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -56326,6 +56325,7 @@
 "CCS::7371004903607": {
 "l": [
 "10.0",
+"10.5",
 "11.0",
 "11.5",
 "14.0",
@@ -57747,12 +57747,8 @@
 "m": {}
 },
 "Arts & Rec::15834383286383": {
-"l": [
-"5.5"
-],
-"m": {
-"5.5": 2
-}
+"l": [],
+"m": {}
 },
 "303 Annex::10421833269313": {
 "l": [
@@ -58218,7 +58214,7 @@
 "9.5"
 ],
 "m": {
-"8.5": 1
+"8.5": 2
 }
 },
 "No-Comply::15541777727673": {
@@ -61774,6 +61770,16 @@
 "title": "Nike SB Force 58- Shadow Brown/Black",
 "t": 1797017764,
 "link": "https://seasonsskateshop.com/products/nike-sb-air-max-ishod-grand-purple-black-noble-purple"
+},
+"1581113701325607085": {
+"cid": "1562917305531506738",
+"keys": [
+"t:zoom janoski og summit white black summit white white",
+"p:CCS::7371004903607"
+],
+"title": "Nike SB Zoom Janoski OG+ Shoes - Summit White/Black/Summit White/White",
+"t": 1797037283,
+"link": "https://ccs.com/products/nike-sb-zoom-janoski-og-plus-shoes-summit-white-black-summit-white-white"
 }
 },
 "nike_dunk_seeded": true,
