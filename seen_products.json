@@ -17464,7 +17464,7 @@
 "Civil::15621565940000": false,
 "Kinetic::15556543152230": true,
 "Pawnshop Skate::16019093127328": true,
-"Underground Skateshop::8356277747912": true,
+"Underground Skateshop::8356277747912": false,
 "Innercity Skate::15595879923991": false,
 "Stolen Skate Shop::8734212980780": true,
 "Swellophonic::7707494645842": false,
@@ -17533,8 +17533,7 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"DTLR::6535186874572": 2,
-"Underground Skateshop::8356277747912": 2
+"DTLR::6535186874572": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -18456,7 +18455,9 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"9.5": 1
+}
 },
 "PLA Folsom::8725133754526": {
 "l": [
@@ -58234,12 +58235,8 @@
 "m": {}
 },
 "Underground Skateshop::8356277747912": {
-"l": [
-"9.5"
-],
-"m": {
-"9.5": 2
-}
+"l": [],
+"m": {}
 },
 "Innercity Skate::15595879923991": {
 "l": [],
