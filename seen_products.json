@@ -6583,6 +6583,7 @@
 "No-Comply::6249131999417",
 "No-Comply::6701865697465",
 "No-Comply::7578482639033",
+"No-Comply::7615705088185",
 "No-Comply::7682474180793",
 "No-Comply::7731912671417",
 "No-Comply::7765903835321",
@@ -10986,6 +10987,15 @@
 "sizes": "Check site",
 "link": "https://innercityskate.com/products/nike-sb-yuto-denim-skate-pants",
 "image": "https://cdn.shopify.com/s/files/1/0098/6716/5762/files/ScreenShot2026-12-12at5.56.02PM.png?v=1797126970",
+"local": false
+},
+{
+"store": "No-Comply",
+"title": "Nike SB Skate Double Knee Pant - Black",
+"price": "77.00",
+"sizes": "30\", 32\"",
+"link": "https://www.nocomplyatx.com/products/nike-sb-skate-double-knee-pant-black",
+"image": "https://cdn.shopify.com/s/files/1/2919/3396/files/be92dd5b-976b-482b-bcde-3d9879f940c4.webp?v=1696363342",
 "local": false
 }
 ],
