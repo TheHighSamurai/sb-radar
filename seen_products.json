@@ -5572,6 +5572,7 @@
 "Innercity Skate::15575730356503",
 "Innercity Skate::15595879923991",
 "Innercity Skate::15596018368791",
+"Innercity Skate::15645721067799",
 "Innercity Skate::8065331331351",
 "Innercity Skate::8205713637655",
 "Innercity Skate::8253827121431",
@@ -10965,7 +10966,17 @@
 "Xhibition",
 "Xtreme"
 ],
-"weekly_digest": [],
+"weekly_digest": [
+{
+"store": "Innercity Skate",
+"title": "Nike SB Bleacher Crewneck - Black/White",
+"price": "74.99",
+"sizes": "Check site",
+"link": "https://innercityskate.com/products/nike-sb-bleacher-crewneck-black-white",
+"image": "https://cdn.shopify.com/s/files/1/0098/6716/5762/files/ScreenShot2026-12-12at5.19.54PM.png?v=1797124800",
+"local": false
+}
+],
 "apparel_seeded": true,
 "last_digest_date": "2026-12-11",
 "stock": {
