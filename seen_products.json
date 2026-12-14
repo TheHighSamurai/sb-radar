@@ -6248,6 +6248,7 @@
 "Mainland::8648110145621",
 "Mainland::8648152973397",
 "Mainland::8661363621973",
+"Mainland::8702415831125",
 "NJ Skateshop::15396784046114",
 "NJ Skateshop::15419208990754",
 "NJ Skateshop::15421473587234",
@@ -11048,6 +11049,15 @@
 "sizes": "XL, S, L, M",
 "link": "https://pawnshopskate.com/products/nike-sb-kyle-wilson-air-max-tee",
 "image": "https://cdn.shopify.com/s/files/1/0628/0852/2912/files/Photoroom_20261214_120628.jpg?v=1797278807",
+"local": false
+},
+{
+"store": "Mainland",
+"title": "Nike SB Kyle Wilson Skate Tee",
+"price": "50.00",
+"sizes": "None purchasable yet \u2014 will alert when sizes unlock",
+"link": "https://mainlandskateandsurf.com/products/nike-sb-kyle-wilson-skate-tee",
+"image": "https://cdn.shopify.com/s/files/1/1230/8246/files/nike-sb-tee-kyle-wilson-skate-tee-shirt-short-sleeve-black-IW6964-010.png?v=1797286764",
 "local": false
 }
 ],
@@ -17645,7 +17655,7 @@
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
 "DTLR::6535186874572": 2,
-"Flatspot::15663966683509": 1
+"Flatspot::15663966683509": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -43422,7 +43432,7 @@
 "UK 9.5"
 ],
 "m": {
-"UK 9.5": 1
+"UK 9.5": 2
 }
 },
 "Flatspot::15915399151989": {
