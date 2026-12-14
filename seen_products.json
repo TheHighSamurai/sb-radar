@@ -5575,6 +5575,7 @@
 "Innercity Skate::15645721067799",
 "Innercity Skate::15645748789527",
 "Innercity Skate::15649659846935",
+"Innercity Skate::15649663287575",
 "Innercity Skate::8065331331351",
 "Innercity Skate::8205713637655",
 "Innercity Skate::8253827121431",
@@ -11016,6 +11017,15 @@
 "sizes": "X-Large",
 "link": "https://innercityskate.com/products/nike-sb-oc-4-t-shirt",
 "image": "https://cdn.shopify.com/s/files/1/0098/6716/5762/files/NIKE_SB_OC_4_T-SHIRT_Black.jpg?v=1797207983",
+"local": false
+},
+{
+"store": "Innercity Skate",
+"title": "Nike SB Repeat T-Shirt",
+"price": "44.99",
+"sizes": "None purchasable yet \u2014 will alert when sizes unlock",
+"link": "https://innercityskate.com/products/nike-sb-repeat-t-shirt",
+"image": "https://cdn.shopify.com/s/files/1/0098/6716/5762/files/nike_sb_repeat_t-shirt_Background_Removed.png?v=1797208331",
 "local": false
 }
 ],
