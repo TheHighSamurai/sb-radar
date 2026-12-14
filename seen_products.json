@@ -9231,6 +9231,7 @@
 "Suite160::8701720592580",
 "Suite160::8701760012484",
 "Suite160::8701761159364",
+"Suite160::8963183280324",
 "Sun Diego Boardshop::10272462471360",
 "Sun Diego Boardshop::7930060996800",
 "Sun Diego Boardshop::7930062864576",
@@ -17606,7 +17607,8 @@
 "Time Machine::15417047449750": true,
 "NJ Skateshop::8356402888738": true,
 "NJ Skateshop::8451556048930": true,
-"Skatepark of Tampa::15585692778769": false
+"Skatepark of Tampa::15585692778769": false,
+"Suite160::8963183280324": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -17632,9 +17634,7 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"DTLR::6535186874572": 2,
-"Stratosphere::8983476011169": 1,
-"Stratosphere::8860845899937": 1
+"DTLR::6535186874572": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -55813,9 +55813,7 @@
 "l": [
 "Navy/Black-Navy"
 ],
-"m": {
-"Navy/Black-Navy": 1
-}
+"m": {}
 },
 "Southside Boardshop::15456433865021": {
 "l": [
@@ -58294,9 +58292,7 @@
 "l": [
 "Green Apple / Bright Cactus / Varsity Red / Imperial Blue"
 ],
-"m": {
-"Green Apple / Bright Cactus / Varsity Red / Imperial Blue": 1
-}
+"m": {}
 },
 "Richmond Hood::8598925967524": {
 "l": [
@@ -58523,6 +58519,19 @@
 },
 "Skatepark of Tampa::15585692778769": {
 "l": [],
+"m": {}
+},
+"Suite160::8963183280324": {
+"l": [
+"10",
+"10.5",
+"11",
+"11.5",
+"12",
+"13",
+"9",
+"9.5"
+],
 "m": {}
 }
 },
@@ -61714,6 +61723,17 @@
 "title": "Nike SB - Air Force 1 Low (Light Orewood Brown)",
 "t": 1797171366,
 "link": "https://njskateshop.com/products/nike-sb-air-force-1-low-light-orewood-brown"
+},
+"1582120305177141329": {
+"cid": "1562917305531506738",
+"keys": [
+"s:HF7545-003",
+"t:air max 95 black varsity maize stadium green",
+"p:Suite160::8963183280324"
+],
+"title": "Nike SB Air Max 95 Men\u2019s - Black/Varsity Maize/Stadium Green",
+"t": 1797277275,
+"link": "https://suite160.com/products/nike-sb-air-max-95-men-s-black-varsity-maize-stadium-green"
 }
 },
 "nike_dunk_seeded": true,
