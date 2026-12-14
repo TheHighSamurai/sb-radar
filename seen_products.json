@@ -5576,6 +5576,7 @@
 "Innercity Skate::15645748789527",
 "Innercity Skate::15649659846935",
 "Innercity Skate::15649663287575",
+"Innercity Skate::15649895448855",
 "Innercity Skate::8065331331351",
 "Innercity Skate::8205713637655",
 "Innercity Skate::8253827121431",
@@ -11026,6 +11027,15 @@
 "sizes": "None purchasable yet \u2014 will alert when sizes unlock",
 "link": "https://innercityskate.com/products/nike-sb-repeat-t-shirt",
 "image": "https://cdn.shopify.com/s/files/1/0098/6716/5762/files/nike_sb_repeat_t-shirt_Background_Removed.png?v=1797208331",
+"local": false
+},
+{
+"store": "Innercity Skate",
+"title": "Nike SB Max 90 Vase T-Shirt",
+"price": "44.99",
+"sizes": "Large, X-Large",
+"link": "https://innercityskate.com/products/nike-sb-max-90-vase-t-shirt",
+"image": "https://cdn.shopify.com/s/files/1/0098/6716/5762/files/nike_sb_vase_tee_black_backside.webp?v=1797214489",
 "local": false
 }
 ],
