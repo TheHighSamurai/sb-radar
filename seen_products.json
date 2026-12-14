@@ -11444,7 +11444,7 @@
 "Underground Skateshop::8326098452680": true,
 "Underground Skateshop::8326099697864": true,
 "Underground Skateshop::8326099009736": true,
-"Underground Skateshop::8325576261832": true,
+"Underground Skateshop::8325576261832": false,
 "Underground Skateshop::8325312872648": true,
 "Underground Skateshop::8320707035336": false,
 "Underground Skateshop::8313543393480": true,
@@ -17547,7 +17547,7 @@
 "Bluetile Skateboards::15621100241122": false,
 "NJ Skateshop::15685777719330": true,
 "Flatspot::15861411545461": true,
-"Flatspot::15850383901045": true,
+"Flatspot::15850383901045": false,
 "Theory Skate Shop::15552940998843": false,
 "Southside Boardshop::15541263401277": false,
 "510 Skateboarding::15487609471081": false,
@@ -17644,9 +17644,7 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"DTLR::6535186874572": 2,
-"Underground Skateshop::8325576261832": 2,
-"Flatspot::15850383901045": 2
+"DTLR::6535186874572": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -17831,13 +17829,10 @@
 "l": [
 "10.5",
 "11.5",
-"8.5",
 "9",
 "9.5"
 ],
-"m": {
-"8.5": 2
-}
+"m": {}
 },
 "Sixes and Sevens::10307807510697": {
 "l": [
@@ -20654,12 +20649,8 @@
 "m": {}
 },
 "Underground Skateshop::8325576261832": {
-"l": [
-"White"
-],
-"m": {
-"White": 2
-}
+"l": [],
+"m": {}
 },
 "Underground Skateshop::8325312872648": {
 "l": [
@@ -37679,7 +37670,7 @@
 "9.5"
 ],
 "m": {
-"10.5": 1
+"10.5": 2
 }
 },
 "LB Skate::8991785156764": {
@@ -58149,12 +58140,8 @@
 "m": {}
 },
 "Flatspot::15850383901045": {
-"l": [
-"UK 10.5"
-],
-"m": {
-"UK 10.5": 2
-}
+"l": [],
+"m": {}
 },
 "Theory Skate Shop::15552940998843": {
 "l": [],
