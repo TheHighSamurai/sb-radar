@@ -7408,6 +7408,7 @@
 "Pawnshop Skate::16015292596384",
 "Pawnshop Skate::16018668093600",
 "Pawnshop Skate::16019093127328",
+"Pawnshop Skate::16050924126368",
 "People Skate and Snowboard::15420133146839",
 "People Skate and Snowboard::15420144353495",
 "People Skate and Snowboard::15420226011351",
@@ -11038,6 +11039,15 @@
 "sizes": "Large, X-Large",
 "link": "https://innercityskate.com/products/nike-sb-max-90-vase-t-shirt",
 "image": "https://cdn.shopify.com/s/files/1/0098/6716/5762/files/nike_sb_vase_tee_black_backside.webp?v=1797214489",
+"local": false
+},
+{
+"store": "Pawnshop Skate",
+"title": "Nike SB Kyle Wilson Air Max Tee",
+"price": "50.00",
+"sizes": "XL, S, L, M",
+"link": "https://pawnshopskate.com/products/nike-sb-kyle-wilson-air-max-tee",
+"image": "https://cdn.shopify.com/s/files/1/0628/0852/2912/files/Photoroom_20261214_120628.jpg?v=1797278807",
 "local": false
 }
 ],
