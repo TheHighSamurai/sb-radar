@@ -5582,6 +5582,7 @@
 "Innercity Skate::15649659846935",
 "Innercity Skate::15649663287575",
 "Innercity Skate::15649895448855",
+"Innercity Skate::15653139742999",
 "Innercity Skate::8065331331351",
 "Innercity Skate::8205713637655",
 "Innercity Skate::8253827121431",
@@ -17668,7 +17669,8 @@
 "Embassy::15446751477815": true,
 "Olympia Skate Shop::15527748665651": true,
 "Brooklyn Projects::16606091509841": true,
-"Southside Boardshop::15527459422525": true
+"Southside Boardshop::15527459422525": true,
+"Innercity Skate::15653139742999": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -58585,6 +58587,21 @@
 "9.5"
 ],
 "m": {}
+},
+"Innercity Skate::15653139742999": {
+"l": [
+"10",
+"10.5",
+"11",
+"11.5",
+"12",
+"13",
+"8",
+"8.5",
+"9",
+"9.5"
+],
+"m": {}
 }
 },
 "muted": {
@@ -61858,6 +61875,17 @@
 "title": "Air Max 95 Kyle Wilson Black Varsity Maize Stadium Green HF7545003 Nike SB Skateboarding Shoes",
 "t": 1797314763,
 "link": "https://southsideskateshop.com/products/air-max-95-kyle-wilson-black-varsity-maize-stadium-green-nike-sb-skateboarding-shoes-hf7545003"
+},
+"1582397143770210459": {
+"cid": "1562917305531506738",
+"keys": [
+"s:HF7545-003",
+"t:air max 95 black varsity maize stadium green",
+"p:Innercity Skate::15653139742999"
+],
+"title": "Nike SB Air Max 95 \u2013 Black/Varsity Maize-Stadium Green",
+"t": 1797343280,
+"link": "https://innercityskate.com/products/nike-sb-air-max-95-kyle-wilson"
 }
 },
 "nike_dunk_seeded": true,
