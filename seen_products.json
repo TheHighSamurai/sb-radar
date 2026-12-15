@@ -5351,6 +5351,7 @@
 "Humidity Skateshop::10487519936803",
 "Humidity Skateshop::10487622205731",
 "Humidity Skateshop::10487695671587",
+"Humidity Skateshop::10523068563747",
 "Humidity Skateshop::8582743097635",
 "Humidity Skateshop::8583005700387",
 "Humidity Skateshop::8583140999459",
@@ -17787,7 +17788,8 @@
 "Mainland::8690830639189": true,
 "Kinetic::15559633666150": true,
 "LB Skate::9463136551068": true,
-"Unheardof::10909858463909": true
+"Unheardof::10909858463909": true,
+"Humidity Skateshop::10523068563747": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -17814,7 +17816,7 @@
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
 "DTLR::6535186874572": 2,
-"Arts & Rec::15834635829359": 1
+"Arts & Rec::15834635829359": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -20722,7 +20724,7 @@
 "9.5"
 ],
 "m": {
-"10": 1
+"10": 2
 }
 },
 "Underground Skateshop::8318430216392": {
@@ -58006,10 +58008,10 @@
 "7.5"
 ],
 "m": {
-"7.5": 1,
-"12.5": 1,
-"6.5": 1,
-"6": 1
+"7.5": 2,
+"12.5": 2,
+"6.5": 2,
+"6": 2
 }
 },
 "Social Status::6637573963818": {
@@ -58987,6 +58989,19 @@
 "13",
 "14",
 "8",
+"8.5",
+"9",
+"9.5"
+],
+"m": {}
+},
+"Humidity Skateshop::10523068563747": {
+"l": [
+"10",
+"10.5",
+"11",
+"11.5",
+"13",
 "8.5",
 "9",
 "9.5"
@@ -62521,6 +62536,17 @@
 "title": "Nike SB x Kyle Wilson Air Max 95 'Black/Varsity Maze'",
 "t": 1797350162,
 "link": "https://unheardofbrand.com/products/nike-sb-air-max-95-hf7545-003"
+},
+"1582434862764134573": {
+"cid": "1562917305531506738",
+"keys": [
+"s:HF7545-003",
+"t:air max 95 kyle wilson black and dutch green",
+"p:Humidity Skateshop::10523068563747"
+],
+"title": "Nike SB Air Max 95 \"Kyle Wilson\" 'Black and Dutch Green'",
+"t": 1797352272,
+"link": "https://humiditynola.com/products/nike-sb-air-max-95-kyle-wilson-black-and-dutch-green"
 }
 },
 "nike_dunk_seeded": true,
