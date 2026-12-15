@@ -58755,15 +58755,12 @@
 "11.5",
 "12",
 "13",
-"14",
 "8",
 "8.5",
 "9",
 "9.5"
 ],
-"m": {
-"14": 2
-}
+"m": {}
 },
 "Travel Skate Shop::15599392620621": {
 "l": [
@@ -58771,12 +58768,9 @@
 "12",
 "13",
 "8",
-"8.5",
 "9"
 ],
-"m": {
-"8.5": 2
-}
+"m": {}
 },
 "35th North::15611040628772": {
 "l": [
@@ -58933,6 +58927,7 @@
 "11.0 M",
 "11.5 M",
 "12.0 M",
+"13.0 M",
 "8.0 M",
 "8.5 M",
 "9.0 M",
@@ -62461,6 +62456,17 @@
 "title": "Nike SB Air Max 95 Black / Varsity Maize / Stadium Green Shoes (Red Description)",
 "t": 1797347467,
 "link": "https://lbskate.com/products/nike-sb-air-max-95-black-varsity-maize-stadium-green-shoes"
+},
+"1582415960353149060": {
+"cid": "1562917305531506738",
+"keys": [
+"s:HF7545-003",
+"t:kyle wilson air max 95 black varsity maize stadium green",
+"p:Kinetic::15559633666150"
+],
+"title": "Nike SB Kyle Wilson Air Max 95 (Black/Varsity Maize-Stadium Green)",
+"t": 1797347765,
+"link": "https://kineticskateboarding.com/products/nike-sb-kyle-wilson-air-max-95-black-varsity-maize-stadium-green"
 }
 },
 "nike_dunk_seeded": true,
