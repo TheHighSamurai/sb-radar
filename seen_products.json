@@ -6270,6 +6270,7 @@
 "NJ Skateshop::15685777719330",
 "NJ Skateshop::15697567678498",
 "NJ Skateshop::15697594843170",
+"NJ Skateshop::15749090607138",
 "NJ Skateshop::2256769581115",
 "NJ Skateshop::7781460181026",
 "NJ Skateshop::7802310983714",
@@ -17648,7 +17649,8 @@
 "NJ Skateshop::8356402888738": true,
 "NJ Skateshop::8451556048930": true,
 "Skatepark of Tampa::15585692778769": false,
-"Suite160::8963183280324": true
+"Suite160::8963183280324": true,
+"NJ Skateshop::15749090607138": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -21119,7 +21121,7 @@
 "8"
 ],
 "m": {
-"8": 1
+"8": 2
 }
 },
 "Richmond Hood::10345652224164": {
@@ -58539,6 +58541,21 @@
 "9.5"
 ],
 "m": {}
+},
+"NJ Skateshop::15749090607138": {
+"l": [
+"10",
+"10.5",
+"11",
+"11.5",
+"12",
+"13",
+"8",
+"8.5",
+"9",
+"9.5"
+],
+"m": {}
 }
 },
 "muted": {
@@ -61759,6 +61776,17 @@
 "title": "Nike SB Blazer Mid Shoe - Black / White",
 "t": 1797286267,
 "link": "https://35thnorth.com/products/nike-sb-zoom-blazer-mid"
+},
+"1582222179628748851": {
+"cid": "1562917305531506738",
+"keys": [
+"s:HF7545-003",
+"t:air max 95 black varsity maize",
+"p:NJ Skateshop::15749090607138"
+],
+"title": "Nike SB - Air Max 95 (Black/Varsity Maize)",
+"t": 1797301564,
+"link": "https://njskateshop.com/products/nike-sb-air-max-95-black-varsity-maize"
 }
 },
 "nike_dunk_seeded": true,
