@@ -11974,7 +11974,7 @@
 "Richmond Hood::10273801371812": true,
 "Richmond Hood::10345659891876": true,
 "Richmond Hood::10345668608164": true,
-"Richmond Hood::10345658974372": true,
+"Richmond Hood::10345658974372": false,
 "Richmond Hood::10345652224164": true,
 "Richmond Hood::10341931581604": true,
 "Richmond Hood::10338401288356": true,
@@ -17942,8 +17942,7 @@
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
 "DTLR::6535186874572": 2,
-"NJ Skateshop::15697594843170": 2,
-"Richmond Hood::10345658974372": 2
+"NJ Skateshop::15697594843170": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -21380,12 +21379,8 @@
 "m": {}
 },
 "Richmond Hood::10345658974372": {
-"l": [
-"11.5"
-],
-"m": {
-"11.5": 2
-}
+"l": [],
+"m": {}
 },
 "Richmond Hood::10345652224164": {
 "l": [
