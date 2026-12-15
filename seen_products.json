@@ -9483,6 +9483,7 @@
 "Theory Skate Shop::15570150785211",
 "Theory Skate Shop::15605454373051",
 "Theory Skate Shop::15605477507259",
+"Theory Skate Shop::15605494350011",
 "Theory Skate Shop::7910930186427",
 "Theory Skate Shop::7910936936635",
 "Theory Skate Shop::7914806542523",
@@ -11303,6 +11304,15 @@
 "link": "https://theoryskate.com/products/nike-sb-yuto-short-sleeve-skate-jersey-black-anthracite",
 "image": "https://cdn.shopify.com/s/files/1/0411/9855/1205/files/ScreenShot2026-12-15at4.41.47PM.png?v=1797371136",
 "local": false
+},
+{
+"store": "Theory Skate Shop",
+"title": "Nike SB Kyle Wilson Skate T-Shirt (Black)",
+"price": "50.00",
+"sizes": "M, S, L, XL",
+"link": "https://theoryskate.com/products/nike-sb-kyle-wilson-skate-t-shirt-black",
+"image": null,
+"local": false
 }
 ],
 "apparel_seeded": true,
@@ -12224,7 +12234,7 @@
 "Stolen Skate Shop::8029993369644": true,
 "Stolen Skate Shop::8029988159532": false,
 "Stolen Skate Shop::7964474048556": true,
-"Stolen Skate Shop::7805038198828": true,
+"Stolen Skate Shop::7805038198828": false,
 "Stolen Skate Shop::7935888654380": false,
 "Stolen Skate Shop::7803903180844": false,
 "Stolen Skate Shop::7928996495404": false,
@@ -17933,7 +17943,7 @@
 "Drift House::9600198246655": 1,
 "DTLR::6535186874572": 2,
 "NJ Skateshop::15697594843170": 2,
-"Stolen Skate Shop::7805038198828": 2
+"Richmond Hood::10345658974372": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -21373,7 +21383,9 @@
 "l": [
 "11.5"
 ],
-"m": {}
+"m": {
+"11.5": 1
+}
 },
 "Richmond Hood::10345652224164": {
 "l": [
@@ -22171,12 +22183,8 @@
 "m": {}
 },
 "Stolen Skate Shop::7805038198828": {
-"l": [
-"12"
-],
-"m": {
-"12": 2
-}
+"l": [],
+"m": {}
 },
 "Stolen Skate Shop::7935888654380": {
 "l": [],
@@ -59155,7 +59163,7 @@
 "9.5"
 ],
 "m": {
-"10.5": 1
+"10.5": 2
 }
 },
 "The Block Skate Supply::15578473169111": {
