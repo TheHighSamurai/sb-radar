@@ -5701,6 +5701,7 @@
 "Kinetic::15514160562278",
 "Kinetic::15553367834726",
 "Kinetic::15556543152230",
+"Kinetic::15559633666150",
 "Kinetic::15559754580070",
 "Kinetic::15571490766950",
 "Kinetic::15579552776294",
@@ -5935,6 +5936,7 @@
 "LB Skate::9277007462556",
 "LB Skate::9305344114844",
 "LB Skate::9421505593500",
+"LB Skate::9463136551068",
 "LICK NYC::10365863297279",
 "LICK NYC::10413453934847",
 "LICK NYC::8971657445631",
@@ -6024,6 +6026,7 @@
 "Livestock::7559482540117",
 "Long Beach Skate::html::nike sb",
 "Long Beach Skate::html::nike sb air force 1 x yuto white/iron grey/coconut milk shoe",
+"Long Beach Skate::html::nike sb air max 95 black / varsity maize / stadium green sho",
 "Long Beach Skate::html::nike sb energy skate l/s shirt",
 "Long Beach Skate::html::nike sb force 58 shadow brown/black-burgundy ash shoes (dv54",
 "Long Beach Skate::html::nike sb ps8 safari cobblestone/monarch shoes (ir0460-001)",
@@ -17760,7 +17763,9 @@
 "Pharmacy Temecula::7715156623442": true,
 "Deli Skate Supply::15489094680825": true,
 "Xtreme::15583569150046": true,
-"Mainland::8690830639189": true
+"Mainland::8690830639189": true,
+"Kinetic::15559633666150": true,
+"LB Skate::9463136551068": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -57266,6 +57271,7 @@
 },
 "Coureur Goods::10427726561535": {
 "l": [
+"10",
 "11",
 "12",
 "8.5",
@@ -58756,7 +58762,7 @@
 "9.5"
 ],
 "m": {
-"14": 1
+"14": 2
 }
 },
 "Travel Skate Shop::15599392620621": {
@@ -58769,7 +58775,7 @@
 "9"
 ],
 "m": {
-"8.5": 1
+"8.5": 2
 }
 },
 "35th North::15611040628772": {
@@ -58917,6 +58923,35 @@
 "Mainland::8690830639189": {
 "l": [
 "Black/Varsity Maize"
+],
+"m": {}
+},
+"Kinetic::15559633666150": {
+"l": [
+"10.0 M",
+"10.5 M",
+"11.0 M",
+"11.5 M",
+"12.0 M",
+"8.0 M",
+"8.5 M",
+"9.0 M",
+"9.5 M"
+],
+"m": {}
+},
+"LB Skate::9463136551068": {
+"l": [
+"10",
+"10.5",
+"11",
+"11.5",
+"12",
+"14",
+"8",
+"8.5",
+"9",
+"9.5"
 ],
 "m": {}
 }
@@ -62394,6 +62429,38 @@
 "title": "Nike SB Air Max 95 \"Kyle Wilson\" Skate Shoes",
 "t": 1797347169,
 "link": "https://mainlandskateandsurf.com/products/nike-sb-air-max-95-kyle-wilson-skate-shoes"
+},
+"1582414697456738385": {
+"cid": "1562917305531506738",
+"keys": [
+"t:air max 95 black varsity maize stadium green red description",
+"p:Long Beach Skate::html::nike sb air max 95 black / varsity maize / stadium green sho"
+],
+"title": "Nike SB Air Max 95 Black / Varsity Maize / Stadium Green Shoes (Red Description)",
+"t": 1797347464,
+"link": "https://longbeachskate.com"
+},
+"1582414703127167037": {
+"cid": "1562917305531506738",
+"keys": [
+"s:HF7545-003",
+"t:kyle wilson air max 95 black varsity maize stadium green",
+"p:Kinetic::15559633666150"
+],
+"title": "Nike SB Kyle Wilson Air Max 95 (Black/Varsity Maize-Stadium Green)",
+"t": 1797347466,
+"link": "https://kineticskateboarding.com/products/nike-sb-kyle-wilson-air-max-95-black-varsity-maize-stadium-green"
+},
+"1582414711629152307": {
+"cid": "1562917305531506738",
+"keys": [
+"s:HF7545-003",
+"t:air max 95 black varsity maize stadium green red description",
+"p:LB Skate::9463136551068"
+],
+"title": "Nike SB Air Max 95 Black / Varsity Maize / Stadium Green Shoes (Red Description)",
+"t": 1797347467,
+"link": "https://lbskate.com/products/nike-sb-air-max-95-black-varsity-maize-stadium-green-shoes"
 }
 },
 "nike_dunk_seeded": true,
