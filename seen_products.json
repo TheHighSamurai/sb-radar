@@ -3228,6 +3228,8 @@
 "Exodus Rideshop::9126366249078",
 "Exodus Rideshop::9126376439926",
 "Exodus Rideshop::9154512093302",
+"Exodus Rideshop::9154512912502",
+"Exodus Rideshop::9156021649526",
 "Exodus Rideshop::9187067002998",
 "Exodus Rideshop::9187098624118",
 "Exodus Rideshop::9187109503094",
@@ -11174,6 +11176,24 @@
 "link": "https://seasonsskateshop.com/products/nike-sb-am95-tee-black-copy-1",
 "image": "https://cdn.shopify.com/s/files/1/0489/2943/9896/files/library-6FAEC1A2-D182-45A3-A05F-C35FA5F1A871-L0-001.jpg?v=1797289969",
 "local": false
+},
+{
+"store": "Exodus Rideshop",
+"title": "Nike SB Kyle Wilson AM95 Tee - Black",
+"price": "50.00",
+"sizes": "M, L, XL",
+"link": "https://exodusrideshop.com/products/nike-sb-kyle-wilson-am95-tee-black",
+"image": "https://cdn.shopify.com/s/files/1/0018/1832/9147/files/D6_IW6964-010_PHSFM001_4X5-2000.png?v=1795547106",
+"local": false
+},
+{
+"store": "Exodus Rideshop",
+"title": "Nike SB Kyle Wilson AM95 Tee - White",
+"price": "50.00",
+"sizes": "M, L, XL",
+"link": "https://exodusrideshop.com/products/nike-sb-kyle-wilson-am95-tee-white",
+"image": "https://cdn.shopify.com/s/files/1/0018/1832/9147/files/D6_IW6964-100_PHSFM001_4X5-2000.png?v=1795469277",
+"local": false
 }
 ],
 "apparel_seeded": true,
@@ -17724,7 +17744,7 @@
 "Underground Skateshop::8358566396104": true,
 "The Block Skate Supply::15551117033687": true,
 "Black Sheep NC::7716046864430": true,
-"Xtreme::15532622610526": true,
+"Xtreme::15532622610526": false,
 "Flatspot::15850384851317": true,
 "Val Surf::16037661802656": true,
 "No-Comply::15768625184953": true,
@@ -17793,8 +17813,7 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"DTLR::6535186874572": 2,
-"Xtreme::15532622610526": 2
+"DTLR::6535186874572": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -58512,12 +58531,8 @@
 "m": {}
 },
 "Xtreme::15532622610526": {
-"l": [
-"5.5"
-],
-"m": {
-"5.5": 2
-}
+"l": [],
+"m": {}
 },
 "Flatspot::15850384851317": {
 "l": [
@@ -58674,7 +58689,9 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"10": 1
+}
 },
 "Brooklyn Projects::16606091509841": {
 "l": [
