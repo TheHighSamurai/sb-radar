@@ -1222,6 +1222,7 @@
 "Brooklyn Projects::16542423449681",
 "Brooklyn Projects::16542454808657",
 "Brooklyn Projects::16542485151825",
+"Brooklyn Projects::16606091509841",
 "Brooklyn Projects::4494849900625",
 "Brooklyn Projects::6603237654609",
 "Brooklyn Projects::6637509804113",
@@ -8910,6 +8911,7 @@
 "Southside Boardshop::15502112457021",
 "Southside Boardshop::15502395769149",
 "Southside Boardshop::15510678110525",
+"Southside Boardshop::15527459422525",
 "Southside Boardshop::15541263401277",
 "Southside Boardshop::15563638079805",
 "Southside Boardshop::15563645026621",
@@ -17664,7 +17666,9 @@
 "Suite160::8963183280324": true,
 "NJ Skateshop::15749090607138": true,
 "Embassy::15446751477815": true,
-"Olympia Skate Shop::15527748665651": true
+"Olympia Skate Shop::15527748665651": true,
+"Brooklyn Projects::16606091509841": true,
+"Southside Boardshop::15527459422525": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -35484,7 +35488,9 @@
 "M8.5 / W10",
 "M9 / W10.5"
 ],
-"m": {}
+"m": {
+"M8.5 / W10": 1
+}
 },
 "Overload::9946118947063": {
 "l": [
@@ -58461,12 +58467,9 @@
 },
 "Kinetic::15609734332518": {
 "l": [
-"11.0 M",
-"12.0 M"
+"11.0 M"
 ],
-"m": {
-"12.0 M": 2
-}
+"m": {}
 },
 "Kinetic::15609734496358": {
 "l": [],
@@ -58559,6 +58562,37 @@
 "11.5",
 "12",
 "13",
+"9",
+"9.5"
+],
+"m": {}
+},
+"Brooklyn Projects::16606091509841": {
+"l": [
+"10",
+"10.5",
+"11",
+"11.5",
+"12",
+"13",
+"8",
+"8.5",
+"9",
+"9.5"
+],
+"m": {}
+},
+"Southside Boardshop::15527459422525": {
+"l": [
+"10",
+"10.5",
+"11",
+"11.5",
+"12",
+"13",
+"14",
+"8",
+"8.5",
 "9",
 "9.5"
 ],
@@ -61815,6 +61849,27 @@
 "title": "NIKE SB AIR MAX 95 BLACK/VARSITY MAIZE",
 "t": 1797311164,
 "link": "https://olympiaskateshop.com/products/nike-sb-air-max-95-black-varsity-maize"
+},
+"1582277531875409951": {
+"cid": "1562917305531506738",
+"keys": [
+"s:HF7545-003",
+"t:kyle wilson air max 95",
+"p:Brooklyn Projects::16606091509841"
+],
+"title": "Nike SB Kyle Wilson Air Max 95",
+"t": 1797314761,
+"link": "https://brooklynprojects.com/products/nike-sb-kyle-wilson-air-max-95"
+},
+"1582277538263339121": {
+"cid": "1562917305531506738",
+"keys": [
+"t:air max 95 kyle wilson black varsity maize stadium green hf7545003 skateboarding",
+"p:Southside Boardshop::15527459422525"
+],
+"title": "Air Max 95 Kyle Wilson Black Varsity Maize Stadium Green HF7545003 Nike SB Skateboarding Shoes",
+"t": 1797314763,
+"link": "https://southsideskateshop.com/products/air-max-95-kyle-wilson-black-varsity-maize-stadium-green-nike-sb-skateboarding-shoes-hf7545003"
 }
 },
 "nike_dunk_seeded": true,
