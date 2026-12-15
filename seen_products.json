@@ -9482,6 +9482,7 @@
 "Theory Skate Shop::15555319627963",
 "Theory Skate Shop::15570150785211",
 "Theory Skate Shop::15605454373051",
+"Theory Skate Shop::15605477507259",
 "Theory Skate Shop::7910930186427",
 "Theory Skate Shop::7910936936635",
 "Theory Skate Shop::7914806542523",
@@ -11292,6 +11293,15 @@
 "sizes": "None purchasable yet \u2014 will alert when sizes unlock",
 "link": "https://theoryskate.com/products/nike-sb-yuto-horigome-skate-long-sleeve-t-shirt-black",
 "image": "https://cdn.shopify.com/s/files/1/0411/9855/1205/files/ScreenShot2026-12-15at4.23.25PM.png?v=1797370093",
+"local": false
+},
+{
+"store": "Theory Skate Shop",
+"title": "Nike SB Yuto Short-Sleeve Skate Jersey (Black/Anthracite)",
+"price": "95.00",
+"sizes": "XL, S",
+"link": "https://theoryskate.com/products/nike-sb-yuto-short-sleeve-skate-jersey-black-anthracite",
+"image": "https://cdn.shopify.com/s/files/1/0411/9855/1205/files/ScreenShot2026-12-15at4.41.47PM.png?v=1797371136",
 "local": false
 }
 ],
@@ -17923,7 +17933,7 @@
 "Drift House::9600198246655": 1,
 "DTLR::6535186874572": 2,
 "NJ Skateshop::15697594843170": 2,
-"Stolen Skate Shop::7805038198828": 1
+"Stolen Skate Shop::7805038198828": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -22165,7 +22175,7 @@
 "12"
 ],
 "m": {
-"12": 1
+"12": 2
 }
 },
 "Stolen Skate Shop::7935888654380": {
@@ -59144,7 +59154,9 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"10.5": 1
+}
 },
 "The Block Skate Supply::15578473169111": {
 "l": [
