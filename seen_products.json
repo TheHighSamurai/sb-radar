@@ -7153,6 +7153,8 @@
 "Overload::10182877839607",
 "Overload::10189338935543",
 "Overload::10243412820215",
+"Overload::10249848750327",
+"Overload::10249851338999",
 "Overload::10256408346871",
 "Overload::7533907378423",
 "Overload::7569332830455",
@@ -11242,6 +11244,24 @@
 "link": "https://stratosphereskateboards.com/products/nike-sb-kyle-wilson-95-air-max-tee-white",
 "image": "https://cdn.shopify.com/s/files/1/0400/3420/5857/files/AURORA_IW6964-100_PHSYM001-2000.jpg?v=1795565090",
 "local": false
+},
+{
+"store": "Overload",
+"title": "Nike SB LSE Kyle Wilson Tee - White",
+"price": "50.00",
+"sizes": "L, M, XL",
+"link": "https://shopoverload.com/products/nike-sb-lse-kyle-wilson-tee-white",
+"image": "https://cdn.shopify.com/s/files/1/0556/6729/4386/files/nike-sb-lse-kyle-wilson-tee-white-nike-sb-lse-kyle-wilson-tee-white-1270278539.jpg?v=1795818817",
+"local": true
+},
+{
+"store": "Overload",
+"title": "Nike SB LSE Kyle Wilson Tee - Black",
+"price": "50.00",
+"sizes": "L, XXL, M, XL",
+"link": "https://shopoverload.com/products/nike-sb-lse-kyle-wilson-tee-black",
+"image": "https://cdn.shopify.com/s/files/1/0556/6729/4386/files/nike-sb-lse-kyle-wilson-tee-black-nike-sb-lse-kyle-wilson-tee-black-1270278535.jpg?v=1795818936",
+"local": true
 }
 ],
 "apparel_seeded": true,
