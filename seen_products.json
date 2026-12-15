@@ -5721,6 +5721,7 @@
 "Kinetic::15609734430822",
 "Kinetic::15609734496358",
 "Kinetic::15609734529126",
+"Kinetic::15639555309670",
 "Kinetic::7446131212390",
 "Kinetic::7543985471590",
 "Kinetic::7571797246054",
@@ -11218,6 +11219,15 @@
 "sizes": "S, XL, L, M",
 "link": "https://theblockskatesupply.com/products/nike-sb-kyle-wilson-skate-t-shirt-white",
 "image": "https://cdn.shopify.com/s/files/1/0694/1995/8487/files/AURORA_IW6964-100_PHSYM001-2000.jpg?v=1797355944",
+"local": false
+},
+{
+"store": "Kinetic",
+"title": "Nike SB Kyle Wilson AM95 Skate Tee (Black)",
+"price": "50.00",
+"sizes": "XXL, XL, L, M, S",
+"link": "https://kineticskateboarding.com/products/nike-sb-kyle-wilson-am95-skate-tee-black",
+"image": "https://cdn.shopify.com/s/files/1/0267/3063/files/AURORA_IW6964-010_PHSYM001-2000.jpg?v=1797358846",
 "local": false
 }
 ],
@@ -19657,7 +19667,9 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"12": 1
+}
 },
 "Travel Skate Shop::15404329467981": {
 "l": [
@@ -58812,7 +58824,9 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"8.5": 1
+}
 },
 "Travel Skate Shop::15599392620621": {
 "l": [
