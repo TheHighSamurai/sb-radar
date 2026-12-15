@@ -7869,6 +7869,7 @@
 "Richmond Hood::15781174870180",
 "Richmond Hood::15781407752356",
 "Richmond Hood::15783055196324",
+"Richmond Hood::15793241915556",
 "Richmond Hood::6729235824804",
 "Richmond Hood::6770489393316",
 "Richmond Hood::6840894423204",
@@ -17789,7 +17790,8 @@
 "Kinetic::15559633666150": true,
 "LB Skate::9463136551068": true,
 "Unheardof::10909858463909": true,
-"Humidity Skateshop::10523068563747": true
+"Humidity Skateshop::10523068563747": true,
+"Richmond Hood::15793241915556": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -17815,8 +17817,7 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"DTLR::6535186874572": 2,
-"Arts & Rec::15834635829359": 2
+"DTLR::6535186874572": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -20718,14 +20719,11 @@
 },
 "Underground Skateshop::8330338599112": {
 "l": [
-"10",
 "10.5",
 "12",
 "9.5"
 ],
-"m": {
-"10": 2
-}
+"m": {}
 },
 "Underground Skateshop::8318430216392": {
 "l": [],
@@ -58002,17 +58000,22 @@
 },
 "Arts & Rec::15834635829359": {
 "l": [
-"12.5",
+"10",
+"10.5",
+"11",
+"11.5",
+"12",
+"13",
 "6",
 "6.5",
-"7.5"
+"7",
+"7.5",
+"8",
+"8.5",
+"9",
+"9.5"
 ],
-"m": {
-"7.5": 2,
-"12.5": 2,
-"6.5": 2,
-"6": 2
-}
+"m": {}
 },
 "Social Status::6637573963818": {
 "l": [
@@ -59005,6 +59008,12 @@
 "8.5",
 "9",
 "9.5"
+],
+"m": {}
+},
+"Richmond Hood::15793241915556": {
+"l": [
+"Default Title"
 ],
 "m": {}
 }
@@ -62547,6 +62556,27 @@
 "title": "Nike SB Air Max 95 \"Kyle Wilson\" 'Black and Dutch Green'",
 "t": 1797352272,
 "link": "https://humiditynola.com/products/nike-sb-air-max-95-kyle-wilson-black-and-dutch-green"
+},
+"1582436083168444508": {
+"cid": "1562917305531506738",
+"keys": [
+"t:air max 95 kyle wilson",
+"p:Richmond Hood::15793241915556"
+],
+"title": "Nike SB Air Max 95 - Kyle Wilson",
+"t": 1797352562,
+"link": "https://richmondhood.com/products/nike-sb-air-max-95-kyle-wilson"
+},
+"1582436087337586713": {
+"cid": "1562917305531506738",
+"keys": [
+"s:HF7545-003",
+"t:kyle wilson x air max 95 varsity maize 12 15",
+"p:Arts & Rec::15834635829359"
+],
+"title": "Kyle Wilson x Nike SB Air Max 95 - \"Varsity Maize\" (12/15)",
+"t": 1797352564,
+"link": "https://artsandrecstore.com/products/kyle-wilson-x-nike-sb-air-max-95-varsity-maize-12-15"
 }
 },
 "nike_dunk_seeded": true,
