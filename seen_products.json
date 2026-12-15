@@ -17826,7 +17826,7 @@
 "Pawnshop Skate::16019093127328": true,
 "Underground Skateshop::8356277747912": false,
 "Innercity Skate::15595879923991": false,
-"Stolen Skate Shop::8734212980780": false,
+"Stolen Skate Shop::8734212980780": true,
 "Swellophonic::7707494645842": false,
 "Icon Boardshop::15532642959656": false,
 "The Block Skate Supply::15526289375447": false,
@@ -58443,7 +58443,9 @@
 "m": {}
 },
 "Stolen Skate Shop::8734212980780": {
-"l": [],
+"l": [
+"11"
+],
 "m": {}
 },
 "Swellophonic::7707494645842": {
