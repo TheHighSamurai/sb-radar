@@ -766,6 +766,7 @@
 "Bluetile Skateboards::15519649005794",
 "Bluetile Skateboards::15621100241122",
 "Bluetile Skateboards::15636509262050",
+"Bluetile Skateboards::15663221899490",
 "Bluetile Skateboards::6816775110814",
 "Bluetile Skateboards::6816780320926",
 "Bluetile Skateboards::6816780353694",
@@ -11058,6 +11059,15 @@
 "sizes": "None purchasable yet \u2014 will alert when sizes unlock",
 "link": "https://mainlandskateandsurf.com/products/nike-sb-kyle-wilson-skate-tee",
 "image": "https://cdn.shopify.com/s/files/1/1230/8246/files/nike-sb-tee-kyle-wilson-skate-tee-shirt-short-sleeve-black-IW6964-010.png?v=1797286764",
+"local": false
+},
+{
+"store": "Bluetile Skateboards",
+"title": "NIKE SB KYLE WILSON TEE WHITE",
+"price": "50.00",
+"sizes": "LARGE, SMALL, XX LARGE, X LARGE, MEDIUM",
+"link": "https://bluetilesc.com/products/nike-sb-kyle-wilson-tee-white",
+"image": "https://cdn.shopify.com/s/files/1/0581/5900/5854/files/nike_sb_tee_kyle_wilson_air_max_white.jpg?v=1797294104",
 "local": false
 }
 ],
