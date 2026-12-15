@@ -17692,7 +17692,7 @@
 "Bluetile Skateboards::15621100241122": false,
 "NJ Skateshop::15685777719330": true,
 "Flatspot::15861411545461": true,
-"Flatspot::15850383901045": false,
+"Flatspot::15850383901045": true,
 "Theory Skate Shop::15552940998843": false,
 "Southside Boardshop::15541263401277": false,
 "510 Skateboarding::15487609471081": false,
@@ -58256,7 +58256,9 @@
 "m": {}
 },
 "Flatspot::15850383901045": {
-"l": [],
+"l": [
+"UK 10"
+],
 "m": {}
 },
 "Theory Skate Shop::15552940998843": {
@@ -58683,15 +58685,12 @@
 },
 "Olympia Skate Shop::15527748665651": {
 "l": [
-"10",
 "11",
 "12",
 "9",
 "9.5"
 ],
-"m": {
-"10": 2
-}
+"m": {}
 },
 "Brooklyn Projects::16606091509841": {
 "l": [
