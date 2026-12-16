@@ -6743,6 +6743,7 @@
 "Olympia Skate Shop::15518227398963",
 "Olympia Skate Shop::15518245781811",
 "Olympia Skate Shop::15527748665651",
+"Olympia Skate Shop::15559091880243",
 "Olympia Skate Shop::8070557958451",
 "Olympia Skate Shop::8087628022067",
 "Olympia Skate Shop::8087698964787",
@@ -11313,6 +11314,15 @@
 "sizes": "M, S, L, XL",
 "link": "https://theoryskate.com/products/nike-sb-kyle-wilson-skate-t-shirt-black",
 "image": null,
+"local": false
+},
+{
+"store": "Olympia Skate Shop",
+"title": "NIKE SB SWITCH DRILL WOVEN PANT BURNT ORANGE",
+"price": "106.00",
+"sizes": "L, S, M",
+"link": "https://olympiaskateshop.com/products/nike-sb-switch-drill-woven-pant-burnt-orange",
+"image": "https://cdn.shopify.com/s/files/1/0691/0414/0595/files/mail.google.png?v=1797453800",
 "local": false
 }
 ],
