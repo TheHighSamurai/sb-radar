@@ -10351,6 +10351,7 @@
 "Val Surf::15956656586912",
 "Val Surf::15967994577056",
 "Val Surf::16037661802656",
+"Val Surf::16053582790816",
 "Wish ATL::8037716459573",
 "Xhibition::6557269852232",
 "Xhibition::6658993356872",
@@ -17915,7 +17916,8 @@
 "Stratosphere::9012012056737": true,
 "After Hours Skateshop::10541693337855": true,
 "Overload::10256408346871": true,
-"Swellophonic::7719107756114": false
+"Swellophonic::7719107756114": false,
+"Val Surf::16053582790816": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -32773,7 +32775,6 @@
 "l": [
 "M10.5=W12",
 "M10=W11.5",
-"M11.5=W13",
 "M11=W12.5",
 "M13=W14.5",
 "M6=W7.5",
@@ -32781,9 +32782,7 @@
 "M9.5=W11",
 "M9=W10.5"
 ],
-"m": {
-"M11.5=W13": 2
-}
+"m": {}
 },
 "No-Comply::8583915274425": {
 "l": [
@@ -58769,16 +58768,13 @@
 },
 "Olympia Skate Shop::15527748665651": {
 "l": [
-"10",
 "11",
 "12",
 "13",
 "9",
 "9.5"
 ],
-"m": {
-"10": 2
-}
+"m": {}
 },
 "Brooklyn Projects::16606091509841": {
 "l": [
@@ -59141,6 +59137,20 @@
 },
 "Swellophonic::7719107756114": {
 "l": [],
+"m": {}
+},
+"Val Surf::16053582790816": {
+"l": [
+"10.5M",
+"10M",
+"11M",
+"12M",
+"13M",
+"8.5M",
+"8M",
+"9.5M",
+"9M"
+],
 "m": {}
 }
 },
@@ -62808,6 +62818,16 @@
 "title": "NIKE SB AIR MAX 95 BLACK/VARSITY MAIZE",
 "t": 1797446775,
 "link": "https://olympiaskateshop.com/products/nike-sb-air-max-95-black-varsity-maize"
+},
+"1582845038042292366": {
+"cid": "1562917305531506738",
+"keys": [
+"t:air max 95 kyle wilson black dutch green",
+"p:Val Surf::16053582790816"
+],
+"title": "Nike SB Air Max 95 \"Kyle Wilson\" - Black/Dutch Green",
+"t": 1797450065,
+"link": "https://valsurf.com/products/nike-sb-air-max-95-kyle-wilson-black-dutch-green"
 }
 },
 "nike_dunk_seeded": true,
