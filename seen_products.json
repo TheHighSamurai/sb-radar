@@ -59143,6 +59143,7 @@
 "l": [
 "10.5M",
 "10M",
+"11.5M",
 "11M",
 "12M",
 "13M",
@@ -62828,6 +62829,16 @@
 "title": "Nike SB Air Max 95 Kyle Wilson",
 "t": 1797459665,
 "link": "https://theoryskate.com/products/nike-sb-air-max-95-kyle-wilson"
+},
+"1582891592942100562": {
+"cid": "1562917305531506738",
+"keys": [
+"t:air max 95 kyle wilson black dutch green",
+"p:Val Surf::16053582790816"
+],
+"title": "Nike SB Air Max 95 \"Kyle Wilson\" - Black/Dutch Green",
+"t": 1797461165,
+"link": "https://valsurf.com/products/nike-sb-air-max-95-kyle-wilson-black-dutch-green"
 }
 },
 "nike_dunk_seeded": true,
