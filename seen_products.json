@@ -58926,6 +58926,7 @@
 "M11.5/W13",
 "M11/W12.5",
 "M12/W13.5",
+"M13/W14.5",
 "M8.5/W10",
 "M8/W9.5",
 "M9.5/W11",
@@ -62092,16 +62093,6 @@
 }
 },
 "msgs": {
-"1580347396414767166": {
-"cid": "1550909316897177842",
-"keys": [
-"s:DN3866-100",
-"p:DTLR::6633675587844"
-],
-"title": "Nike DUNK LOW 'PATCHWORK'",
-"t": 1796854581,
-"link": "https://www.dtlr.com/products/nike-dunk-low-patchwork-dn3866-100"
-},
 "1580532327874822165": {
 "cid": "1562917305531506738",
 "keys": [
@@ -62828,6 +62819,16 @@
 "title": "Nike SB Air Max 95 \"Kyle Wilson\" - Black/Dutch Green",
 "t": 1797450065,
 "link": "https://valsurf.com/products/nike-sb-air-max-95-kyle-wilson-black-dutch-green"
+},
+"1582885303385980990": {
+"cid": "1562917305531506738",
+"keys": [
+"t:air max 95 kyle wilson",
+"p:Theory Skate Shop::15570150785211"
+],
+"title": "Nike SB Air Max 95 Kyle Wilson",
+"t": 1797459665,
+"link": "https://theoryskate.com/products/nike-sb-air-max-95-kyle-wilson"
 }
 },
 "nike_dunk_seeded": true,
