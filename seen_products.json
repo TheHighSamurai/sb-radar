@@ -13471,7 +13471,7 @@
 "Theory Skate Shop::7910936936635": true,
 "Theory Skate Shop::8364322128059": false,
 "Theory Skate Shop::8387944087739": false,
-"Theory Skate Shop::8384572752059": true,
+"Theory Skate Shop::8384572752059": false,
 "Theory Skate Shop::8375235444923": true,
 "Theory Skate Shop::8308823261371": false,
 "Theory Skate Shop::8344186290363": true,
@@ -17942,8 +17942,7 @@
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
 "DTLR::6535186874572": 2,
-"NJ Skateshop::15697594843170": 2,
-"Theory Skate Shop::8384572752059": 2
+"NJ Skateshop::15697594843170": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -35448,12 +35447,8 @@
 "m": {}
 },
 "Theory Skate Shop::8384572752059": {
-"l": [
-"M10.5/W12"
-],
-"m": {
-"M10.5/W12": 2
-}
+"l": [],
+"m": {}
 },
 "Theory Skate Shop::8375235444923": [
 "L|M",
@@ -43616,7 +43611,7 @@
 "UK 9.5"
 ],
 "m": {
-"UK 9": 1
+"UK 9": 2
 }
 },
 "Flatspot::15664617783669": {
