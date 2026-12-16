@@ -17826,7 +17826,7 @@
 "Pawnshop Skate::16019093127328": true,
 "Underground Skateshop::8356277747912": false,
 "Innercity Skate::15595879923991": false,
-"Stolen Skate Shop::8734212980780": true,
+"Stolen Skate Shop::8734212980780": false,
 "Swellophonic::7707494645842": false,
 "Icon Boardshop::15532642959656": false,
 "The Block Skate Supply::15526289375447": false,
@@ -17942,8 +17942,7 @@
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
 "DTLR::6535186874572": 2,
-"NJ Skateshop::15697594843170": 2,
-"Stolen Skate Shop::8734212980780": 2
+"NJ Skateshop::15697594843170": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -41841,7 +41840,7 @@
 "M 9.5 / W 11"
 ],
 "m": {
-"M 9.5 / W 11": 1
+"M 9.5 / W 11": 2
 }
 },
 "Exodus Rideshop::7810198241398": {
@@ -58446,12 +58445,8 @@
 "m": {}
 },
 "Stolen Skate Shop::8734212980780": {
-"l": [
-"11"
-],
-"m": {
-"11": 2
-}
+"l": [],
+"m": {}
 },
 "Swellophonic::7707494645842": {
 "l": [],
@@ -59105,7 +59100,9 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"13": 1
+}
 },
 "Humidity Skateshop::10523068563747": {
 "l": [
