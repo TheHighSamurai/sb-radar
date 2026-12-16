@@ -17955,9 +17955,7 @@
 "Drift House::9600198246655": 1,
 "DTLR::6535186874572": 2,
 "NJ Skateshop::15697594843170": 2,
-"Stratosphere::9012012056737": 1,
-"Stratosphere::8983476011169": 1,
-"Stratosphere::8860845899937": 1
+"Olympia Skate Shop::15440417685811": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -55328,7 +55326,9 @@
 "l": [
 "8.5"
 ],
-"m": {}
+"m": {
+"8.5": 1
+}
 },
 "Humidity Skateshop::10420406223139": {
 "l": [],
@@ -56031,9 +56031,7 @@
 "l": [
 "Navy/Black-Navy"
 ],
-"m": {
-"Navy/Black-Navy": 1
-}
+"m": {}
 },
 "Southside Boardshop::15456433865021": {
 "l": [
@@ -58507,9 +58505,7 @@
 "l": [
 "Green Apple / Bright Cactus / Varsity Red / Imperial Blue"
 ],
-"m": {
-"Green Apple / Bright Cactus / Varsity Red / Imperial Blue": 1
-}
+"m": {}
 },
 "Richmond Hood::8598925967524": {
 "l": [
@@ -59121,9 +59117,7 @@
 "l": [
 "Black/Varsity Maize"
 ],
-"m": {
-"Black/Varsity Maize": 1
-}
+"m": {}
 },
 "After Hours Skateshop::10541693337855": {
 "l": [
