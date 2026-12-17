@@ -26205,7 +26205,9 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"13": 1
+}
 },
 "Rock City Kicks::8884802224286": {
 "l": [
@@ -56442,7 +56444,9 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"11": 1
+}
 },
 "CCS::7371004903607": {
 "l": [
@@ -56484,7 +56488,7 @@
 "9.5"
 ],
 "m": {
-"11": 1
+"11": 2
 }
 },
 "Skaters Advocate::8796385870058": {
@@ -58795,11 +58799,15 @@
 },
 "Travel Skate Shop::15599392620621": {
 "l": [
+"10",
+"10.5",
+"11",
 "11.5",
 "12",
 "13",
 "8",
-"9"
+"9",
+"9.5"
 ],
 "m": {}
 },
@@ -62842,6 +62850,17 @@
 "title": "Nike SB Force 58 - Black / Olive Flak / Burgundy",
 "t": 1797540695,
 "link": "https://wearecivil.com/products/nike-sb-force-58-black-olive-flak-burgundy"
+},
+"1583228821237399655": {
+"cid": "1562917305531506738",
+"keys": [
+"s:HF7545-003",
+"t:air max 95 kyle wilson",
+"p:Travel Skate Shop::15599392620621"
+],
+"title": "Nike SB Air Max 95 \"Kyle Wilson\"",
+"t": 1797541566,
+"link": "https://travelskateshop.com/products/nike-sb-air-max-95-kyle-wilson"
 }
 },
 "nike_dunk_seeded": true,
