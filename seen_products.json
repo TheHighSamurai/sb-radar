@@ -58688,6 +58688,7 @@
 "13",
 "8",
 "8.5",
+"9",
 "9.5"
 ],
 "m": {}
@@ -62802,6 +62803,17 @@
 "title": "Nike SB Air Max Ishod Wair Grand Purple",
 "t": 1797532565,
 "link": "https://orchardshop.com/products/nike-sb-air-max-ishod-wair-grand-purple"
+},
+"1583208700339032075": {
+"cid": "1562917305531506738",
+"keys": [
+"s:HF7545-003",
+"t:air max 95 black varsity maize",
+"p:NJ Skateshop::15749090607138"
+],
+"title": "Nike SB - Air Max 95 (Black/Varsity Maize)",
+"t": 1797536769,
+"link": "https://njskateshop.com/products/nike-sb-air-max-95-black-varsity-maize"
 }
 },
 "nike_dunk_seeded": true,
