@@ -7935,6 +7935,7 @@
 "Rock City Kicks::15506685198494",
 "Rock City Kicks::15506698567838",
 "Rock City Kicks::15513271697566",
+"Rock City Kicks::15599334850718",
 "Rock City Kicks::7034123714718",
 "Rock City Kicks::7101368500382",
 "Rock City Kicks::7156800127134",
@@ -11323,6 +11324,15 @@
 "sizes": "L, S, M",
 "link": "https://olympiaskateshop.com/products/nike-sb-switch-drill-woven-pant-burnt-orange",
 "image": "https://cdn.shopify.com/s/files/1/0691/0414/0595/files/mail.google.png?v=1797453800",
+"local": false
+},
+{
+"store": "Rock City Kicks",
+"title": "Nike SB Switch Drill Woven Skate Pants (Dark Russet)",
+"price": "105.00",
+"sizes": "M, XL, L",
+"link": "https://rockcitykicks.com/products/nike-sb-switch-drill-woven-skate-pants-dark-russet",
+"image": "https://cdn.shopify.com/s/files/1/0208/4764/files/NikeSBSwitchDrillWovenSkatePants_DarkRusset_IQ6271-2461.jpg?v=1797540496",
 "local": false
 }
 ],
@@ -24827,7 +24837,7 @@
 "7.5"
 ],
 "m": {
-"12": 1
+"12": 2
 }
 },
 "Coureur Goods::9595299823871": {
@@ -38496,7 +38506,8 @@
 },
 "Civil::10064867655968": {
 "l": [
-"8"
+"8",
+"8.5"
 ],
 "m": {}
 },
@@ -57339,12 +57350,9 @@
 "l": [
 "11",
 "4",
-"4.5",
 "7"
 ],
-"m": {
-"4.5": 2
-}
+"m": {}
 },
 "Lapstone & Hammer::10436526374969": {
 "l": [],
@@ -62824,6 +62832,17 @@
 "title": "Nike SB Air Max 95 \"Kyle Wilson\" - Black/Dutch Green",
 "t": 1797540075,
 "link": "https://valsurf.com/products/nike-sb-air-max-95-kyle-wilson-black-dutch-green"
+},
+"1583225167541178371": {
+"cid": "1562917305531506738",
+"keys": [
+"s:DV5477-008",
+"t:force 58 black olive flak burgundy",
+"p:Civil::10064867655968"
+],
+"title": "Nike SB Force 58 - Black / Olive Flak / Burgundy",
+"t": 1797540695,
+"link": "https://wearecivil.com/products/nike-sb-force-58-black-olive-flak-burgundy"
 }
 },
 "nike_dunk_seeded": true,
