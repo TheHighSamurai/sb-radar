@@ -58964,6 +58964,7 @@
 "LB Skate::9463136551068": {
 "l": [
 "10",
+"11",
 "12",
 "14",
 "8",
@@ -59013,7 +59014,9 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"8.5": 1
+}
 },
 "Exodus Rideshop::9177716621430": {
 "l": [
@@ -62790,6 +62793,17 @@
 "title": "NIKE SB YUTO AIR FORCE 1 LIGHT BONE / IRON GREY",
 "t": 1797527165,
 "link": "https://bluetilesc.com/products/nike-sb-yuto-air-force-1-light-bone-iron-grey"
+},
+"1583189852080574668": {
+"cid": "1562917305531506738",
+"keys": [
+"s:HF7545-003",
+"t:air max 95 black varsity maize stadium green kyle wilson read description",
+"p:LB Skate::9463136551068"
+],
+"title": "Nike SB Air Max 95 Black / Varsity Maize / Stadium Green Kyle Wilson Shoes (Read Description)",
+"t": 1797532275,
+"link": "https://lbskate.com/products/nike-sb-air-max-95-black-varsity-maize-stadium-green-shoes"
 }
 },
 "nike_dunk_seeded": true,
