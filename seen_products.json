@@ -14027,7 +14027,7 @@
 "Bluetile Skateboards::9251194142946": true,
 "Bluetile Skateboards::9239688806626": true,
 "Bluetile Skateboards::9239685398754": true,
-"Bluetile Skateboards::9237196767458": true,
+"Bluetile Skateboards::9237196767458": false,
 "Bluetile Skateboards::9223262863586": false,
 "Bluetile Skateboards::9218314371298": true,
 "Bluetile Skateboards::9207594451170": false,
@@ -17833,7 +17833,7 @@
 "No-Comply::15541777727673": false,
 "Mainland::8661363621973": true,
 "Civil::15621565940000": false,
-"Kinetic::15556543152230": false,
+"Kinetic::15556543152230": true,
 "Pawnshop Skate::16019093127328": true,
 "Underground Skateshop::8356277747912": false,
 "Innercity Skate::15595879923991": false,
@@ -17955,8 +17955,7 @@
 "Drift House::9600198246655": 1,
 "NJ Skateshop::15697594843170": 2,
 "Flatspot::6069790113972": 1,
-"Kith::8285611098240": 2,
-"Bluetile Skateboards::9237196767458": 2
+"Kith::8285611098240": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -19088,7 +19087,7 @@
 "8.5"
 ],
 "m": {
-"11.5": 1
+"11.5": 2
 }
 },
 "PLA Folsom::7638901915806": {
@@ -40329,12 +40328,8 @@
 "m": {}
 },
 "Bluetile Skateboards::9237196767458": {
-"l": [
-"8.5"
-],
-"m": {
-"8.5": 2
-}
+"l": [],
+"m": {}
 },
 "Bluetile Skateboards::9223262863586": {
 "l": [],
@@ -58332,7 +58327,9 @@
 "m": {}
 },
 "Kinetic::15556543152230": {
-"l": [],
+"l": [
+"9.0 M"
+],
 "m": {}
 },
 "Pawnshop Skate::16019093127328": {
