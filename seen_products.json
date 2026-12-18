@@ -10222,6 +10222,7 @@
 "VU Skate Shop::8505005473959",
 "VU Skate Shop::8505005932711",
 "VU Skate Shop::8510225219751",
+"VU Skate Shop::8526213513383",
 "VU Skate Shop::8541587570855",
 "VU Skate Shop::8544129155239",
 "VU Skate Shop::8552027553959",
@@ -17641,7 +17642,8 @@
 "Overload::10256408346871": true,
 "Swellophonic::7719107756114": false,
 "Val Surf::16053582790816": true,
-"Premier MI::7463295221825": false
+"Premier MI::7463295221825": false,
+"VU Skate Shop::8526213513383": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -58723,6 +58725,16 @@
 "Premier MI::7463295221825": {
 "l": [],
 "m": {}
+},
+"VU Skate Shop::8526213513383": {
+"l": [
+"10",
+"10.5",
+"12",
+"9",
+"9.5"
+],
+"m": {}
 }
 },
 "muted": {
@@ -62528,6 +62540,16 @@
 "title": "Dunk High Retro x Wu-Tang",
 "t": 1797617771,
 "link": "https://thepremierstore.com/products/dunk-high-retro-x-wu-tang"
+},
+"1583561009237463262": {
+"cid": "1562917305531506738",
+"keys": [
+"t:zoom ps8 wolf grey white black",
+"p:VU Skate Shop::8526213513383"
+],
+"title": "Nike SB Zoom PS8 (Wolf Grey/White/Black)",
+"t": 1797620766,
+"link": "https://vuskateboardshop.com/products/nike-sb-zoom-ps8-wolf-grey-white-black"
 }
 },
 "nike_dunk_seeded": true,
