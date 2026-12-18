@@ -17414,7 +17414,7 @@
 "Innercity Skate::15488600473879": true,
 "Val Surf::15967994577056": true,
 "Swellophonic::7687527137362": false,
-"Seasons Skate Shop::10476684214530": true,
+"Seasons Skate Shop::10476684214530": false,
 "Black Sheep NC::7688558084142": true,
 "510 Skateboarding::15454308827241": true,
 "PLA Folsom::15445075558558": false,
@@ -17666,8 +17666,7 @@
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
 "NJ Skateshop::15697594843170": 2,
-"Flatspot::6069790113972": 2,
-"Seasons Skate Shop::10476684214530": 2
+"Flatspot::6069790113972": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -56873,12 +56872,8 @@
 "m": {}
 },
 "Seasons Skate Shop::10476684214530": {
-"l": [
-"7"
-],
-"m": {
-"7": 2
-}
+"l": [],
+"m": {}
 },
 "Black Sheep NC::7688558084142": {
 "l": [
@@ -58516,15 +58511,12 @@
 "M11.5/W13",
 "M11/W12.5",
 "M12/W13.5",
-"M13/W14.5",
 "M8.5/W10",
 "M8/W9.5",
 "M9.5/W11",
 "M9/W10.5"
 ],
-"m": {
-"M13/W14.5": 2
-}
+"m": {}
 },
 "Bluetile Skateboards::15663166259426": {
 "l": [
