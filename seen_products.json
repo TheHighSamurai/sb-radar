@@ -14248,7 +14248,7 @@
 "Premier MI::6978124644417": false,
 "Premier MI::6951187578945": false,
 "Premier MI::6946715729985": false,
-"Skatepark of Tampa::15436195397905": true,
+"Skatepark of Tampa::15436195397905": false,
 "Skatepark of Tampa::15433991618833": true,
 "Skatepark of Tampa::15433988473105": true,
 "Skatepark of Tampa::15410234917137": true,
@@ -17719,8 +17719,7 @@
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
 "NJ Skateshop::15697594843170": 2,
-"Flatspot::6069790113972": 2,
-"Skatepark of Tampa::15436195397905": 2
+"Flatspot::6069790113972": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -24925,7 +24924,9 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"9": 1
+}
 },
 "Labor Skate Shop::8125982343270": {
 "l": [
@@ -24963,7 +24964,9 @@
 "12",
 "13"
 ],
-"m": {}
+"m": {
+"12": 1
+}
 },
 "Labor Skate Shop::8091690205286": {
 "l": [
@@ -38891,12 +38894,8 @@
 "m": {}
 },
 "Skatepark of Tampa::15436195397905": {
-"l": [
-"Filbert/ Lt Chocolate"
-],
-"m": {
-"Filbert/ Lt Chocolate": 2
-}
+"l": [],
+"m": {}
 },
 "Skatepark of Tampa::15433991618833": {
 "l": [
