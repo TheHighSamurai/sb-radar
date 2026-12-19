@@ -17719,7 +17719,8 @@
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
 "NJ Skateshop::15697594843170": 2,
-"Flatspot::6069790113972": 2
+"Flatspot::6069790113972": 2,
+"Embassy::15446751477815": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -58297,7 +58298,9 @@
 "l": [
 "Black/Metallic Gold"
 ],
-"m": {}
+"m": {
+"Black/Metallic Gold": 1
+}
 },
 "Olympia Skate Shop::15527748665651": {
 "l": [
