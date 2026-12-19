@@ -15775,7 +15775,7 @@
 "Burn Rubber::7602621055022": true,
 "Burn Rubber::7571802587182": true,
 "Burn Rubber::7520782581806": true,
-"Concepts::8097117634623": true,
+"Concepts::8097117634623": false,
 "Concepts::8061618978879": true,
 "Concepts::7836357296191": false,
 "Concepts::8061619011647": true,
@@ -17719,8 +17719,7 @@
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
 "NJ Skateshop::15697594843170": 2,
-"Flatspot::6069790113972": 2,
-"Concepts::8097117634623": 2
+"Flatspot::6069790113972": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -48065,12 +48064,8 @@
 "m": {}
 },
 "Concepts::8097117634623": {
-"l": [
-"M9.5/W11"
-],
-"m": {
-"M9.5/W11": 2
-}
+"l": [],
+"m": {}
 },
 "Concepts::8061618978879": {
 "l": [
