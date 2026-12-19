@@ -5725,6 +5725,7 @@
 "Kinetic::15609734496358",
 "Kinetic::15609734529126",
 "Kinetic::15639555309670",
+"Kinetic::15662049755238",
 "Kinetic::7446131212390",
 "Kinetic::7543985471590",
 "Kinetic::7571797246054",
@@ -11039,7 +11040,17 @@
 "Xhibition",
 "Xtreme"
 ],
-"weekly_digest": [],
+"weekly_digest": [
+{
+"store": "Kinetic",
+"title": "Nike SB Switch Drill Woven Pant (Dark Russet/Black)",
+"price": "105.00",
+"sizes": "None purchasable yet \u2014 will alert when sizes unlock",
+"link": "https://kineticskateboarding.com/products/nike-sb-switch-drill-woven-pant-dark-russet-black",
+"image": "https://cdn.shopify.com/s/files/1/0267/3063/files/AURORA_IQ6271-246_PHSFM001-2000.jpg?v=1797703110",
+"local": false
+}
+],
 "apparel_seeded": true,
 "last_digest_date": "2026-12-18",
 "stock": {
