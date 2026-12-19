@@ -17624,7 +17624,7 @@
 "Kinetic::7446131212390": false,
 "Kinetic::7832227414118": true,
 "Kinetic::7716197564518": false,
-"Kinetic::7571797246054": true,
+"Kinetic::7571797246054": false,
 "Underground Skateshop::8358566396104": true,
 "The Block Skate Supply::15551117033687": false,
 "Black Sheep NC::7716046864430": true,
@@ -17719,8 +17719,7 @@
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
 "NJ Skateshop::15697594843170": 2,
-"Flatspot::6069790113972": 2,
-"Kinetic::7571797246054": 2
+"Flatspot::6069790113972": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -58153,12 +58152,8 @@
 "m": {}
 },
 "Kinetic::7571797246054": {
-"l": [
-"9.5 M"
-],
-"m": {
-"9.5 M": 2
-}
+"l": [],
+"m": {}
 },
 "Underground Skateshop::8358566396104": {
 "l": [
