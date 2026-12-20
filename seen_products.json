@@ -2356,6 +2356,7 @@
 "Deli Skate Supply::15439493136633",
 "Deli Skate Supply::15443553911033",
 "Deli Skate Supply::15489094680825",
+"Deli Skate Supply::15518394089721",
 "Deli Skate Supply::7537686020345",
 "Deli Skate Supply::7542392422649",
 "Deli Skate Supply::7772859564281",
@@ -11079,6 +11080,15 @@
 "link": "https://richmondhood.com/products/nike-sb-yuto-short-sleeve-skate-jersey",
 "image": "https://cdn.shopify.com/s/files/1/0493/5748/8292/files/Nike_SB_Yuto_Short_Sleeve_Skate_Jersey_1.webp?v=1797708878",
 "local": false
+},
+{
+"store": "Deli Skate Supply",
+"title": "NIKE SB - Loose Fit Switch Drill Woven Skate Pants Dark Russet",
+"price": "104.99",
+"sizes": "Large, Medium, Small",
+"link": "https://deliskatesupply.com/products/nike-sb-loose-fit-switch-drill-woven-skate-pants-dark-russet",
+"image": "https://cdn.shopify.com/s/files/1/0427/2314/7935/files/NikeSBSwitchDrillWovenSkatePants_DarkRusset_IQ6271-2462_jpg.avif?v=1797802781",
+"local": false
 }
 ],
 "apparel_seeded": true,
@@ -18575,15 +18585,12 @@
 "l": [
 "10",
 "10.5",
-"11.5",
 "12",
 "8.5",
 "9",
 "9.5"
 ],
-"m": {
-"11.5": 2
-}
+"m": {}
 },
 "PLA Folsom::8821298397342": {
 "l": [
@@ -19378,7 +19385,7 @@
 "12"
 ],
 "m": {
-"10": 1
+"10": 2
 }
 },
 "Pawnshop Skate::15775564202144": {
@@ -27235,7 +27242,8 @@
 "9.5"
 ],
 "m": {
-"11.5": 1
+"11.5": 2,
+"10.5": 1
 }
 },
 "APB Store::8251819098148": {
@@ -27278,7 +27286,7 @@
 "9.5"
 ],
 "m": {
-"13": 1
+"13": 2
 }
 },
 "APB Store::7937330053156": {
@@ -32791,7 +32799,7 @@
 "M8=W9.5"
 ],
 "m": {
-"M5.5=W7": 1
+"M5.5=W7": 2
 }
 },
 "People Skate and Snowboard::15420278374615": {
