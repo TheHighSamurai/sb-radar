@@ -17720,7 +17720,7 @@
 "Drift House::9600198246655": 1,
 "NJ Skateshop::15697594843170": 2,
 "Flatspot::6069790113972": 2,
-"Embassy::15446751477815": 1
+"Embassy::15446751477815": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -28110,7 +28110,9 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"13": 1
+}
 },
 "Magnolia Skateshop::7969537884373": {
 "l": [
@@ -40966,7 +40968,7 @@
 "9.5"
 ],
 "m": {
-"12": 1
+"12": 2
 }
 },
 "Bluetile Skateboards::8792025759970": {
@@ -58299,7 +58301,7 @@
 "Black/Metallic Gold"
 ],
 "m": {
-"Black/Metallic Gold": 1
+"Black/Metallic Gold": 2
 }
 },
 "Olympia Skate Shop::15527748665651": {
