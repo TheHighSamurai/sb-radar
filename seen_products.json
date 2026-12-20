@@ -17649,7 +17649,7 @@
 "Skatepark of Tampa::15585692778769": true,
 "Suite160::8963183280324": true,
 "NJ Skateshop::15749090607138": true,
-"Embassy::15446751477815": true,
+"Embassy::15446751477815": false,
 "Olympia Skate Shop::15527748665651": true,
 "Brooklyn Projects::16606091509841": true,
 "Southside Boardshop::15527459422525": true,
@@ -17719,8 +17719,7 @@
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
 "NJ Skateshop::15697594843170": 2,
-"Flatspot::6069790113972": 2,
-"Embassy::15446751477815": 2
+"Flatspot::6069790113972": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -58297,12 +58296,8 @@
 "m": {}
 },
 "Embassy::15446751477815": {
-"l": [
-"Black/Metallic Gold"
-],
-"m": {
-"Black/Metallic Gold": 2
-}
+"l": [],
+"m": {}
 },
 "Olympia Skate Shop::15527748665651": {
 "l": [
