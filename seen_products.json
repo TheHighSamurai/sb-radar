@@ -17686,7 +17686,7 @@
 "Premier MI::7463295221825": false,
 "VU Skate Shop::8526213513383": true,
 "Kinetic::15657864593510": false,
-"Kinetic::8113959862374": true,
+"Kinetic::8113959862374": false,
 "Kinetic::7788033769574": false,
 "Kinetic::8094965170278": false,
 "Kinetic::7755121721446": true,
@@ -17719,8 +17719,7 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"NJ Skateshop::15697594843170": 2,
-"Kinetic::8113959862374": 2
+"NJ Skateshop::15697594843170": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -58665,12 +58664,8 @@
 "m": {}
 },
 "Kinetic::8113959862374": {
-"l": [
-"12.0 M"
-],
-"m": {
-"12.0 M": 2
-}
+"l": [],
+"m": {}
 },
 "Kinetic::7788033769574": {
 "l": [],
