@@ -5146,6 +5146,8 @@
 "Furnace Skate::10697833742520",
 "Furnace Skate::10714619379896",
 "Furnace Skate::10735950430392",
+"Furnace Skate::10735965241528",
+"Furnace Skate::10823498858680",
 "Furnace Skate::7299934453944",
 "Furnace Skate::7299935043768",
 "Furnace Skate::7315759136952",
@@ -11122,6 +11124,24 @@
 "sizes": "L, M, XXL, XL",
 "link": "https://furnaceskate.com/products/nike-sb-1-2-zip-fleece",
 "image": "https://cdn.shopify.com/s/files/1/0376/9217/files/quarter1.jpg?v=1797896420",
+"local": false
+},
+{
+"store": "Furnace Skate",
+"title": "Nike SB Longsleeve Skate Jersey",
+"price": "125.00",
+"sizes": "M, L, XL",
+"link": "https://furnaceskate.com/products/nike-sb-longsleeve-skate-jersey",
+"image": "https://cdn.shopify.com/s/files/1/0376/9217/files/jersey1_9af47044-54cb-4e48-b9c6-b63bfe8bbc53.jpg?v=1797896694",
+"local": false
+},
+{
+"store": "Furnace Skate",
+"title": "Nike SB Skate Crewneck",
+"price": "74.95",
+"sizes": "M, XXL, L, XL",
+"link": "https://furnaceskate.com/products/nike-sb-skate-crewneck",
+"image": "https://cdn.shopify.com/s/files/1/0376/9217/files/crew1.jpg?v=1797896436",
 "local": false
 }
 ],
@@ -56182,7 +56202,9 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"14": 1
+}
 },
 "Flatspot::15851366482293": {
 "l": [
