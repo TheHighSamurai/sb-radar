@@ -5148,6 +5148,7 @@
 "Furnace Skate::10735950430392",
 "Furnace Skate::10735965241528",
 "Furnace Skate::10823498858680",
+"Furnace Skate::10854130090168",
 "Furnace Skate::7299934453944",
 "Furnace Skate::7299935043768",
 "Furnace Skate::7315759136952",
@@ -11142,6 +11143,15 @@
 "sizes": "M, XXL, L, XL",
 "link": "https://furnaceskate.com/products/nike-sb-skate-crewneck",
 "image": "https://cdn.shopify.com/s/files/1/0376/9217/files/crew1.jpg?v=1797896436",
+"local": false
+},
+{
+"store": "Furnace Skate",
+"title": "Nike SB x Yuto Horigome Skate Jersey",
+"price": "95.00",
+"sizes": "M, XXL, XL",
+"link": "https://furnaceskate.com/products/nike-sb-x-yuto-horigome-skate-jersey-2",
+"image": "https://cdn.shopify.com/s/files/1/0376/9217/files/jersey1_1878f006-96f7-42d3-935f-3e7b18cddf46.jpg?v=1797897006",
 "local": false
 }
 ],
@@ -45821,7 +45831,9 @@
 "11",
 "9.5"
 ],
-"m": {}
+"m": {
+"9.5": 1
+}
 },
 "Brooklyn Projects::15790741291089": {
 "l": [
@@ -56193,7 +56205,6 @@
 "11",
 "12",
 "13",
-"14",
 "5.5",
 "6",
 "6.5",
@@ -56202,9 +56213,7 @@
 "9",
 "9.5"
 ],
-"m": {
-"14": 2
-}
+"m": {}
 },
 "Flatspot::15851366482293": {
 "l": [
