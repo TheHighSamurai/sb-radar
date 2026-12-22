@@ -14857,7 +14857,7 @@
 "Flatspot::15471819850101": false,
 "Flatspot::15471819948405": false,
 "Flatspot::15471819555189": true,
-"Flatspot::15471819620725": true,
+"Flatspot::15471819620725": false,
 "Flatspot::15105778286965": false,
 "Flatspot::15834257916277": false,
 "Flatspot::15471819719029": false,
@@ -17808,8 +17808,7 @@
 "Humidity Skateshop::8583152009507": 1,
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
-"NJ Skateshop::15697594843170": 2,
-"Flatspot::15471819620725": 2
+"NJ Skateshop::15697594843170": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -43369,12 +43368,8 @@
 "m": {}
 },
 "Flatspot::15471819620725": {
-"l": [
-"UK 9.5"
-],
-"m": {
-"UK 9.5": 2
-}
+"l": [],
+"m": {}
 },
 "Flatspot::15105778286965": {
 "l": [],
