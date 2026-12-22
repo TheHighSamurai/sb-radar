@@ -5362,6 +5362,8 @@
 "Humidity Skateshop::10487695671587",
 "Humidity Skateshop::10523068563747",
 "Humidity Skateshop::10535853490467",
+"Humidity Skateshop::10537814589731",
+"Humidity Skateshop::10537814950179",
 "Humidity Skateshop::8582743097635",
 "Humidity Skateshop::8583005700387",
 "Humidity Skateshop::8583140999459",
@@ -17794,7 +17796,9 @@
 "Rock City Kicks::15614475370654": true,
 "Rock City Kicks::15614480711838": true,
 "Southside Boardshop::15663135195453": true,
-"Southside Boardshop::15663127691581": true
+"Southside Boardshop::15663127691581": true,
+"Humidity Skateshop::10537814950179": true,
+"Humidity Skateshop::10537814589731": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -45191,7 +45195,7 @@
 "9.5"
 ],
 "m": {
-"9": 1
+"9": 2
 }
 },
 "Travel Skate Shop::15418113163341": {
@@ -58797,6 +58801,27 @@
 "9.5"
 ],
 "m": {}
+},
+"Humidity Skateshop::10537814950179": {
+"l": [
+"10.5",
+"11",
+"12",
+"13",
+"9",
+"9.5"
+],
+"m": {}
+},
+"Humidity Skateshop::10537814589731": {
+"l": [
+"10.5",
+"11",
+"12",
+"9",
+"9.5"
+],
+"m": {}
 }
 },
 "muted": {
@@ -62369,6 +62394,28 @@
 "title": "Prod HQ6828100 White Black Clear Paul Rodriguez 1 Nike SB Leather Skateboarding Shoes",
 "t": 1797981372,
 "link": "https://southsideskateshop.com/products/prod-hq6828100-white-black-clear-paul-rodriguez-1-nike-sb-leather-skateboarding-shoes-copy"
+},
+"1585081040882368694": {
+"cid": "1562917305531506738",
+"keys": [
+"s:HQ6828-100",
+"t:paul rodriguez zoom qs white black hq6828 100",
+"p:Humidity Skateshop::10537814950179"
+],
+"title": "Nike SB Paul Rodriguez Zoom QS (White/Black) HQ6828-100",
+"t": 1797983171,
+"link": "https://humiditynola.com/products/nike-sb-paul-rodriguez-zoom-qs-white-black-hq6828-100"
+},
+"1585081050701234331": {
+"cid": "1562917305531506738",
+"keys": [
+"s:DV5477-014",
+"t:force 58 black summit white black malachite",
+"p:Humidity Skateshop::10537814589731"
+],
+"title": "NIKE SB Force 58 (Black/Summit White/Black/Malachite)",
+"t": 1797983172,
+"link": "https://humiditynola.com/products/nike-sb-force-58-black-summit-white-black-malachite"
 }
 },
 "nike_dunk_seeded": true,
