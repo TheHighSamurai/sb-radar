@@ -554,6 +554,7 @@
 "Arts & Rec::15922810683503",
 "Arts & Rec::7121500209263",
 "Arts & Rec::7128968986735",
+"Arts & Rec::7336680292463",
 "Arts & Rec::7427550707823",
 "Arts & Rec::7427551592559",
 "Arts & Rec::7525986730095",
@@ -11154,6 +11155,15 @@
 "link": "https://furnaceskate.com/products/nike-sb-x-yuto-horigome-skate-jersey-2",
 "image": "https://cdn.shopify.com/s/files/1/0376/9217/files/jersey1_1878f006-96f7-42d3-935f-3e7b18cddf46.jpg?v=1797897006",
 "local": false
+},
+{
+"store": "Arts & Rec",
+"title": "Nike SB Skate Fleece Pullover Hoodie - Olive (Bubble Letters)",
+"price": "44.00",
+"sizes": "X-Large, XXL, Medium",
+"link": "https://artsandrecstore.com/products/nike-sb-skate-fleece-pullover-hoodie-olive-bubble-letters",
+"image": "https://cdn.shopify.com/s/files/1/3043/9188/files/AURORA_FN2579-222_PHCYM002-2000.jpg?v=1712853894",
+"local": true
 }
 ],
 "apparel_seeded": true,
@@ -13709,7 +13719,7 @@
 "LB Skate::9003897782428": false,
 "LB Skate::9305344114844": true,
 "LB Skate::9003895488668": true,
-"LB Skate::9219384869020": true,
+"LB Skate::9219384869020": false,
 "LB Skate::9239368138908": true,
 "LB Skate::9181519151260": true,
 "LB Skate::9166470185116": false,
@@ -17800,8 +17810,7 @@
 "Drift House::9600198246655": 1,
 "NJ Skateshop::15697594843170": 2,
 "DTLR::8449764131050": 2,
-"DTLR::8511340642538": 1,
-"LB Skate::9219384869020": 2
+"DTLR::8511340642538": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -31490,16 +31499,13 @@
 "Olympia Skate Shop::10451271647539": {
 "l": [
 "11",
-"5",
 "5.5",
 "6.5",
 "8",
 "9",
 "9.5"
 ],
-"m": {
-"5": 2
-}
+"m": {}
 },
 "Olympia Skate Shop::10452006568243": {
 "l": [
@@ -37461,12 +37467,8 @@
 "m": {}
 },
 "LB Skate::9219384869020": {
-"l": [
-"9"
-],
-"m": {
-"9": 2
-}
+"l": [],
+"m": {}
 },
 "LB Skate::9239368138908": {
 "l": [
@@ -46345,7 +46347,9 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"6.5": 1
+}
 },
 "Blacklist::9343167725801": {
 "l": [
