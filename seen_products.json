@@ -17663,7 +17663,7 @@
 "No-Comply::15541777727673": false,
 "Mainland::8661363621973": true,
 "Civil::15621565940000": false,
-"Kinetic::15556543152230": true,
+"Kinetic::15556543152230": false,
 "Pawnshop Skate::16019093127328": true,
 "Underground Skateshop::8356277747912": false,
 "Innercity Skate::15595879923991": true,
@@ -17799,8 +17799,7 @@
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
 "NJ Skateshop::15697594843170": 2,
-"DTLR::8473069027562": 2,
-"Kinetic::15556543152230": 2
+"DTLR::8473069027562": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -57887,12 +57886,8 @@
 "m": {}
 },
 "Kinetic::15556543152230": {
-"l": [
-"9.0 M"
-],
-"m": {
-"9.0 M": 2
-}
+"l": [],
+"m": {}
 },
 "Pawnshop Skate::16019093127328": {
 "l": [
