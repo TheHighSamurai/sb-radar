@@ -58693,6 +58693,7 @@
 },
 "Premier MI::10587105132609": {
 "l": [
+"6",
 "6.5",
 "7",
 "8"
@@ -58712,7 +58713,9 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"10.5": 1
+}
 }
 },
 "muted": {
@@ -62522,6 +62525,16 @@
 "title": "Nike Dunk Low SE",
 "t": 1797934634,
 "link": "https://www.dtlr.com/products/nike-dunk-low-se-mf-natural-hq3613-133"
+},
+"1584907456234913813": {
+"cid": "1550909316897177842",
+"keys": [
+"s:IU3769-001",
+"p:Premier MI::10587105132609"
+],
+"title": "Dunk Low Pro",
+"t": 1797941785,
+"link": "https://thepremierstore.com/products/dunk-low-pro-50"
 }
 },
 "nike_dunk_seeded": true,
