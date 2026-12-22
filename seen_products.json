@@ -14602,7 +14602,7 @@
 "Exodus Rideshop::7751721058422": false,
 "Exodus Rideshop::7751738949750": false,
 "Exodus Rideshop::7738573684854": false,
-"Exodus Rideshop::7724529811574": false,
+"Exodus Rideshop::7724529811574": true,
 "Exodus Rideshop::7709031497846": false,
 "Exodus Rideshop::7724497961078": true,
 "Exodus Rideshop::7720438825078": false,
@@ -41579,7 +41579,13 @@
 "m": {}
 },
 "Exodus Rideshop::7724529811574": {
-"l": [],
+"l": [
+"M 10 / W 11.5",
+"M 10.5 / W 12",
+"M 11 / W 12.5",
+"M 9 / W 10.5",
+"M 9.5 / W 11"
+],
 "m": {}
 },
 "Exodus Rideshop::7709031497846": {
@@ -61661,17 +61667,6 @@
 }
 },
 "msgs": {
-"1582426013118496799": {
-"cid": "1562917305531506738",
-"keys": [
-"s:HF7545-003",
-"t:x kyle wilson air max 95 black varsity maze",
-"p:Unheardof::10909858463909"
-],
-"title": "Nike SB x Kyle Wilson Air Max 95 'Black/Varsity Maze'",
-"t": 1797350162,
-"link": "https://unheardofbrand.com/products/nike-sb-air-max-95-hf7545-003"
-},
 "1582434862764134573": {
 "cid": "1562917305531506738",
 "keys": [
@@ -62305,6 +62300,17 @@
 "title": "Dunk Low Pro",
 "t": 1797942965,
 "link": "https://thepremierstore.com/products/dunk-low-pro-50"
+},
+"1584964061416661033": {
+"cid": "1562917305531506738",
+"keys": [
+"s:HQ6828-100",
+"t:zoom air paul rodriguez low skateboard white black white clear",
+"p:Exodus Rideshop::7724529811574"
+],
+"title": "Nike SB Zoom Air Paul Rodriguez Low Skateboard Shoe - White/Black-White-Clear",
+"t": 1797955280,
+"link": "https://exodusrideshop.com/products/nike-sb-zoom-air-paul-rodriguez-low-skateboard-shoe-white-black-white-clear"
 }
 },
 "nike_dunk_seeded": true,
