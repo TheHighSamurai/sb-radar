@@ -8981,6 +8981,7 @@
 "Southside Boardshop::15563638079805",
 "Southside Boardshop::15563645026621",
 "Southside Boardshop::15563662950717",
+"Southside Boardshop::15663127691581",
 "Southside Boardshop::15663135195453",
 "Southside Boardshop::5959847968934",
 "Southside Boardshop::6922409443494",
@@ -17681,7 +17682,7 @@
 "Kinetic::15556543152230": false,
 "Pawnshop Skate::16019093127328": true,
 "Underground Skateshop::8356277747912": false,
-"Innercity Skate::15595879923991": true,
+"Innercity Skate::15595879923991": false,
 "Stolen Skate Shop::8734212980780": false,
 "Swellophonic::7707494645842": false,
 "Icon Boardshop::15532642959656": false,
@@ -17792,7 +17793,8 @@
 "Rock City Kicks::15614470979742": true,
 "Rock City Kicks::15614475370654": true,
 "Rock City Kicks::15614480711838": true,
-"Southside Boardshop::15663135195453": true
+"Southside Boardshop::15663135195453": true,
+"Southside Boardshop::15663127691581": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -17819,8 +17821,7 @@
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
 "NJ Skateshop::15697594843170": 2,
-"DTLR::8537995149546": 2,
-"Innercity Skate::15595879923991": 2
+"DTLR::8537995149546": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -57906,12 +57907,8 @@
 "m": {}
 },
 "Innercity Skate::15595879923991": {
-"l": [
-"10.5"
-],
-"m": {
-"10.5": 2
-}
+"l": [],
+"m": {}
 },
 "Stolen Skate Shop::8734212980780": {
 "l": [],
@@ -58781,6 +58778,20 @@
 "l": [
 "7",
 "7.5",
+"8",
+"8.5",
+"9",
+"9.5"
+],
+"m": {}
+},
+"Southside Boardshop::15663127691581": {
+"l": [
+"10",
+"10.5",
+"11",
+"11.5",
+"12",
 "8",
 "8.5",
 "9",
@@ -62349,6 +62360,16 @@
 "title": "Nike SB Air Max 95 Shoes - Sail/Black/Laser Orange",
 "t": 1797978407,
 "link": "https://ccs.com/products/nike-sb-air-max-95-shoes-sail-black-laser-orange"
+},
+"1585073500496855186": {
+"cid": "1562917305531506738",
+"keys": [
+"t:prod hq6828100 white black clear paul rodriguez 1 leather skateboarding",
+"p:Southside Boardshop::15663127691581"
+],
+"title": "Prod HQ6828100 White Black Clear Paul Rodriguez 1 Nike SB Leather Skateboarding Shoes",
+"t": 1797981372,
+"link": "https://southsideskateshop.com/products/prod-hq6828100-white-black-clear-paul-rodriguez-1-nike-sb-leather-skateboarding-shoes-copy"
 }
 },
 "nike_dunk_seeded": true,
