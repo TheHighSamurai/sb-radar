@@ -17798,7 +17798,7 @@
 "Rock City Kicks::15614475370654": true,
 "Rock City Kicks::15614480711838": true,
 "Southside Boardshop::15663135195453": true,
-"Southside Boardshop::15663127691581": true,
+"Southside Boardshop::15663127691581": false,
 "Humidity Skateshop::10537814950179": true,
 "Humidity Skateshop::10537814589731": true,
 "Innercity Skate::9714449449239": false,
@@ -17829,7 +17829,6 @@
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
 "NJ Skateshop::15697594843170": 2,
-"Southside Boardshop::15663127691581": 2,
 "Civil::10439113277728": 2
 },
 "avail": {
@@ -58773,12 +58772,8 @@
 "m": {}
 },
 "Southside Boardshop::15663127691581": {
-"l": [
-"10.5"
-],
-"m": {
-"10.5": 2
-}
+"l": [],
+"m": {}
 },
 "Humidity Skateshop::10537814950179": {
 "l": [
