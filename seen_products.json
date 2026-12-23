@@ -36298,6 +36298,7 @@
 "13",
 "7",
 "7.5",
+"8",
 "8.5",
 "9",
 "9.5"
@@ -55599,7 +55600,7 @@
 "9.5"
 ],
 "m": {
-"8.5": 1
+"8.5": 2
 }
 },
 "Stratosphere::8860845899937": {
@@ -62860,6 +62861,15 @@
 "title": "Nike SB - Force 58 (Black/White)",
 "t": 1798050090,
 "link": "https://303boards.com/products/nike-sb-force-58-black-white"
+},
+"1585362970215719155": {
+"cid": "1562917305531506738",
+"keys": [
+"p:303 Boards::6687252971585"
+],
+"title": "Nike SB - Force 58 (Black/White)",
+"t": 1798050387,
+"link": "https://303boards-com.myshopify.com/products/nike-sb-force-58-black-white"
 }
 },
 "nike_dunk_seeded": true,
