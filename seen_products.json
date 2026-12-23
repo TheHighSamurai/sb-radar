@@ -736,6 +736,7 @@
 "Black Sheep NC::7730406686766",
 "Black Sheep NC::7730412879918",
 "Black Sheep NC::7730419925038",
+"Black Sheep NC::7730430836782",
 "Blacklist::15415934779625",
 "Blacklist::15449188368617",
 "Blacklist::15473701421289",
@@ -11203,6 +11204,15 @@
 "sizes": "28, 32",
 "link": "https://blacksheepskateshop.com/products/nike-sb-dri-fit-skate-pants-new-slate-white",
 "image": "https://cdn.shopify.com/s/files/1/1696/5669/files/AURORA_IM5428-438_PHSFM001-2000.png?v=1798048203",
+"local": false
+},
+{
+"store": "Black Sheep NC",
+"title": "Nike SB Loose Denim Skate Pants French Blue",
+"price": "114.95",
+"sizes": "32",
+"link": "https://blacksheepskateshop.com/products/nike-sb-loose-denim-skate-pants-french-blue",
+"image": "https://cdn.shopify.com/s/files/1/1696/5669/files/AURORA_II7363-487_PHSYM001-2000.png?v=1798048958",
 "local": false
 }
 ],
@@ -22285,7 +22295,6 @@
 },
 "The Block Skate Supply::9254974947543": {
 "l": [
-"10",
 "13",
 "7",
 "7.5",
@@ -22293,9 +22302,7 @@
 "8.5",
 "9"
 ],
-"m": {
-"10": 2
-}
+"m": {}
 },
 "The Block Skate Supply::9110804824279": {
 "l": [
@@ -26002,7 +26009,9 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"9": 1
+}
 },
 "Rock City Kicks::15368894808222": {
 "l": [
@@ -34965,7 +34974,7 @@
 "M9/W10.5"
 ],
 "m": {
-"M8/W9.5": 1
+"M8/W9.5": 2
 }
 },
 "Theory Skate Shop::15400934244539": {
@@ -40093,7 +40102,7 @@
 "9"
 ],
 "m": {
-"10": 1
+"10": 2
 }
 },
 "Bluetile Skateboards::9186319040738": {
@@ -57247,15 +57256,12 @@
 "Barewires::15498594975997": {
 "l": [
 "10",
-"10.5",
 "11",
 "11.5",
 "12",
 "9.5"
 ],
-"m": {
-"10.5": 2
-}
+"m": {}
 },
 "Kinetic::7686555140198": {
 "l": [],
@@ -57873,7 +57879,7 @@
 "M9/W11"
 ],
 "m": {
-"M10/W12": 1
+"M10/W12": 2
 }
 },
 "Southside Boardshop::15541263401277": {
