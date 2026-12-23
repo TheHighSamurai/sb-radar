@@ -11516,7 +11516,7 @@
 "Icon Boardshop::9562936279336": true,
 "NJ Skateshop::15421473587234": true,
 "NJ Skateshop::15396784046114": true,
-"NJ Skateshop::8399742435362": false,
+"NJ Skateshop::8399742435362": true,
 "NJ Skateshop::8681605857314": true,
 "NJ Skateshop::8678945685538": true,
 "NJ Skateshop::8493856292898": false,
@@ -20893,7 +20893,10 @@
 "m": {}
 },
 "NJ Skateshop::8399742435362": {
-"l": [],
+"l": [
+"10.5",
+"11"
+],
 "m": {}
 },
 "NJ Skateshop::8681605857314": {
