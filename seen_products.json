@@ -735,6 +735,7 @@
 "Black Sheep NC::7716046864430",
 "Black Sheep NC::7730406686766",
 "Black Sheep NC::7730412879918",
+"Black Sheep NC::7730419925038",
 "Blacklist::15415934779625",
 "Blacklist::15449188368617",
 "Blacklist::15473701421289",
@@ -11194,6 +11195,15 @@
 "link": "https://blacksheepskateshop.com/products/nike-sb-yuto-horigome-skate-jersey-black",
 "image": "https://cdn.shopify.com/s/files/1/1696/5669/files/AURORA_IM5465-010_PHSYM001-2000.png?v=1798047513",
 "local": false
+},
+{
+"store": "Black Sheep NC",
+"title": "Nike SB Dri-Fit Skate Pants New Slate - White",
+"price": "84.95",
+"sizes": "28, 32",
+"link": "https://blacksheepskateshop.com/products/nike-sb-dri-fit-skate-pants-new-slate-white",
+"image": "https://cdn.shopify.com/s/files/1/1696/5669/files/AURORA_IM5428-438_PHSFM001-2000.png?v=1798048203",
+"local": false
 }
 ],
 "apparel_seeded": true,
@@ -17693,7 +17703,7 @@
 "NJ Skateshop::15685777719330": true,
 "Flatspot::15861411545461": true,
 "Flatspot::15850383901045": true,
-"Theory Skate Shop::15552940998843": false,
+"Theory Skate Shop::15552940998843": true,
 "Southside Boardshop::15541263401277": false,
 "510 Skateboarding::15487609471081": false,
 "Travel Skate Shop::15553283162189": false,
@@ -22284,7 +22294,9 @@
 "8.5",
 "9"
 ],
-"m": {}
+"m": {
+"10": 1
+}
 },
 "The Block Skate Supply::9110804824279": {
 "l": [
@@ -57007,7 +57019,7 @@
 "9.5"
 ],
 "m": {
-"9.5": 1
+"9.5": 2
 }
 },
 "CCS::8561832820919": {
@@ -57245,7 +57257,9 @@
 "12",
 "9.5"
 ],
-"m": {}
+"m": {
+"10.5": 1
+}
 },
 "Kinetic::7686555140198": {
 "l": [],
@@ -57858,7 +57872,10 @@
 "m": {}
 },
 "Theory Skate Shop::15552940998843": {
-"l": [],
+"l": [
+"M10/W12",
+"M9/W11"
+],
 "m": {}
 },
 "Southside Boardshop::15541263401277": {
