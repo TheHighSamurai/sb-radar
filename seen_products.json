@@ -17920,7 +17920,7 @@
 "Drift House::9600198246655": 1,
 "NJ Skateshop::15697594843170": 2,
 "Nice Kicks::9047163535565": 1,
-"Embassy::7435885477943": 1
+"Embassy::7435885477943": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -25458,7 +25458,7 @@
 "Coconut Milk/Neutral Olive/University Red/Linen"
 ],
 "m": {
-"Coconut Milk/Neutral Olive/University Red/Linen": 1
+"Coconut Milk/Neutral Olive/University Red/Linen": 2
 }
 },
 "Embassy::6828416204855": {
@@ -42636,7 +42636,7 @@
 "9.0"
 ],
 "m": {
-"9.0": 1
+"9.0": 2
 }
 },
 "CCS::8563943801015": {
@@ -57000,7 +57000,9 @@
 "M9.5/W11",
 "M9/W10.5"
 ],
-"m": {}
+"m": {
+"M8.5/W10": 1
+}
 },
 "LB Skate::9003899355292": {
 "l": [
@@ -59186,7 +59188,7 @@
 "9.5"
 ],
 "m": {
-"9": 1
+"9": 2
 }
 },
 "No-Comply::15837283319993": {
