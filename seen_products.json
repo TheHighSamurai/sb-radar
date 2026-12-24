@@ -31242,6 +31242,7 @@
 },
 "Geometric Skate Shop::10384265150739": {
 "l": [
+"10",
 "10.5",
 "11",
 "11.5",
@@ -37427,7 +37428,7 @@
 "M 9.5 / W 11"
 ],
 "m": {
-"M 7.5 / W 9": 1
+"M 7.5 / W 9": 2
 }
 },
 "Relief Skate Supply::9726729715952": {
@@ -41725,12 +41726,9 @@
 },
 "Exodus Rideshop::7638943563894": {
 "l": [
-"M 8 / W 9.5",
 "M 9 / W 10.5"
 ],
-"m": {
-"M 8 / W 9.5": 2
-}
+"m": {}
 },
 "Exodus Rideshop::7638944678006": {
 "l": [
@@ -42755,7 +42753,9 @@
 "9.0",
 "9.5"
 ],
-"m": {}
+"m": {
+"12.0": 1
+}
 },
 "CCS::8447107662007": {
 "l": [
@@ -58155,13 +58155,10 @@
 },
 "Xtreme::15532622610526": {
 "l": [
-"8.5",
 "9",
 "9.5"
 ],
-"m": {
-"8.5": 2
-}
+"m": {}
 },
 "Flatspot::15850384851317": {
 "l": [
@@ -63655,6 +63652,16 @@
 "title": "Nike SB Zoom Blazer Mid- Summit White/Black-Summit White",
 "t": 1798139166,
 "link": "https://seasonsskateshop.com/products/nike-sb-zoom-blazer-mid"
+},
+"1585744255232643193": {
+"cid": "1562917305531506738",
+"keys": [
+"t:paul rodriguez 1 zoom black gum",
+"p:Geometric Skate Shop::10384265150739"
+],
+"title": "Nike SB Paul Rodriguez 1 Zoom Black/Gum",
+"t": 1798141293,
+"link": "https://geometricskateshop.com/products/nike-sb-paul-rodriguez-1-zoom-black-gum"
 }
 },
 "nike_dunk_seeded": true,
