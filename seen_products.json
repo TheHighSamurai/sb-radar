@@ -7213,6 +7213,7 @@
 "Overload::10249848750327",
 "Overload::10249851338999",
 "Overload::10256408346871",
+"Overload::10318808776951",
 "Overload::10318814839031",
 "Overload::10318816706807",
 "Overload::7533907378423",
@@ -17916,7 +17917,8 @@
 "Seasons Skate Shop::10634030186754": true,
 "Southside Boardshop::15665094852925": true,
 "Shoe Palace::8901852790990": true,
-"Overload::10318816706807": false
+"Overload::10318816706807": true,
+"Overload::10318808776951": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -59277,7 +59279,30 @@
 "m": {}
 },
 "Overload::10318816706807": {
-"l": [],
+"l": [
+"M10 / W11.5",
+"M10.5 / W12",
+"M11 / W12.5",
+"M11.5 / W13",
+"M12 / W13.5",
+"M13 / W14.5",
+"M8.5 / W10",
+"M9 / W10.5",
+"M9.5 / W11"
+],
+"m": {}
+},
+"Overload::10318808776951": {
+"l": [
+"M10 / W11.5",
+"M10.5 / W12",
+"M11 / W12.5",
+"M11.5 / W13",
+"M12 / W13.5",
+"M8.5 / W10",
+"M9 / W10.5",
+"M9.5 / W11"
+],
 "m": {}
 }
 },
@@ -63563,6 +63588,17 @@
 "title": "Black Anthracite IU3772001 Blazer Mid Nike SB Suede Skateboarding Shoes",
 "t": 1798065978,
 "link": "https://southsideskateshop.com/products/black-anthracite-iu3772001-blazer-mid-nike-sb-suede-skateboarding-shoes"
+},
+"1585497528156033037": {
+"cid": "1550909316897177842",
+"keys": [
+"s:IU3769-001",
+"t:dunk low pro aa black black black gum lt brown",
+"p:Overload::10318816706807"
+],
+"title": "Nike SB Dunk Low Pro AA - Black / Black - Black - Gum - Lt Brown",
+"t": 1798082468,
+"link": "https://shopoverload.com/products/nike-sb-dunk-low-pro-aa-black-black-black-gum-lt-brown"
 }
 },
 "nike_dunk_seeded": true,
