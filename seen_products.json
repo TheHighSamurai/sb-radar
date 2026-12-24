@@ -12584,7 +12584,7 @@
 "Magnolia Skateshop::7803010482389": false,
 "Magnolia Skateshop::7566977007829": false,
 "Magnolia Skateshop::7533996015829": false,
-"Magnolia Skateshop::7452086698197": true,
+"Magnolia Skateshop::7452086698197": false,
 "Magnolia Skateshop::8267142955221": true,
 "People Skate and Snowboard::15420278374615": true,
 "People Skate and Snowboard::15420133146839": true,
@@ -17932,7 +17932,7 @@
 "No-Comply::5044225736844": false,
 "Civil::15763274105120": true,
 "Theory Skate Shop::15650592784571": true,
-"Geometric Skate Shop::15600526786835": false
+"Geometric Skate Shop::15600526786835": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -17959,8 +17959,7 @@
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
 "NJ Skateshop::15697594843170": 2,
-"Theory Skate Shop::8467224592571": 1,
-"Magnolia Skateshop::7452086698197": 2
+"Theory Skate Shop::8467224592571": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -28315,12 +28314,8 @@
 "m": {}
 },
 "Magnolia Skateshop::7452086698197": {
-"l": [
-"13"
-],
-"m": {
-"13": 2
-}
+"l": [],
+"m": {}
 },
 "Magnolia Skateshop::8267142955221": {
 "l": [
@@ -37127,16 +37122,13 @@
 },
 "Xtreme::6905906495582": {
 "l": [
-"12",
 "13",
 "7",
 "7.5",
 "8",
 "8.5"
 ],
-"m": {
-"12": 2
-}
+"m": {}
 },
 "Xtreme::6894362329182": {
 "l": [],
@@ -37434,7 +37426,9 @@
 "M 9 / W 10.5",
 "M 9.5 / W 11"
 ],
-"m": {}
+"m": {
+"M 7.5 / W 9": 1
+}
 },
 "Relief Skate Supply::9726729715952": {
 "l": [
@@ -41735,7 +41729,7 @@
 "M 9 / W 10.5"
 ],
 "m": {
-"M 8 / W 9.5": 1
+"M 8 / W 9.5": 2
 }
 },
 "Exodus Rideshop::7638944678006": {
@@ -56906,12 +56900,9 @@
 "l": [
 "10",
 "13",
-"6.5",
-"7"
+"6.5"
 ],
-"m": {
-"7": 2
-}
+"m": {}
 },
 "Labor Skate Shop::15464722661478": {
 "l": [
@@ -58169,7 +58160,7 @@
 "9.5"
 ],
 "m": {
-"8.5": 1
+"8.5": 2
 }
 },
 "Flatspot::15850384851317": {
@@ -59353,7 +59344,22 @@
 "m": {}
 },
 "Geometric Skate Shop::15600526786835": {
-"l": [],
+"l": [
+"10",
+"10.5",
+"11",
+"11.5",
+"12",
+"13",
+"6",
+"6.5",
+"7",
+"7.5",
+"8",
+"8.5",
+"9",
+"9.5"
+],
 "m": {}
 }
 },
