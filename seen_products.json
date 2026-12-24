@@ -13390,7 +13390,7 @@
 "Deli Skate Supply::8192515211513": true,
 "Deli Skate Supply::7772859564281": true,
 "Deli Skate Supply::8059107213561": true,
-"Deli Skate Supply::8055532323065": true,
+"Deli Skate Supply::8055532323065": false,
 "Deli Skate Supply::7537686020345": true,
 "Deli Skate Supply::7542392422649": true,
 "Theory Skate Shop::8011947737275": true,
@@ -17953,8 +17953,7 @@
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
 "NJ Skateshop::15697594843170": 2,
-"Theory Skate Shop::8467224592571": 1,
-"Deli Skate Supply::8055532323065": 2
+"Theory Skate Shop::8467224592571": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -32744,7 +32743,9 @@
 "M11.5=W13",
 "M11=W12.5"
 ],
-"m": {}
+"m": {
+"M11.5=W13": 1
+}
 },
 "No-Comply::8516437999801": {
 "l": [
@@ -34948,12 +34949,8 @@
 "m": {}
 },
 "Deli Skate Supply::8055532323065": {
-"l": [
-"8.5"
-],
-"m": {
-"8.5": 2
-}
+"l": [],
+"m": {}
 },
 "Deli Skate Supply::7537686020345": {
 "l": [
@@ -56862,7 +56859,7 @@
 "9M"
 ],
 "m": {
-"13M": 1
+"13M": 2
 }
 },
 "Swellophonic::7687527137362": {
@@ -58932,12 +58929,9 @@
 "l": [
 "10.0 M",
 "10.5 M",
-"8.0 M",
 "9.0 M"
 ],
-"m": {
-"8.0 M": 2
-}
+"m": {}
 },
 "No-Comply::8093617291449": {
 "l": [
@@ -59145,7 +59139,7 @@
 "9.5"
 ],
 "m": {
-"11.5": 1
+"11.5": 2
 }
 },
 "No-Comply::15837283319993": {
