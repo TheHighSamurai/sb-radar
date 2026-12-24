@@ -17945,7 +17945,8 @@
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
 "NJ Skateshop::15697594843170": 2,
-"Theory Skate Shop::8467224592571": 1
+"Theory Skate Shop::8467224592571": 1,
+"Sun Diego Boardshop::8161259290816": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -20162,13 +20163,10 @@
 "Travel Skate Shop::7577981059149": {
 "l": [
 "11.5",
-"12",
 "8.5",
 "9"
 ],
-"m": {
-"12": 2
-}
+"m": {}
 },
 "Travel Skate Shop::7577973456973": {
 "l": [
@@ -20331,12 +20329,9 @@
 },
 "Travel Skate Shop::7414006317133": {
 "l": [
-"12",
 "8"
 ],
-"m": {
-"12": 2
-}
+"m": {}
 },
 "Travel Skate Shop::7413954576461": {
 "l": [
@@ -39881,7 +39876,9 @@
 "l": [
 "BLACK/UNIVERSITY RED/WHITE"
 ],
-"m": {}
+"m": {
+"BLACK/UNIVERSITY RED/WHITE": 1
+}
 },
 "Sun Diego Boardshop::8161259258048": {
 "l": [],
