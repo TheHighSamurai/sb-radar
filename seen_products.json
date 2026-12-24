@@ -17953,7 +17953,8 @@
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
 "NJ Skateshop::15697594843170": 2,
-"Theory Skate Shop::8467224592571": 1
+"Theory Skate Shop::8467224592571": 1,
+"Bluetile Skateboards::15479552868578": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -55807,7 +55808,9 @@
 "l": [
 "8"
 ],
-"m": {}
+"m": {
+"8": 1
+}
 },
 "Swellophonic::7688196554834": {
 "l": [],
