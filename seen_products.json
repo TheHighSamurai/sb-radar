@@ -17531,7 +17531,7 @@
 "Oneness::10278397182036": true,
 "Deli Skate Supply::15354726908153": true,
 "Skatepark of Tampa::15481063604497": true,
-"Bluetile Skateboards::15479552868578": true,
+"Bluetile Skateboards::15479552868578": false,
 "Swellophonic::7688196554834": false,
 "Southside Boardshop::15477219950909": false,
 "Pastime Skateshop::15958864265376": true,
@@ -17953,8 +17953,7 @@
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
 "NJ Skateshop::15697594843170": 2,
-"Theory Skate Shop::8467224592571": 1,
-"Bluetile Skateboards::15479552868578": 2
+"Theory Skate Shop::8467224592571": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -55805,12 +55804,8 @@
 "m": {}
 },
 "Bluetile Skateboards::15479552868578": {
-"l": [
-"8"
-],
-"m": {
-"8": 2
-}
+"l": [],
+"m": {}
 },
 "Swellophonic::7688196554834": {
 "l": [],
@@ -58941,7 +58936,7 @@
 "9.0 M"
 ],
 "m": {
-"11.0 M": 1
+"11.0 M": 2
 }
 },
 "No-Comply::8093617291449": {
