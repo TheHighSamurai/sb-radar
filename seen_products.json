@@ -6399,6 +6399,7 @@
 "NJ Skateshop::8678870777890",
 "NJ Skateshop::8678945685538",
 "NJ Skateshop::8681605857314",
+"New Yak City::15674784317725",
 "New Yak City::7752338767914",
 "Nice Kicks::4789627289805",
 "Nice Kicks::6597822316749",
@@ -11266,6 +11267,15 @@
 "sizes": "M, L, XL",
 "link": "https://brooklynprojects.com/products/nike-sb-airmail-l-s-shirt",
 "image": "https://cdn.shopify.com/s/files/1/0711/2409/files/Nike_SB_Airmail_longSleeve_Tee_00_1600x_f001e7ca-f73b-4dff-9571-b54d9878482a.webp?v=1793147677",
+"local": false
+},
+{
+"store": "New Yak City",
+"title": "Nike SB Ishod Wair Loose Fit Skate Tee (Black)",
+"price": "55.00",
+"sizes": "None purchasable yet \u2014 will alert when sizes unlock",
+"link": "https://newyakcity.com/products/nike-sb-ishod-wair-loose-fit-skate-tee-black",
+"image": null,
 "local": false
 }
 ],
@@ -19717,14 +19727,11 @@
 "11.5",
 "12",
 "13",
-"7",
 "8",
 "8.5",
 "9"
 ],
-"m": {
-"7": 2
-}
+"m": {}
 },
 "Travel Skate Shop::15404343853133": {
 "l": [
@@ -49794,7 +49801,9 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"10.5": 1
+}
 },
 "Shoe Palace::7533585105102": {
 "l": [
