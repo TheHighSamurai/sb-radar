@@ -11767,7 +11767,7 @@
 "Travel Skate Shop::6954144530509": false,
 "Travel Skate Shop::6913037467725": true,
 "Travel Skate Shop::6887695253581": true,
-"Travel Skate Shop::6885288640589": true,
+"Travel Skate Shop::6885288640589": false,
 "Travel Skate Shop::6877127442509": true,
 "Travel Skate Shop::6875617034317": true,
 "Travel Skate Shop::6863648882765": true,
@@ -13409,7 +13409,7 @@
 "Deli Skate Supply::8055532323065": false,
 "Deli Skate Supply::7537686020345": true,
 "Deli Skate Supply::7542392422649": true,
-"Theory Skate Shop::8011947737275": true,
+"Theory Skate Shop::8011947737275": false,
 "Theory Skate Shop::15403872714939": true,
 "Theory Skate Shop::15402503471291": true,
 "Theory Skate Shop::15400934244539": true,
@@ -17975,9 +17975,7 @@
 "Oneness::10438106873940": 2,
 "Drift House::9600198246655": 1,
 "NJ Skateshop::15697594843170": 2,
-"Theory Skate Shop::8467224592571": 1,
-"Travel Skate Shop::6885288640589": 2,
-"Theory Skate Shop::8011947737275": 2
+"Theory Skate Shop::8467224592571": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -20592,12 +20590,8 @@
 "m": {}
 },
 "Travel Skate Shop::6885288640589": {
-"l": [
-"12"
-],
-"m": {
-"12": 2
-}
+"l": [],
+"m": {}
 },
 "Travel Skate Shop::6877127442509": {
 "l": [
@@ -35016,12 +35010,8 @@
 "m": {}
 },
 "Theory Skate Shop::8011947737275": {
-"l": [
-"M9.5/W11"
-],
-"m": {
-"M9.5/W11": 2
-}
+"l": [],
+"m": {}
 },
 "Theory Skate Shop::15403872714939": {
 "l": [
