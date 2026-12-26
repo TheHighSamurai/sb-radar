@@ -6399,6 +6399,7 @@
 "NJ Skateshop::8678870777890",
 "NJ Skateshop::8678945685538",
 "NJ Skateshop::8681605857314",
+"New Yak City::15543374872861",
 "New Yak City::15674784317725",
 "New Yak City::7752338767914",
 "Nice Kicks::4789627289805",
@@ -9810,6 +9811,7 @@
 "Transport Skate::9669216764181",
 "Transport Skate::9724206448917",
 "Transport Skate::9724210315541",
+"Transport Skate::9724279357717",
 "Travel Skate Shop::10314615259213",
 "Travel Skate Shop::15384472158285",
 "Travel Skate Shop::15404329467981",
@@ -11127,7 +11129,17 @@
 "Xhibition",
 "Xtreme"
 ],
-"weekly_digest": [],
+"weekly_digest": [
+{
+"store": "New Yak City",
+"title": "Nike SB Champagne Dunk Tee (Anthracite)",
+"price": "45.00",
+"sizes": "XL, Large, Medium",
+"link": "https://newyakcity.com/products/nike-sb-champagne-dunk-tee-anthracite",
+"image": "https://cdn.shopify.com/s/files/1/1874/5011/files/IW3134-060.1.jpg?v=1798258228",
+"local": false
+}
+],
 "apparel_seeded": true,
 "last_digest_date": "2026-12-25",
 "stock": {
@@ -17800,7 +17812,8 @@
 "Theory Skate Shop::15650825830587": true,
 "Transport Skate::9724210315541": true,
 "Transport Skate::9724206448917": true,
-"Richmond Hood::10348216909988": true
+"Richmond Hood::10348216909988": true,
+"Transport Skate::9724279357717": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -20192,7 +20205,9 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"9": 1
+}
 },
 "Travel Skate Shop::7415247306829": {
 "l": [
@@ -21164,7 +21179,10 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"10": 1,
+"13": 1
+}
 },
 "Richmond Hood::10359142088868": {
 "l": [
@@ -25012,7 +25030,9 @@
 "8.5",
 "9"
 ],
-"m": {}
+"m": {
+"11": 1
+}
 },
 "Labor Skate Shop::8091695415398": {
 "l": [
@@ -26029,7 +26049,9 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"10": 1
+}
 },
 "Rock City Kicks::8779679826078": {
 "l": [],
@@ -39914,7 +39936,7 @@
 "8"
 ],
 "m": {
-"11.5": 1
+"11.5": 2
 }
 },
 "Bluetile Skateboards::9286104187106": {
@@ -39978,7 +40000,9 @@
 "10",
 "13"
 ],
-"m": {}
+"m": {
+"13": 1
+}
 },
 "Bluetile Skateboards::9237196767458": {
 "l": [],
@@ -56880,8 +56904,8 @@
 "13"
 ],
 "m": {
-"10": 1,
-"13": 1
+"10": 2,
+"13": 2
 }
 },
 "CCS::8561832820919": {
@@ -58446,12 +58470,9 @@
 "l": [
 "11.5",
 "12",
-"9",
-"9.5"
+"9"
 ],
-"m": {
-"9.5": 2
-}
+"m": {}
 },
 "The Block Skate Supply::15578473169111": {
 "l": [
@@ -58989,7 +59010,7 @@
 "M9=W10.5"
 ],
 "m": {
-"M8=W9.5": 1
+"M8=W9.5": 2
 }
 },
 "Shoe Palace::8901877170382": {
@@ -59169,8 +59190,8 @@
 "M9/W10.5"
 ],
 "m": {
-"M9.5/W11": 1,
-"M10/W11.5": 1
+"M9.5/W11": 2,
+"M10/W11.5": 2
 }
 },
 "Geometric Skate Shop::15600526786835": {
@@ -59244,6 +59265,12 @@
 "l": [
 "4.5",
 "6.5"
+],
+"m": {}
+},
+"Transport Skate::9724279357717": {
+"l": [
+"Black/Dutch Green"
 ],
 "m": {}
 }
@@ -62797,16 +62824,6 @@
 }
 },
 "msgs": {
-"1583673103207370776": {
-"cid": "1562917305531506738",
-"keys": [
-"t:zoom janoski og canvas steam white gum",
-"p:CCS::8276286767287"
-],
-"title": "Nike SB Zoom Janoski OG+ Canvas Shoes - Steam/White/Gum",
-"t": 1797647491,
-"link": "https://ccs.com/products/nike-sb-zoom-janoski-og-canvas-shoes-steam-white-gum"
-},
 "1583937275367129192": {
 "cid": "1550909316897177842",
 "keys": [
