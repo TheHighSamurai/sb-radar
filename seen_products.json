@@ -23562,6 +23562,7 @@
 "Brooklyn Projects::15879442595921": {
 "l": [
 "11",
+"8.5",
 "9",
 "9.5"
 ],
@@ -23738,7 +23739,8 @@
 "10",
 "7",
 "8",
-"9"
+"9",
+"9.5"
 ],
 "m": {}
 },
@@ -23879,6 +23881,7 @@
 },
 "Brooklyn Projects::15592973074513": {
 "l": [
+"11",
 "6"
 ],
 "m": {}
@@ -23905,6 +23908,7 @@
 },
 "Brooklyn Projects::7818237083729": {
 "l": [
+"10.5",
 "8"
 ],
 "m": {}
@@ -63541,6 +63545,26 @@
 "title": "Nike SB Paul Rodriguez Low (Tan)",
 "t": 1798496500,
 "link": "https://theoryskate.com/products/nike-sb-zoom-air-paul-rodriguez-low"
+},
+"1587246694645633165": {
+"cid": "1562917305531506738",
+"keys": [
+"s:DV1226-200",
+"t:blazer low pro gt light british tan",
+"p:Brooklyn Projects::7816551497809"
+],
+"title": "Nike SB Blazer Low Pro GT Light British Tan",
+"t": 1798499502,
+"link": "https://brooklynprojects.com/products/nike-sb-blazer-low-pro-gt-dark-team-red"
+},
+"1587246699531739157": {
+"cid": "1562917305531506738",
+"keys": [
+"p:Brooklyn Projects::7818237083729"
+],
+"title": "Nike SB Zoom Janoski OG+ CNVS",
+"t": 1798499503,
+"link": "https://brooklynprojects.com/products/nike-sb-zoom-janoski-og-cnvs"
 }
 },
 "nike_dunk_seeded": true,
