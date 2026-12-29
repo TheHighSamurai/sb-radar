@@ -14507,7 +14507,7 @@
 "Skatepark of Tampa::10404665065745": false,
 "Skatepark of Tampa::10398934335761": false,
 "Skatepark of Tampa::10433516044561": false,
-"Skatepark of Tampa::10409323036945": false,
+"Skatepark of Tampa::10409323036945": true,
 "Skatepark of Tampa::10422520676625": true,
 "Skatepark of Tampa::10403563143441": false,
 "Skatepark of Tampa::10403553935633": false,
@@ -39380,7 +39380,9 @@
 "m": {}
 },
 "Skatepark of Tampa::10409323036945": {
-"l": [],
+"l": [
+"White/ Black-Clear"
+],
 "m": {}
 },
 "Skatepark of Tampa::10422520676625": {
@@ -56275,7 +56277,9 @@
 "8.5",
 "9.5"
 ],
-"m": {}
+"m": {
+"6.5": 1
+}
 },
 "NJ Skateshop::15602942410786": {
 "l": [
@@ -63826,6 +63830,16 @@
 "title": "Nike SB Zoom Blazer Mid Black Black Shoes",
 "t": 1798562204,
 "link": "https://skateparkoftampa.com/products/nike-sb-zoom-blazer-mid-black-black-shoes"
+},
+"1587512190557098209": {
+"cid": "1562917305531506738",
+"keys": [
+"t:zoom air paul rodriguez low qs",
+"p:Skatepark of Tampa::10409323036945"
+],
+"title": "Nike SB Zoom Air Paul Rodriguez Low QS Shoes",
+"t": 1798562801,
+"link": "https://skateparkoftampa.com/products/nike-sb-zoom-air-paul-rodriguez-shoes"
 }
 },
 "nike_dunk_seeded": true,
