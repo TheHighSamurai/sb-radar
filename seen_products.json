@@ -17779,7 +17779,7 @@
 "Overload::10243412820215": false,
 "Olympia Skate Shop::15503751086387": false,
 "303 Annex::10392135565377": false,
-"303 Boards::10392135565377": true,
+"303 Boards::10392135565377": false,
 "Stratosphere::8983476011169": true,
 "Richmond Hood::8598925967524": true,
 "PLA Folsom::15507607191710": false,
@@ -18017,8 +18017,7 @@
 "Theory Skate Shop::15552940998843": 1,
 "No-Comply::8716523438265": 1,
 "Deli Skate Supply::15318610215161": 1,
-"LB Skate::9305344114844": 2,
-"303 Boards::10392135565377": 2
+"LB Skate::9305344114844": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -57863,12 +57862,8 @@
 "m": {}
 },
 "303 Boards::10392135565377": {
-"l": [
-"Filbert/LT Chocolate-Black-Burgundy Ash"
-],
-"m": {
-"Filbert/LT Chocolate-Black-Burgundy Ash": 2
-}
+"l": [],
+"m": {}
 },
 "Stratosphere::8983476011169": {
 "l": [
@@ -58911,7 +58906,7 @@
 "M9=W10.5"
 ],
 "m": {
-"M10=W11.5": 1
+"M10=W11.5": 2
 }
 },
 "Geometric Skate Shop::9989656805651": {
