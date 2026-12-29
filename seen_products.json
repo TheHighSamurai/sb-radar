@@ -8737,6 +8737,7 @@
 "Skatepark of Tampa::15560965390609",
 "Skatepark of Tampa::15560967127313",
 "Skatepark of Tampa::15585692778769",
+"Skatepark of Tampa::15627538399505",
 "Skatepark of Tampa::9228785123601",
 "Skatepark of Tampa::9228793708817",
 "Skatepark of Tampa::9228931432721",
@@ -17960,7 +17961,8 @@
 "Island Water Sports::8093885169893": true,
 "Island Water Sports::8179394609381": false,
 "Island Water Sports::8008552644837": true,
-"Island Water Sports::8083262472421": true
+"Island Water Sports::8083262472421": true,
+"Skatepark of Tampa::15627538399505": false
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -42755,14 +42757,11 @@
 "CCS::7769685098679": {
 "l": [
 "10.0",
-"10.5",
 "11.0",
 "12.0",
 "13.0"
 ],
-"m": {
-"10.5": 2
-}
+"m": {}
 },
 "CCS::8447107793079": {
 "l": [
@@ -42895,7 +42894,7 @@
 "38"
 ],
 "m": {
-"38": 1
+"38": 2
 }
 },
 "CCS::6761056075959": {
@@ -59557,6 +59556,10 @@
 "Men's 9",
 "Men's 9.5"
 ],
+"m": {}
+},
+"Skatepark of Tampa::15627538399505": {
+"l": [],
 "m": {}
 }
 },
