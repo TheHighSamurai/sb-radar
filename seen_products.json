@@ -14934,7 +14934,7 @@
 "Flatspot::15663966585205": false,
 "Flatspot::15663966388597": false,
 "Flatspot::15663966355829": true,
-"Flatspot::15663966552437": true,
+"Flatspot::15663966552437": false,
 "Flatspot::15663966454133": false,
 "Flatspot::15663966323061": false,
 "Flatspot::15663966290293": true,
@@ -18017,8 +18017,7 @@
 "Theory Skate Shop::15552940998843": 1,
 "No-Comply::8716523438265": 1,
 "Deli Skate Supply::15318610215161": 1,
-"LB Skate::9305344114844": 2,
-"Flatspot::15663966552437": 2
+"LB Skate::9305344114844": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -43293,12 +43292,8 @@
 "m": {}
 },
 "Flatspot::15663966552437": {
-"l": [
-"UK 7.5"
-],
-"m": {
-"UK 7.5": 2
-}
+"l": [],
+"m": {}
 },
 "Flatspot::15663966454133": {
 "l": [],
