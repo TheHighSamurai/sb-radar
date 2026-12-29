@@ -17964,8 +17964,8 @@
 "Island Water Sports::8179394609381": false,
 "Island Water Sports::8008552644837": true,
 "Island Water Sports::8083262472421": true,
-"Skatepark of Tampa::15627538399505": false,
-"Skatepark of Tampa::15627540693265": false,
+"Skatepark of Tampa::15627538399505": true,
+"Skatepark of Tampa::15627540693265": true,
 "Theory Skate Shop::15662304297147": true
 },
 "oos": {
@@ -59558,11 +59558,15 @@
 "m": {}
 },
 "Skatepark of Tampa::15627538399505": {
-"l": [],
+"l": [
+"Black/ Black"
+],
 "m": {}
 },
 "Skatepark of Tampa::15627540693265": {
-"l": [],
+"l": [
+"Summit White/ Black"
+],
 "m": {}
 },
 "Theory Skate Shop::15662304297147": {
@@ -63802,6 +63806,26 @@
 "title": "Nike SB Dunk Low x Dashawn Jordan",
 "t": 1798558614,
 "link": "https://theoryskate.com/products/nike-sb-dunk-low-x-dashawn-jordan"
+},
+"1587509680509288561": {
+"cid": "1562917305531506738",
+"keys": [
+"t:zoom blazer mid summit white",
+"p:Skatepark of Tampa::15627540693265"
+],
+"title": "Nike SB Zoom Blazer Mid Summit White Shoes",
+"t": 1798562202,
+"link": "https://skateparkoftampa.com/products/nike-sb-zoom-blazer-mid-summit-white-shoes"
+},
+"1587509686028996619": {
+"cid": "1562917305531506738",
+"keys": [
+"t:zoom blazer mid black black",
+"p:Skatepark of Tampa::15627538399505"
+],
+"title": "Nike SB Zoom Blazer Mid Black Black Shoes",
+"t": 1798562204,
+"link": "https://skateparkoftampa.com/products/nike-sb-zoom-blazer-mid-black-black-shoes"
 }
 },
 "nike_dunk_seeded": true,
