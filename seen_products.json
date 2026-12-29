@@ -10535,6 +10535,7 @@
 "Val Surf::16037661802656",
 "Val Surf::16053582790816",
 "Wish ATL::8037716459573",
+"Xhibition::6537838362696",
 "Xhibition::6557269852232",
 "Xhibition::6658993356872",
 "Xhibition::6689320861768",
@@ -17966,7 +17967,8 @@
 "Island Water Sports::8083262472421": true,
 "Skatepark of Tampa::15627538399505": true,
 "Skatepark of Tampa::15627540693265": true,
-"Theory Skate Shop::15662304297147": true
+"Theory Skate Shop::15662304297147": true,
+"Xhibition::6537838362696": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -17997,10 +17999,7 @@
 "Theory Skate Shop::15552940998843": 1,
 "No-Comply::8716523438265": 1,
 "Deli Skate Supply::15318610215161": 1,
-"LB Skate::9305344114844": 2,
-"Stratosphere::9012012056737": 1,
-"Stratosphere::8983476011169": 1,
-"Stratosphere::8860845899937": 1
+"LB Skate::9305344114844": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -55505,9 +55504,7 @@
 "l": [
 "Navy/Black-Navy"
 ],
-"m": {
-"Navy/Black-Navy": 1
-}
+"m": {}
 },
 "Southside Boardshop::15456433865021": {
 "l": [
@@ -57876,9 +57873,7 @@
 "l": [
 "Green Apple / Bright Cactus / Varsity Red / Imperial Blue"
 ],
-"m": {
-"Green Apple / Bright Cactus / Varsity Red / Imperial Blue": 1
-}
+"m": {}
 },
 "Richmond Hood::8598925967524": {
 "l": [
@@ -58457,9 +58452,7 @@
 "l": [
 "Black/Varsity Maize"
 ],
-"m": {
-"Black/Varsity Maize": 1
-}
+"m": {}
 },
 "After Hours Skateshop::10541693337855": {
 "l": [
@@ -59583,6 +59576,20 @@
 "Theory Skate Shop::15662304297147": {
 "l": [
 "M8.5/W10"
+],
+"m": {}
+},
+"Xhibition::6537838362696": {
+"l": [
+"10",
+"10.5",
+"11",
+"11.5",
+"12",
+"13",
+"8.5",
+"9",
+"9.5"
 ],
 "m": {}
 }
