@@ -17970,7 +17970,7 @@
 "Island Water Sports::8083262472421": true,
 "Skatepark of Tampa::15627538399505": true,
 "Skatepark of Tampa::15627540693265": true,
-"Theory Skate Shop::15662304297147": true,
+"Theory Skate Shop::15662304297147": false,
 "Xhibition::6537838362696": true,
 "Xhibition::6836432928840": true,
 "510 Skateboarding::15600835166313": true,
@@ -18005,8 +18005,7 @@
 "Theory Skate Shop::15552940998843": 1,
 "No-Comply::8716523438265": 1,
 "Deli Skate Supply::15318610215161": 1,
-"LB Skate::9305344114844": 2,
-"Theory Skate Shop::15662304297147": 2
+"LB Skate::9305344114844": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -59223,7 +59222,7 @@
 "9.5"
 ],
 "m": {
-"11": 1
+"11": 2
 }
 },
 "APB Store::15539811090468": {
@@ -59567,12 +59566,8 @@
 "m": {}
 },
 "Theory Skate Shop::15662304297147": {
-"l": [
-"M8.5/W10"
-],
-"m": {
-"M8.5/W10": 2
-}
+"l": [],
+"m": {}
 },
 "Xhibition::6537838362696": {
 "l": [
@@ -59598,12 +59593,9 @@
 "l": [
 "7.5",
 "8",
-"8.5",
-"9"
+"8.5"
 ],
-"m": {
-"9": 2
-}
+"m": {}
 },
 "510 Skateboarding::15600837787753": {
 "l": [
