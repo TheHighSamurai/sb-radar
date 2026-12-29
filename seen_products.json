@@ -8097,6 +8097,7 @@
 "Rock City Kicks::15614470979742",
 "Rock City Kicks::15614475370654",
 "Rock City Kicks::15614480711838",
+"Rock City Kicks::15646873190558",
 "Rock City Kicks::7034123714718",
 "Rock City Kicks::7101368500382",
 "Rock City Kicks::7156800127134",
@@ -11241,6 +11242,15 @@
 "sizes": "Medium, Large, X - Large",
 "link": "https://stolenskateshop.com/products/nike-sb-yuto-horigome-long-sleeve-t-shirt-black",
 "image": "https://cdn.shopify.com/s/files/1/0359/9279/7228/files/nike_sb_af1_yuto_ls.png?v=1798299983",
+"local": false
+},
+{
+"store": "Rock City Kicks",
+"title": "Nike SB Mesh Skate Jersey (Light Orewood Brown)",
+"price": "110.00",
+"sizes": "None purchasable yet \u2014 will alert when sizes unlock",
+"link": "https://rockcitykicks.com/products/nike-sb-mesh-skate-jersey-light-orewood-brown",
+"image": "https://cdn.shopify.com/s/files/1/0208/4764/files/image_d85d0dad-e9a3-45f2-bbc4-ebef568e1561.jpg?v=1798576339",
 "local": false
 }
 ],
@@ -59596,12 +59606,9 @@
 "510 Skateboarding::15600837787753": {
 "l": [
 "8",
-"8.5",
 "9"
 ],
-"m": {
-"8.5": 2
-}
+"m": {}
 }
 },
 "muted": {
