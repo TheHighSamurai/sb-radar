@@ -1265,6 +1265,7 @@
 "Brooklyn Projects::7548090024017",
 "Brooklyn Projects::7578416054353",
 "Brooklyn Projects::7578471759953",
+"Brooklyn Projects::7599384035409",
 "Brooklyn Projects::7599385247825",
 "Brooklyn Projects::7605614805073",
 "Brooklyn Projects::7607392534609",
@@ -10462,6 +10463,7 @@
 "Val Surf::14707871940768",
 "Val Surf::14906632306848",
 "Val Surf::14967100702880",
+"Val Surf::15007089229984",
 "Val Surf::15020784222368",
 "Val Surf::15035547222176",
 "Val Surf::15047880474784",
@@ -11265,6 +11267,15 @@
 "sizes": "L, XL, M",
 "link": "https://rockcitykicks.com/products/nike-sb-mesh-skate-jersey-black-white",
 "image": "https://cdn.shopify.com/s/files/1/0208/4764/files/NikeSBMeshSkateJersey_Black_White_IW0845-0101.jpg?v=1798592901",
+"local": false
+},
+{
+"store": "Brooklyn Projects",
+"title": "Nike SB Anorak Jacket",
+"price": "100.00",
+"sizes": "L",
+"link": "https://brooklynprojects.com/products/nike-sb-anorak-jacket",
+"image": "https://cdn.shopify.com/s/files/1/0711/2409/files/Screenshot2025-01-03at3.06.38PM.png?v=1735996681",
 "local": false
 }
 ],
@@ -18002,7 +18013,8 @@
 "Pharmacy Temecula::7679898452050": true,
 "Kinetic::7839341609062": false,
 "Kinetic::7863207919718": true,
-"Kinetic::7878412009574": true
+"Kinetic::7878412009574": true,
+"Val Surf::15007089229984": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -24690,7 +24702,7 @@
 "9"
 ],
 "m": {
-"9": 1
+"9": 2
 }
 },
 "Innercity Skate::9170873123095": {
@@ -58876,14 +58888,11 @@
 "12",
 "13",
 "7",
-"8",
 "8.5",
 "9",
 "9.5"
 ],
-"m": {
-"8": 2
-}
+"m": {}
 },
 "Deli Skate Supply::15529875996921": {
 "l": [
@@ -59621,6 +59630,12 @@
 "Kinetic::7878412009574": {
 "l": [
 "11.5 M"
+],
+"m": {}
+},
+"Val Surf::15007089229984": {
+"l": [
+"9.5M"
 ],
 "m": {}
 }
