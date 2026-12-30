@@ -17425,7 +17425,7 @@
 "Brooklyn Projects::16379708768337": true,
 "Innercity Skate::15454876533015": true,
 "Pharmacy Temecula::7679396413522": true,
-"Theory Skate Shop::15435653513403": false,
+"Theory Skate Shop::15435653513403": true,
 "510 Skateboarding::15414412836969": false,
 "PLA Folsom::15408364814494": false,
 "Travel Skate Shop::15436563185741": true,
@@ -17775,7 +17775,7 @@
 "Bluetile Skateboards::15621100241122": false,
 "NJ Skateshop::15685777719330": true,
 "Flatspot::15861411545461": true,
-"Flatspot::15850383901045": false,
+"Flatspot::15850383901045": true,
 "Theory Skate Shop::15552940998843": true,
 "Southside Boardshop::15541263401277": false,
 "510 Skateboarding::15487609471081": false,
@@ -54695,7 +54695,9 @@
 "m": {}
 },
 "Theory Skate Shop::15435653513403": {
-"l": [],
+"l": [
+"M11/W12.5"
+],
 "m": {}
 },
 "510 Skateboarding::15414412836969": {
@@ -57716,7 +57718,9 @@
 "m": {}
 },
 "Flatspot::15850383901045": {
-"l": [],
+"l": [
+"UK 11"
+],
 "m": {}
 },
 "Theory Skate Shop::15552940998843": {
