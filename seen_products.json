@@ -16019,7 +16019,7 @@
 "Undefeated::6702688534789": true,
 "Undefeated::6702688502021": true,
 "Undefeated::6702666940677": true,
-"Undefeated::6686379409669": true,
+"Undefeated::6686379409669": false,
 "Undefeated::6702614642949": true,
 "Undefeated::6702614249733": true,
 "Undefeated::6702614380805": true,
@@ -18045,8 +18045,7 @@
 "Theory Skate Shop::15552940998843": 1,
 "No-Comply::8716523438265": 1,
 "Deli Skate Supply::15318610215161": 1,
-"LB Skate::9305344114844": 2,
-"Undefeated::6686379409669": 2
+"LB Skate::9305344114844": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -48263,12 +48262,8 @@
 "m": {}
 },
 "Undefeated::6686379409669": {
-"l": [
-"-"
-],
-"m": {
-"-": 2
-}
+"l": [],
+"m": {}
 },
 "Undefeated::6702614642949": {
 "l": [
