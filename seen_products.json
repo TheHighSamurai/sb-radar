@@ -6915,6 +6915,7 @@
 "Olympia Skate Shop::8886678159667",
 "Olympia Skate Shop::8893170843955",
 "Olympia Skate Shop::8899337912627",
+"Olympia Skate Shop::8949871378739",
 "Olympia Skate Shop::9003714871603",
 "Olympia Skate Shop::9021675897139",
 "Olympia Skate Shop::9050482737459",
@@ -11277,6 +11278,15 @@
 "sizes": "L",
 "link": "https://brooklynprojects.com/products/nike-sb-anorak-jacket",
 "image": "https://cdn.shopify.com/s/files/1/0711/2409/files/Screenshot2025-01-03at3.06.38PM.png?v=1735996681",
+"local": false
+},
+{
+"store": "Olympia Skate Shop",
+"title": "NIKE SB CITY OF LOVE LONG SLEEVE TEE EARTH",
+"price": "25.00",
+"sizes": "S",
+"link": "https://olympiaskateshop.com/products/copy-of-nike-sb-city-of-love-long-sleeve-tee-burgundy",
+"image": "https://cdn.shopify.com/s/files/1/0691/0414/0595/files/876_95712.jpg?v=1707863730",
 "local": false
 }
 ],
