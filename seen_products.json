@@ -10552,6 +10552,7 @@
 "Val Surf::16037661802656",
 "Val Surf::16053582790816",
 "Wish ATL::8037716459573",
+"Xhibition::15843820863560",
 "Xhibition::6537838362696",
 "Xhibition::6557269852232",
 "Xhibition::6658993356872",
@@ -18052,7 +18053,8 @@
 "Flatspot::16001106706805": true,
 "Stolen Skate Shop::8818750980140": true,
 "Black Sheep NC::7200912834606": true,
-"DTLR::8875296719082": true
+"DTLR::8875296719082": true,
+"Xhibition::15843820863560": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -22408,16 +22410,13 @@
 "l": [
 "10",
 "11",
-"11.5",
 "13",
 "8",
 "8.5",
 "9",
 "9.5"
 ],
-"m": {
-"11.5": 2
-}
+"m": {}
 },
 "The Block Skate Supply::9373621584087": {
 "l": [
@@ -58757,7 +58756,6 @@
 "l": [
 "M10.5=W12",
 "M10=W11.5",
-"M11.5=W13",
 "M12=W13.5",
 "M6=W7.5",
 "M7.5=W9",
@@ -58767,9 +58765,7 @@
 "M9.5=W11",
 "M9=W10.5"
 ],
-"m": {
-"M11.5=W13": 2
-}
+"m": {}
 },
 "NJ Skateshop::7935238864930": {
 "l": [
@@ -58893,7 +58889,9 @@
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"12": 1
+}
 },
 "Deli Skate Supply::15529875996921": {
 "l": [
@@ -59673,6 +59671,12 @@
 "6",
 "6.5",
 "7"
+],
+"m": {}
+},
+"Xhibition::15843820863560": {
+"l": [
+"White/Pacific Moss/Blanc/Mouse Du Pacifique"
 ],
 "m": {}
 }
@@ -63498,56 +63502,6 @@
 }
 },
 "msgs": {
-"1585398138405916753": {
-"cid": "1550909316897177842",
-"keys": [
-"t:dunk low phantom red sepia sail white",
-"p:Kith::8283008827520"
-],
-"title": "Nike Dunk Low - Phantom / Red Sepia / Sail / White",
-"t": 1798058771,
-"link": "https://kith.com/products/nkhj7673-001"
-},
-"1585398143321903258": {
-"cid": "1550909316897177842",
-"keys": [
-"t:dunk low retro se pale ivory baroque brown",
-"p:Kith::8285025108096"
-],
-"title": "Nike Dunk Low Retro SE - Pale Ivory / Baroque Brown",
-"t": 1798058773,
-"link": "https://kith.com/products/nkfq8249-104"
-},
-"1585398150322061313": {
-"cid": "1550909316897177842",
-"keys": [
-"t:dunk low retro cave stone pure platinum summit white",
-"p:Kith::8285611131008"
-],
-"title": "Nike Dunk Low Retro - Cave Stone / Pure Platinum / Summit White",
-"t": 1798058774,
-"link": "https://kith.com/products/nkhf5441-202"
-},
-"1585398155229528306": {
-"cid": "1550909316897177842",
-"keys": [
-"t:dunk low retro se white hyper royal",
-"p:Kith::8285672964224"
-],
-"title": "Nike Dunk Low Retro SE - White / Hyper Royal",
-"t": 1798058775,
-"link": "https://kith.com/products/nkhf5441-112"
-},
-"1585398160933650483": {
-"cid": "1550909316897177842",
-"keys": [
-"t:dunk low retro prm black pink rise",
-"p:Kith::8285755015296"
-],
-"title": "Nike Dunk Low Retro PRM - Black / Pink Rise",
-"t": 1798058777,
-"link": "https://kith.com/products/nkim3077-600"
-},
 "1585400668334719138": {
 "cid": "1562917305531506738",
 "keys": [
@@ -64105,6 +64059,16 @@
 "title": "Nike SB Paul Rodriguez 1 Zoom Black/Gum",
 "t": 1798660912,
 "link": "https://geometricskateshop.com/products/nike-sb-paul-rodriguez-1-zoom-black-gum"
+},
+"1587936301804556432": {
+"cid": "1550909316897177842",
+"keys": [
+"s:DV0833-105",
+"p:Xhibition::15843820863560"
+],
+"title": "Dunk Low",
+"t": 1798663917,
+"link": "https://www.xhibition.co/products/dunk-low-14"
 }
 },
 "nike_dunk_seeded": true,
