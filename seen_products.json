@@ -11952,7 +11952,7 @@
 "Humidity Skateshop::8756696056099": true,
 "Humidity Skateshop::8656627138851": true,
 "Humidity Skateshop::8582743097635": true,
-"Richmond Hood::10180401692836": true,
+"Richmond Hood::10180401692836": false,
 "Richmond Hood::10355482296484": true,
 "Richmond Hood::7517379526820": true,
 "Richmond Hood::10385570660516": true,
@@ -18079,8 +18079,7 @@
 "Theory Skate Shop::15552940998843": 1,
 "No-Comply::8716523438265": 1,
 "Deli Skate Supply::15318610215161": 1,
-"LB Skate::9305344114844": 2,
-"Richmond Hood::10180401692836": 2
+"LB Skate::9305344114844": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -21281,12 +21280,8 @@
 "m": {}
 },
 "Richmond Hood::10180401692836": {
-"l": [
-"8.5"
-],
-"m": {
-"8.5": 2
-}
+"l": [],
+"m": {}
 },
 "Richmond Hood::10355482296484": {
 "l": [
