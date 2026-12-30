@@ -17922,7 +17922,7 @@
 "Kinetic::15680452591718": true,
 "Kinetic::15680457736294": true,
 "Underground Skateshop::8280084807880": false,
-"Kinetic::15680574160998": false,
+"Kinetic::15680574160998": true,
 "No-Comply::8093617291449": true,
 "NJ Skateshop::7935238864930": true,
 "NJ Skateshop::15792126951458": true,
@@ -18057,10 +18057,7 @@
 "Theory Skate Shop::15552940998843": 1,
 "No-Comply::8716523438265": 1,
 "Deli Skate Supply::15318610215161": 1,
-"LB Skate::9305344114844": 2,
-"Stratosphere::9012012056737": 1,
-"Stratosphere::8983476011169": 1,
-"Stratosphere::8860845899937": 1
+"LB Skate::9305344114844": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -55524,9 +55521,7 @@
 "l": [
 "Navy/Black-Navy"
 ],
-"m": {
-"Navy/Black-Navy": 1
-}
+"m": {}
 },
 "Southside Boardshop::15456433865021": {
 "l": [
@@ -57889,9 +57884,7 @@
 "l": [
 "Green Apple / Bright Cactus / Varsity Red / Imperial Blue"
 ],
-"m": {
-"Green Apple / Bright Cactus / Varsity Red / Imperial Blue": 1
-}
+"m": {}
 },
 "Richmond Hood::8598925967524": {
 "l": [
@@ -58470,9 +58463,7 @@
 "l": [
 "Black/Varsity Maize"
 ],
-"m": {
-"Black/Varsity Maize": 1
-}
+"m": {}
 },
 "After Hours Skateshop::10541693337855": {
 "l": [
@@ -58750,7 +58741,9 @@
 "m": {}
 },
 "Kinetic::15680574160998": {
-"l": [],
+"l": [
+"10.5 M"
+],
 "m": {}
 },
 "No-Comply::8093617291449": {
