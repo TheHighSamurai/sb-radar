@@ -31281,10 +31281,14 @@
 "12",
 "13",
 "8",
+"8.5",
 "9",
 "9.5"
 ],
-"m": {}
+"m": {
+"10": 1,
+"10.5": 1
+}
 },
 "Geometric Skate Shop::10390593339667": {
 "l": [
@@ -58773,7 +58777,7 @@
 "M9=W10.5"
 ],
 "m": {
-"M11=W12.5": 1
+"M11=W12.5": 2
 }
 },
 "NJ Skateshop::7935238864930": {
@@ -58826,6 +58830,9 @@
 },
 "Geometric Skate Shop::15597437157651": {
 "l": [
+"10",
+"10.5",
+"11.5",
 "12",
 "13",
 "6",
@@ -59258,7 +59265,7 @@
 "Men's 9"
 ],
 "m": {
-"Men's 10": 1
+"Men's 10": 2
 }
 },
 "Extra Butter::8723664339127": {
@@ -64120,6 +64127,16 @@
 "title": "Nike Dunk Low SE \"Animal Print\"",
 "t": 1798658514,
 "link": "https://www.dtlr.com/products/nike-dunk-low-se-animal-print-jf-black-ja7312-010"
+},
+"1587923697539354717": {
+"cid": "1562917305531506738",
+"keys": [
+"t:paul rodriguez 1 zoom black gum",
+"p:Geometric Skate Shop::10384265150739"
+],
+"title": "Nike SB Paul Rodriguez 1 Zoom Black/Gum",
+"t": 1798660912,
+"link": "https://geometricskateshop.com/products/nike-sb-paul-rodriguez-1-zoom-black-gum"
 }
 },
 "nike_dunk_seeded": true,
