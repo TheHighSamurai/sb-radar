@@ -8102,6 +8102,7 @@
 "Rock City Kicks::15614475370654",
 "Rock City Kicks::15614480711838",
 "Rock City Kicks::15646873190558",
+"Rock City Kicks::15646879416478",
 "Rock City Kicks::7034123714718",
 "Rock City Kicks::7101368500382",
 "Rock City Kicks::7156800127134",
@@ -11255,6 +11256,15 @@
 "sizes": "None purchasable yet \u2014 will alert when sizes unlock",
 "link": "https://rockcitykicks.com/products/nike-sb-mesh-skate-jersey-light-orewood-brown",
 "image": "https://cdn.shopify.com/s/files/1/0208/4764/files/image_d85d0dad-e9a3-45f2-bbc4-ebef568e1561.jpg?v=1798576339",
+"local": false
+},
+{
+"store": "Rock City Kicks",
+"title": "Nike SB Mesh Skate Jersey (Black/White)",
+"price": "110.00",
+"sizes": "L, XL, M",
+"link": "https://rockcitykicks.com/products/nike-sb-mesh-skate-jersey-black-white",
+"image": "https://cdn.shopify.com/s/files/1/0208/4764/files/NikeSBMeshSkateJersey_Black_White_IW0845-0101.jpg?v=1798592901",
 "local": false
 }
 ],
@@ -58623,7 +58633,6 @@
 "Southside Boardshop::15663135195453": {
 "l": [
 "10",
-"11.5",
 "13",
 "7",
 "7.5",
@@ -58631,9 +58640,7 @@
 "9",
 "9.5"
 ],
-"m": {
-"11.5": 2
-}
+"m": {}
 },
 "Southside Boardshop::15663127691581": {
 "l": [],
