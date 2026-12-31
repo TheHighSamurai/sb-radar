@@ -9935,6 +9935,7 @@
 "Transport Skate::9724210315541",
 "Transport Skate::9724279357717",
 "Transport Skate::9740854886677",
+"Transport Skate::9740856066325",
 "Travel Skate Shop::10314615259213",
 "Travel Skate Shop::15384472158285",
 "Travel Skate Shop::15404329467981",
@@ -18165,7 +18166,8 @@
 "CCS::8083535691959": true,
 "Flatspot::16001106837877": true,
 "Flatspot::16001106641269": true,
-"Transport Skate::9740854886677": true
+"Transport Skate::9740854886677": true,
+"Transport Skate::9740856066325": true
 },
 "oos": {
 "Seasons Skate Shop::10415770403074": 1,
@@ -59852,6 +59854,12 @@
 "Transport Skate::9740854886677": {
 "l": [
 "Black/Black/Gum Light Brown"
+],
+"m": {}
+},
+"Transport Skate::9740856066325": {
+"l": [
+"Black/Black/Anthracite"
 ],
 "m": {}
 }
