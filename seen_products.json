@@ -17819,7 +17819,7 @@
 "Overload::10189338935543": true,
 "The Block Skate Supply::15488602210519": false,
 "Stratosphere::8856848728225": true,
-"Geometric Skate Shop::15469374865683": true,
+"Geometric Skate Shop::15469374865683": false,
 "Sneaker Politics::9436406055100": true,
 "Richmond Hood::15783055196324": true,
 "Travel Skate Shop::15489217265741": true,
@@ -18190,8 +18190,7 @@
 "Theory Skate Shop::15552940998843": 1,
 "No-Comply::8716523438265": 1,
 "Deli Skate Supply::15318610215161": 1,
-"LB Skate::9305344114844": 2,
-"Geometric Skate Shop::15469374865683": 2
+"LB Skate::9305344114844": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -57069,12 +57068,8 @@
 "m": {}
 },
 "Geometric Skate Shop::15469374865683": {
-"l": [
-"13"
-],
-"m": {
-"13": 2
-}
+"l": [],
+"m": {}
 },
 "Sneaker Politics::9436406055100": {
 "l": [
