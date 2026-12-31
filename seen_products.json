@@ -17908,7 +17908,7 @@
 "Bluetile Skateboards::15621100241122": false,
 "NJ Skateshop::15685777719330": true,
 "Flatspot::15861411545461": true,
-"Flatspot::15850383901045": true,
+"Flatspot::15850383901045": false,
 "Theory Skate Shop::15552940998843": true,
 "Southside Boardshop::15541263401277": false,
 "510 Skateboarding::15487609471081": false,
@@ -18190,8 +18190,7 @@
 "Theory Skate Shop::15552940998843": 1,
 "No-Comply::8716523438265": 1,
 "Deli Skate Supply::15318610215161": 1,
-"LB Skate::9305344114844": 2,
-"Flatspot::15850383901045": 2
+"LB Skate::9305344114844": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -57810,12 +57809,8 @@
 "m": {}
 },
 "Flatspot::15850383901045": {
-"l": [
-"UK 11"
-],
-"m": {
-"UK 11": 2
-}
+"l": [],
+"m": {}
 },
 "Theory Skate Shop::15552940998843": {
 "l": [
