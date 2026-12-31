@@ -13323,7 +13323,7 @@
 "Geometric Skate Shop::9925522129171": true,
 "Geometric Skate Shop::9922446950675": true,
 "Geometric Skate Shop::9715498287379": false,
-"Geometric Skate Shop::9811643990291": true,
+"Geometric Skate Shop::9811643990291": false,
 "Geometric Skate Shop::9788037693715": true,
 "Geometric Skate Shop::9776527704339": true,
 "Geometric Skate Shop::9720048058643": true,
@@ -18190,8 +18190,7 @@
 "Theory Skate Shop::15552940998843": 1,
 "No-Comply::8716523438265": 1,
 "Deli Skate Supply::15318610215161": 1,
-"LB Skate::9305344114844": 2,
-"Geometric Skate Shop::9811643990291": 2
+"LB Skate::9305344114844": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -31377,7 +31376,7 @@
 "9.5"
 ],
 "m": {
-"11": 1
+"11": 2
 }
 },
 "Geometric Skate Shop::10390593339667": {
@@ -31583,12 +31582,8 @@
 "m": {}
 },
 "Geometric Skate Shop::9811643990291": {
-"l": [
-"13"
-],
-"m": {
-"13": 2
-}
+"l": [],
+"m": {}
 },
 "Geometric Skate Shop::9788037693715": {
 "l": [
