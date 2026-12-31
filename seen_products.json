@@ -17724,7 +17724,7 @@
 "Oneness::10278397182036": true,
 "Deli Skate Supply::15354726908153": true,
 "Skatepark of Tampa::15481063604497": true,
-"Bluetile Skateboards::15479552868578": false,
+"Bluetile Skateboards::15479552868578": true,
 "Swellophonic::7688196554834": false,
 "Southside Boardshop::15477219950909": false,
 "Pastime Skateshop::15958864265376": true,
@@ -18238,7 +18238,8 @@
 "Theory Skate Shop::15552940998843": 1,
 "No-Comply::8716523438265": 1,
 "Deli Skate Supply::15318610215161": 1,
-"LB Skate::9305344114844": 2
+"LB Skate::9305344114844": 2,
+"Bluetile Skateboards::8801315160290": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -40146,7 +40147,7 @@
 "9.5"
 ],
 "m": {
-"11": 1
+"11": 2
 }
 },
 "Bluetile Skateboards::9309556736226": {
@@ -40244,6 +40245,7 @@
 "l": [
 "10.5",
 "8",
+"8.5",
 "9"
 ],
 "m": {}
@@ -41073,7 +41075,9 @@
 "l": [
 "8.5"
 ],
-"m": {}
+"m": {
+"8.5": 1
+}
 },
 "Bluetile Skateboards::8757251834082": {
 "l": [],
@@ -41218,6 +41222,7 @@
 "Bluetile Skateboards::8855082074338": {
 "l": [
 "11.5",
+"5.5",
 "8"
 ],
 "m": {}
@@ -55796,7 +55801,10 @@
 "m": {}
 },
 "Bluetile Skateboards::15479552868578": {
-"l": [],
+"l": [
+"8.5",
+"9"
+],
 "m": {}
 },
 "Swellophonic::7688196554834": {
@@ -56896,7 +56904,7 @@
 "9.5"
 ],
 "m": {
-"10.5": 1
+"10.5": 2
 }
 },
 "No-Comply::15488264929465": {
@@ -57258,13 +57266,10 @@
 "11.5",
 "13",
 "14",
-"8.5",
 "9",
 "9.5"
 ],
-"m": {
-"8.5": 2
-}
+"m": {}
 },
 "Geometric Skate Shop::15473801691411": {
 "l": [
@@ -64162,6 +64167,26 @@
 "title": "Nike SB Force 58 Shoe - Black/Cool Grey/Summit White",
 "t": 1798753600,
 "link": "https://35thnorth.com/products/nike-sb-force-58-black-cool-grey-summit-white"
+},
+"1588313723750322238": {
+"cid": "1550909316897177842",
+"keys": [
+"t:dunk low pro white black white",
+"p:Bluetile Skateboards::8855082074338"
+],
+"title": "NIKE SB DUNK LOW PRO WHITE / BLACK-WHITE",
+"t": 1798753901,
+"link": "https://bluetilesc.com/products/nike-sb-dunk-low-pro-white-black-white-black-copy"
+},
+"1588313729018241037": {
+"cid": "1562917305531506738",
+"keys": [
+"t:p rod 1 zoom air low black black black gum light brown",
+"p:Bluetile Skateboards::9196305711330"
+],
+"title": "NIKE SB P-ROD 1 ZOOM AIR LOW BLACK / BLACK-BLACK-GUM LIGHT BROWN",
+"t": 1798753903,
+"link": "https://bluetilesc.com/products/nike-sb-p-rod-1-zoom-air-low-black-black-black-gum-light-brown"
 }
 },
 "nike_dunk_seeded": true,
