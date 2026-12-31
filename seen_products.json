@@ -18191,7 +18191,7 @@
 "No-Comply::8716523438265": 1,
 "Deli Skate Supply::15318610215161": 1,
 "LB Skate::9305344114844": 2,
-"Geometric Skate Shop::15469374865683": 1
+"Geometric Skate Shop::15469374865683": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -31312,13 +31312,10 @@
 "11.5",
 "12",
 "13",
-"8",
 "9",
 "9.5"
 ],
-"m": {
-"8": 2
-}
+"m": {}
 },
 "Geometric Skate Shop::10447509618963": {
 "l": [
@@ -56018,12 +56015,9 @@
 },
 "Geometric Skate Shop::15454618943763": {
 "l": [
-"11.5",
-"9.5"
+"11.5"
 ],
-"m": {
-"9.5": 2
-}
+"m": {}
 },
 "Familia Skateshop::11000720032056": {
 "l": [],
@@ -57079,7 +57073,7 @@
 "13"
 ],
 "m": {
-"13": 1
+"13": 2
 }
 },
 "Sneaker Politics::9436406055100": {
@@ -63672,17 +63666,6 @@
 }
 },
 "msgs": {
-"1585497528156033037": {
-"cid": "1550909316897177842",
-"keys": [
-"s:IU3769-001",
-"t:dunk low pro aa black black black gum lt brown",
-"p:Overload::10318816706807"
-],
-"title": "Nike SB Dunk Low Pro AA - Black / Black - Black - Gum - Lt Brown",
-"t": 1798082468,
-"link": "https://shopoverload.com/products/nike-sb-dunk-low-pro-aa-black-black-black-gum-lt-brown"
-},
 "1585600762220781690": {
 "cid": "1562917305531506738",
 "keys": [
