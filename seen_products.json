@@ -18145,7 +18145,7 @@
 "510 Skateboarding::15600837787753": true,
 "Pharmacy Temecula::7679898452050": true,
 "Kinetic::7839341609062": false,
-"Kinetic::7863207919718": true,
+"Kinetic::7863207919718": false,
 "Kinetic::7878412009574": false,
 "Val Surf::15007089229984": true,
 "Flatspot::16001106706805": true,
@@ -18190,8 +18190,7 @@
 "Theory Skate Shop::15552940998843": 1,
 "No-Comply::8716523438265": 1,
 "Deli Skate Supply::15318610215161": 1,
-"LB Skate::9305344114844": 2,
-"Kinetic::7863207919718": 2
+"LB Skate::9305344114844": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -59673,12 +59672,8 @@
 "m": {}
 },
 "Kinetic::7863207919718": {
-"l": [
-"11.5 M"
-],
-"m": {
-"11.5 M": 2
-}
+"l": [],
+"m": {}
 },
 "Kinetic::7878412009574": {
 "l": [],
