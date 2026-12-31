@@ -18190,7 +18190,8 @@
 "Theory Skate Shop::15552940998843": 1,
 "No-Comply::8716523438265": 1,
 "Deli Skate Supply::15318610215161": 1,
-"LB Skate::9305344114844": 2
+"LB Skate::9305344114844": 2,
+"Geometric Skate Shop::9811643990291": 1
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -31583,7 +31584,9 @@
 "l": [
 "13"
 ],
-"m": {}
+"m": {
+"13": 1
+}
 },
 "Geometric Skate Shop::9788037693715": {
 "l": [
