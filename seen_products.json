@@ -17972,7 +17972,7 @@
 "Kinetic::15609734496358": false,
 "Kinetic::15609734430822": false,
 "Kinetic::15609734529126": false,
-"Kinetic::7959875453030": true,
+"Kinetic::7959875453030": false,
 "Kinetic::8094962516070": false,
 "Kinetic::7649712570470": false,
 "Time Machine::15417047449750": false,
@@ -18146,7 +18146,7 @@
 "Pharmacy Temecula::7679898452050": true,
 "Kinetic::7839341609062": false,
 "Kinetic::7863207919718": true,
-"Kinetic::7878412009574": true,
+"Kinetic::7878412009574": false,
 "Val Surf::15007089229984": true,
 "Flatspot::16001106706805": true,
 "Stolen Skate Shop::8818750980140": true,
@@ -18190,9 +18190,7 @@
 "Theory Skate Shop::15552940998843": 1,
 "No-Comply::8716523438265": 1,
 "Deli Skate Supply::15318610215161": 1,
-"LB Skate::9305344114844": 2,
-"Kinetic::7878412009574": 2,
-"Kinetic::7959875453030": 2
+"LB Skate::9305344114844": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -58150,12 +58148,8 @@
 "m": {}
 },
 "Kinetic::7959875453030": {
-"l": [
-"11.5 M"
-],
-"m": {
-"11.5 M": 2
-}
+"l": [],
+"m": {}
 },
 "Kinetic::8094962516070": {
 "l": [],
@@ -59687,12 +59681,8 @@
 "m": {}
 },
 "Kinetic::7878412009574": {
-"l": [
-"11.5 M"
-],
-"m": {
-"11.5 M": 2
-}
+"l": [],
+"m": {}
 },
 "Val Surf::15007089229984": {
 "l": [
