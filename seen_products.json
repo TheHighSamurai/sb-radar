@@ -17760,7 +17760,7 @@
 "Pharmacy Temecula::7679861719122": true,
 "Stardust Skate Shop::15461329010900": false,
 "APB Store::15457769914404": true,
-"Geometric Skate Shop::15454618943763": false,
+"Geometric Skate Shop::15454618943763": true,
 "Familia Skateshop::11000720032056": false,
 "Stolen Skate Shop::8665633914924": true,
 "Unheardof::10861506691237": false,
@@ -43181,8 +43181,8 @@
 "9.0"
 ],
 "m": {
-"6.5": 1,
-"8.5": 1
+"6.5": 2,
+"8.5": 2
 }
 },
 "CCS::6761087991991": {
@@ -49718,7 +49718,9 @@
 "8",
 "8.5"
 ],
-"m": {}
+"m": {
+"13": 1
+}
 },
 "Shoe Palace::7637214265550": {
 "a": "",
@@ -56038,7 +56040,9 @@
 "m": {}
 },
 "Geometric Skate Shop::15454618943763": {
-"l": [],
+"l": [
+"11.5"
+],
 "m": {}
 },
 "Familia Skateshop::11000720032056": {
