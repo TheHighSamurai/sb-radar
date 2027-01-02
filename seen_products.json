@@ -15420,7 +15420,7 @@
 "Skaters Advocate::8777878110442": false,
 "Travel Skate Shop::15418007027789": true,
 "Geometric Skate Shop::15404847431955": false,
-"Arts & Rec::15604923072623": true,
+"Arts & Rec::15604923072623": false,
 "Southside Boardshop::9805562609981": false,
 "Underground Skateshop::8347264286920": true,
 "Travel Skate Shop::15418113163341": true,
@@ -18066,8 +18066,7 @@
 "Theory Skate Shop::15552940998843": 1,
 "No-Comply::8716523438265": 1,
 "Deli Skate Supply::15318610215161": 1,
-"LB Skate::9305344114844": 2,
-"Arts & Rec::15604923072623": 2
+"LB Skate::9305344114844": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -45074,12 +45073,8 @@
 "m": {}
 },
 "Arts & Rec::15604923072623": {
-"l": [
-"12"
-],
-"m": {
-"12": 2
-}
+"l": [],
+"m": {}
 },
 "Southside Boardshop::9805562609981": {
 "l": [],
