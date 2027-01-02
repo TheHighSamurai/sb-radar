@@ -9300,11 +9300,13 @@
 "Stolen Skate Shop::7753149972524",
 "Stolen Skate Shop::7753153740844",
 "Stolen Skate Shop::7753239167020",
+"Stolen Skate Shop::7754485628972",
 "Stolen Skate Shop::7758700019756",
 "Stolen Skate Shop::7764321271852",
 "Stolen Skate Shop::7792129703980",
 "Stolen Skate Shop::7792130916396",
 "Stolen Skate Shop::7792132423724",
+"Stolen Skate Shop::7792153755692",
 "Stolen Skate Shop::7797397454892",
 "Stolen Skate Shop::7803903180844",
 "Stolen Skate Shop::7805038198828",
@@ -11275,7 +11277,26 @@
 "Xhibition",
 "Xtreme"
 ],
-"weekly_digest": [],
+"weekly_digest": [
+{
+"store": "Stolen Skate Shop",
+"title": "Nike SB - Kearny Cargo Pant - ( Contrast Stitch )",
+"price": "100.00",
+"sizes": "34, 38",
+"link": "https://stolenskateshop.com/products/nike-sb-kearny-cargo-pant-contrast-stitch",
+"image": "https://cdn.shopify.com/s/files/1/0359/9279/7228/files/kearny_4.png?v=1798918198",
+"local": false
+},
+{
+"store": "Stolen Skate Shop",
+"title": "Nike SB - Kearny Lightweight Stretch Cargo Pant - ( Khaki )",
+"price": "90.00",
+"sizes": "Small, Medium, Large, X - Small",
+"link": "https://stolenskateshop.com/products/nike-sb-kearny-lightweight-stretch-cargo-pant-khaki",
+"image": "https://cdn.shopify.com/s/files/1/0359/9279/7228/files/kearny.png?v=1798917691",
+"local": false
+}
+],
 "apparel_seeded": true,
 "last_digest_date": "2027-01-01",
 "stock": {
@@ -42604,7 +42625,9 @@
 "9.0",
 "9.5"
 ],
-"m": {}
+"m": {
+"10.0": 1
+}
 },
 "CCS::8447107662007": {
 "l": [
