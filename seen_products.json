@@ -17593,7 +17593,7 @@
 "Overload::10182877839607": true,
 "Val Surf::15956656586912": true,
 "CCS::8561832689847": true,
-"The Block Skate Supply::15465988522199": true,
+"The Block Skate Supply::15465988522199": false,
 "Underground Skateshop::8352333824200": true,
 "People Skate and Snowboard::15476198932695": true,
 "Cal Surf::15469470351676": true,
@@ -18066,8 +18066,7 @@
 "Theory Skate Shop::15552940998843": 1,
 "No-Comply::8716523438265": 1,
 "Deli Skate Supply::15318610215161": 1,
-"LB Skate::9305344114844": 2,
-"The Block Skate Supply::15465988522199": 2
+"LB Skate::9305344114844": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -22426,7 +22425,9 @@
 "8",
 "8.5"
 ],
-"m": {}
+"m": {
+"8.5": 1
+}
 },
 "The Block Skate Supply::9311155093719": {
 "l": [],
@@ -55943,12 +55944,8 @@
 "m": {}
 },
 "The Block Skate Supply::15465988522199": {
-"l": [
-"8.5"
-],
-"m": {
-"8.5": 2
-}
+"l": [],
+"m": {}
 },
 "Underground Skateshop::8352333824200": {
 "l": [
