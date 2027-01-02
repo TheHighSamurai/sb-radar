@@ -14451,7 +14451,7 @@
 "Skatepark of Tampa::15409931747601": true,
 "Skatepark of Tampa::11230139678993": true,
 "Skatepark of Tampa::11216887283985": true,
-"Skatepark of Tampa::11170036482321": true,
+"Skatepark of Tampa::11170036482321": false,
 "Skatepark of Tampa::11157944172817": true,
 "Skatepark of Tampa::11157907505425": true,
 "Skatepark of Tampa::11157905473809": true,
@@ -18066,8 +18066,7 @@
 "Theory Skate Shop::15552940998843": 1,
 "No-Comply::8716523438265": 1,
 "Deli Skate Supply::15318610215161": 1,
-"LB Skate::9305344114844": 2,
-"Skatepark of Tampa::11170036482321": 2
+"LB Skate::9305344114844": 2
 },
 "avail": {
 "Defy Boardshop::7863138517110": {
@@ -38935,12 +38934,8 @@
 "m": {}
 },
 "Skatepark of Tampa::11170036482321": {
-"l": [
-"Lt Chocolate/ Black"
-],
-"m": {
-"Lt Chocolate/ Black": 2
-}
+"l": [],
+"m": {}
 },
 "Skatepark of Tampa::11157944172817": {
 "l": [
@@ -47872,7 +47867,7 @@
 "11"
 ],
 "m": {
-"11": 1
+"11": 2
 }
 },
 "Brooklyn Projects::16396521406545": {
